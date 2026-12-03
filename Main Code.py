@@ -15,6 +15,7 @@ from datetime import date
 from pathlib import Path
 
 import pandas as pd
+import numpy as np
 
 DEFAULT_DIR = Path('/Users/tyskyles/Mayo/Research/Weidermann Lab/Atypical Myco Code')
 PATTERN = 'IncidenceGeographicD*DATA*LABELS*2026-12-02*1502.xlsx'
