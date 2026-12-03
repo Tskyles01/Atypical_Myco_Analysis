@@ -1,0 +1,7 @@
+field,n_rows,n_blank,n_invalid_or_outside_1900_2026
+physpresent_dt,442,12,0
+idpresent_dt,442,275,0
+cbc_dt,442,222,1
+crp_dt,442,323,0
+int_dt,1182,62,0
+pe_dt,1380,37,3
