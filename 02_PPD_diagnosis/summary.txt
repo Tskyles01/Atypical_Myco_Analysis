@@ -2,34 +2,41 @@ Q1. Does PPD accurately diagnose NTM?
 ========================================
 
 DEFINITIONS
-- Confirmed NTM = "Positive NTM Culture" inclusion criterion checked (inclusion_criteria___1).
-  Culture/PCR result text is not in this export, so no other confirmation source is available.
+- Confirmed NTM = "Positive NTM Culture" inclusion criterion checked (inclusion_criteria___1)
+  OR at least one positive NTM result in the biop_pcr_results free text (any intervention instance).
+- PCR text counted positive if it names an NTM / mycobacterium / MAC / avium / intracellulare /
+  haemophilum / chelonae / abscessus; counted negative if it starts with No / Negative; "Not reported" is treated as no result.
+  Every classification is listed in pcr_text_classification_audit.csv.
 - Excluded: "None of the above" inclusion criterion checked (inclusion_criteria___10).
-- PPD "not obtained" and blank are excluded from sensitivity; they are not treated as negative.
+- PPD "not obtained" (9) and blank are excluded from sensitivity; they are not treated as negative.
 
 COHORT FLOW
-  All patients (patient-level rows): 446
-  Excluded: "None of the above" inclusion criterion checked: 4
-  Patients analyzed: 442
-  Confirmed NTM (positive NTM culture criterion checked): 68
-    Confirmed, PPD positive: 16
-    Confirmed, PPD negative: 17
-    Confirmed, PPD not obtained: 29
-    Confirmed, PPD blank: 6
-  Not culture-confirmed (criterion unchecked; NOT proof of non-NTM): 374
+ Patients in export (one row each): 446
+ Excluded: "None of the above" inclusion criterion: 4
+ Patients analyzed: 442
+   Confirmed NTM (culture criterion OR positive PCR): 91
+     Culture criterion only: 56
+     PCR only (culture criterion not checked): 23
+     Culture + PCR: 12
+   Confirmed NTM with PPD positive/negative: 46
+   Confirmed NTM with PPD not obtained / blank: 45
 
 SENSITIVITY
-  16/33 = 48.5% (exact 95% CI 30.8% to 66.5%)
+ 23/46 = 50.0% (exact 95% CI 34.9% to 65.1%)
+   Culture only: 14/27 = 51.9% (95% CI 31.9% to 71.3%)
+   PCR only: 7/13 = 53.8% (95% CI 25.1% to 80.8%)
+   Culture + PCR: 2/6 = 33.3% (95% CI 4.3% to 77.7%)
 
 SPECIFICITY / PPV / NPV
-  Specificity, PPV and NPV NOT estimated: this export has no culture or PCR result fields (biop_culture_results / biop_pcr_results are not exported). An unchecked "Positive NTM Culture" box does not establish a negative culture, so no non-NTM control group exists.
+ TP=23 FN=23 FP=42 TN=59; specificity 58.4% (exact 95% CI 48.2% to 68.1%); PPV 35.4%; NPV 72.0%.
+ CAUTION: this comparison group = patients NOT culture/PCR-confirmed. They met other inclusion criteria, so they are not proven NTM-negative. Treat as exploratory.
 
 PPD vs QUANTIFERON GOLD
-  All analyzed patients: n=35
-    % agreement 37.1; PPD neg/QFT pos=1; PPD pos/QFT neg=21; exact McNemar p=1.1e-05
-    Cohen kappa -0.024 (95% CI -0.285 to 0.237, normal approximation)
-  Confirmed NTM only: n=11
-    % agreement 36.4; PPD neg/QFT pos=0; PPD pos/QFT neg=7; exact McNemar p=0.0156
-    Cohen kappa 0.072 (95% CI -0.342 to 0.487, normal approximation)
+ All analyzed patients: n=35
+   % agreement 37.1; PPD neg/QFT pos=1; PPD pos/QFT neg=21; exact McNemar p=1.1e-05
+   Cohen kappa -0.024 (95% CI -0.285 to 0.237, normal approximation)
+ Confirmed NTM only: n=14
+   % agreement 28.6; PPD neg/QFT pos=0; PPD pos/QFT neg=10; exact McNemar p=0.00195
+   Cohen kappa 0.041 (95% CI -0.277 to 0.359, normal approximation)
 
 Exploratory/descriptive. Small paired counts: interpret kappa and McNemar cautiously.

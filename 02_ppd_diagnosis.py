@@ -1,16 +1,22 @@
 #!/usr/bin/env python3
 """Question 1: Does PPD accurately diagnose NTM?
 
-Reads the labeled REDCap export (never modifies it) and writes everything to a
-folder named 02_PPD_diagnosis next to the workbook.
+Reads the RAW-coded REDCap CSV export (never modifies it) and writes everything
+to a folder named 02_PPD_diagnosis next to the CSV.
 
-Run:   python 02_ppd_diagnosis.py
-   or: python 02_ppd_diagnosis.py "C:\\path\\to\\IncidenceGeographicD_DATA_LABELS_2026-12-02_1502.xlsx"
-Needs: pandas, openpyxl, numpy, scipy, matplotlib
+Confirmed NTM = inclusion_criteria___1 = 1 (positive NTM culture criterion)
+                OR any positive NTM result in biop_pcr_results (free text,
+                any repeating intervention instance).
+
+Run (no arguments, if the CSV is in the same folder as this script):
+    python 02_ppd_diagnosis.py
+Or with a path:
+    python 02_ppd_diagnosis.py "C:\\path\\to\\IncidenceGeographicD_DATA_2026-12-06_1834.csv"
+
+Needs: pandas, numpy, scipy, matplotlib
 """
 import argparse
-import hashlib
-import json
+import re
 from pathlib import Path
 
 import numpy as np
@@ -20,54 +26,80 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
-FILENAME = 'IncidenceGeographicD_DATA_LABELS_2026-12-02_1502.xlsx'
-HEADER_HASH = '9cc4515e6c6fc582a1d398b75630e54de72f92d69d7e9a45ea0fd17bf754cbc3'
 OUT_NAME = '02_PPD_diagnosis'
+POS, NEG = 1, 0          # ppd / quant_gold codes; 9 = not obtained
+NOT_OBTAINED = 9
+NEEDED = ['record_id', 'redcap_repeat_instrument', 'inclusion_criteria___1',
+          'inclusion_criteria___10', 'ppd', 'quant_gold', 'biop_pcr_results']
 
-# Zero-based column positions in this exact export (verified by the header hash)
-C_ID, C_REP = 0, 1
-C_CULT = 39      # Inclusion Criteria (choice=Positive NTM Culture)      -> inclusion_criteria___1
-C_NONE = 43      # Inclusion Criteria (choice=None of the above)         -> inclusion_criteria___10
-C_QG = 106       # Quant gold
-C_PPD = 108      # PPD
-
-POS, NEG, NOTOB = 'positive (+)', 'negative (-)', 'not obtained'
+# ---------------- PCR free-text classification ----------------
+NEG_START = re.compile(r'^\s*(no\b|negative)', re.I)
+NOT_REPORTED = re.compile(r'not reported', re.I)
+NTM_WORDS = re.compile(r'mycobacter|\bmac\b|avium|intracellulare|haemophilum|'
+                       r'hemaphilium|chelonae|abscessus|fortuitum|szulgai|'
+                       r'atypical', re.I)
 
 
-def clean(x):
-    if pd.isna(x):
+def classify_pcr(txt):
+    """Return 'positive', 'negative', or 'unclassified' for one free-text PCR entry."""
+    if pd.isna(txt) or not str(txt).strip():
         return pd.NA
-    if isinstance(x, str):
-        return x.strip() or pd.NA
-    return x
+    t = str(txt).strip()
+    if NOT_REPORTED.search(t):
+        return pd.NA               # 'Not reported' = no result, not a negative
+    if NEG_START.search(t):
+        return 'negative'          # e.g. No / negative / No (negative for TB and MAC)
+    if NTM_WORDS.search(t):
+        return 'positive'          # e.g. MAC, M. avium, + for atypical mycobacteria
+    return 'unclassified'
 
 
+# ---------------- loading ----------------
 def load(path):
-    raw = pd.read_excel(path, header=None, engine='openpyxl', dtype=object, keep_default_na=False)
-    sig = hashlib.sha256(json.dumps(raw.iloc[0].tolist(), ensure_ascii=False,
-                                    separators=(',', ':')).encode()).hexdigest()
-    if sig != HEADER_HASH:
-        raise SystemExit('Column layout differs from the 2026-12-02 1502 export. Nothing written.')
-    data = raw.iloc[1:].apply(lambda s: s.map(clean)).dropna(how='all')
-    base = data[data[C_REP].isna()].copy()          # one row per patient (non-repeating forms)
-    if base[C_ID].duplicated().any():
+    path = Path(path)
+    if path.suffix.lower() in ('.xlsx', '.xls'):
+        raw = pd.read_excel(path, dtype=object)
+    else:
+        raw = pd.read_csv(path, dtype=object, keep_default_na=False, na_values=[''])
+    missing = [c for c in NEEDED if c not in raw.columns]
+    if missing:
+        raise SystemExit('Missing columns (this script needs the RAW-coded export, '
+                         'not the labels export): ' + ', '.join(missing))
+    raw = raw.map(lambda x: x.strip() if isinstance(x, str) and x.strip() else
+                  (pd.NA if (isinstance(x, str) or pd.isna(x)) else x))
+
+    base = raw[raw['redcap_repeat_instrument'].isna()].copy()     # one row per patient
+    if base['record_id'].duplicated().any():
         raise SystemExit('Duplicate patient rows. Nothing written.')
-    return pd.DataFrame({
-        'record_id': base[C_ID].values,
-        'culture_criterion': base[C_CULT].values,   # Checked / Unchecked
-        'none_of_above': base[C_NONE].values,
-        'ppd': base[C_PPD].values,
-        'quant_gold': base[C_QG].values,
+
+    # PCR text lives in repeating intervention instances
+    rep = raw[raw['redcap_repeat_instrument'].notna()].copy()
+    rep['pcr_class'] = rep['biop_pcr_results'].map(classify_pcr)
+    pcr_pos = rep.loc[rep['pcr_class'] == 'positive'].groupby('record_id').size()
+    pcr_any = rep.loc[rep['pcr_class'].notna()].groupby('record_id').size()
+    unclassified = rep.loc[rep['pcr_class'] == 'unclassified',
+                           ['record_id', 'biop_pcr_results']]
+
+    df = pd.DataFrame({
+        'record_id': base['record_id'].values,
+        'culture_criterion': pd.to_numeric(base['inclusion_criteria___1']).values,
+        'none_of_above': pd.to_numeric(base['inclusion_criteria___10']).values,
+        'ppd': pd.to_numeric(base['ppd']).values,
+        'quant_gold': pd.to_numeric(base['quant_gold']).values,
     })
+    df['pcr_positive'] = df['record_id'].isin(pcr_pos.index).astype(int)
+    df['pcr_text_present'] = df['record_id'].isin(pcr_any.index).astype(int)
+    return df, rep, unclassified
 
 
+# ---------------- stats helpers ----------------
 def cp_ci(k, n):
     z = st.binomtest(int(k), int(n)).proportion_ci(method='exact')   # Clopper-Pearson
     return z.low, z.high
 
 
 def two_by_two(a, b, labels=(NEG, POS)):
-    """rows = a (first test), cols = b (second test); order: negative, positive."""
+    """rows = first test, cols = second test; order: negative, positive."""
     return np.array([[int(((a == i) & (b == j)).sum()) for j in labels] for i in labels])
 
 
@@ -79,119 +111,130 @@ def agreement(t):
     po = np.trace(t) / n
     pe = (t.sum(axis=0) * t.sum(axis=1)).sum() / n ** 2
     out['percent_agreement'] = po
-    b, c = t[0, 1], t[1, 0]    # discordant cells
+    b, c = t[0, 1], t[1, 0]           # discordant cells
     out['discordant_ppdNeg_qgPos'] = int(b)
     out['discordant_ppdPos_qgNeg'] = int(c)
-    out['mcnemar_exact_p'] = 1.0 if b + c == 0 else st.binomtest(int(min(b, c)), int(b + c), 0.5).pvalue
+    out['mcnemar_exact_p'] = 1.0 if b + c == 0 else \
+        st.binomtest(int(min(b, c)), int(b + c), 0.5).pvalue
     if pe < 1:
         kappa = (po - pe) / (1 - pe)
         se = np.sqrt(po * (1 - po) / (n * (1 - pe) ** 2))
-        out.update(cohen_kappa=kappa, kappa_ci_low=kappa - 1.96 * se, kappa_ci_high=kappa + 1.96 * se)
+        out['cohen_kappa'] = kappa
+        out['kappa_ci_low'] = kappa - 1.96 * se
+        out['kappa_ci_high'] = kappa + 1.96 * se
     else:
-        out['kappa_note'] = 'undefined (a test has no variation among paired results)'
+        out['kappa_note'] = 'not estimable (no variation in one or both tests)'
     return out
 
 
+# ---------------- main analysis ----------------
 def run(src, outdir):
-    d = load(src)
+    outdir = Path(outdir)
     outdir.mkdir(parents=True, exist_ok=True)
-    notes = []
+    df, rep, unclassified = load(src)
 
-    # ---------------- Cohort flow ----------------
-    excluded = d.none_of_above.eq('Checked').fillna(False)           # met none of the inclusion criteria
-    a = d.loc[~excluded].copy()
-    confirmed = a.culture_criterion.eq('Checked').fillna(False)
-    a['confirmed_ntm'] = confirmed
-    a['ppd_result'] = a.ppd.where(a.ppd.isin([POS, NEG]))
-    a['qg_result'] = a.quant_gold.where(a.quant_gold.isin([POS, NEG]))
+    # ----- definitions -----
+    df['confirmed_ntm'] = ((df.culture_criterion == 1) | (df.pcr_positive == 1)).astype(int)
+    df['source'] = np.select(
+        [(df.culture_criterion == 1) & (df.pcr_positive == 1),
+         (df.culture_criterion == 1), (df.pcr_positive == 1)],
+        ['Culture + PCR', 'Culture only', 'PCR only'], default='Neither')
 
+    # ----- cohort flow -----
+    excl_none = df.none_of_above == 1
+    a = df[~excl_none].copy()                                  # analyzed set
+    a['ppd_result'] = a.ppd.where(a.ppd.isin([NEG, POS]))      # 9 / blank -> NaN
+    a['qg_result'] = a.quant_gold.where(a.quant_gold.isin([NEG, POS]))
+    confirmed = a.confirmed_ntm == 1
     flow = [
-        ('All patients (patient-level rows)', len(d)),
-        ('Excluded: "None of the above" inclusion criterion checked', int(excluded.sum())),
+        ('Patients in export (one row each)', len(df)),
+        ('Excluded: "None of the above" inclusion criterion', int(excl_none.sum())),
         ('Patients analyzed', len(a)),
-        ('Confirmed NTM (positive NTM culture criterion checked)', int(confirmed.sum())),
-        ('  Confirmed, PPD positive', int((confirmed & a.ppd.eq(POS)).sum())),
-        ('  Confirmed, PPD negative', int((confirmed & a.ppd.eq(NEG)).sum())),
-        ('  Confirmed, PPD not obtained', int((confirmed & a.ppd.eq(NOTOB)).sum())),
-        ('  Confirmed, PPD blank', int((confirmed & a.ppd.isna()).sum())),
-        ('Not culture-confirmed (criterion unchecked; NOT proof of non-NTM)', int((~confirmed).sum())),
+        ('  Confirmed NTM (culture criterion OR positive PCR)', int(confirmed.sum())),
+        ('    Culture criterion only', int((a.source == 'Culture only').sum())),
+        ('    PCR only (culture criterion not checked)', int((a.source == 'PCR only').sum())),
+        ('    Culture + PCR', int((a.source == 'Culture + PCR').sum())),
+        ('  Confirmed NTM with PPD positive/negative', int((confirmed & a.ppd_result.notna()).sum())),
+        ('  Confirmed NTM with PPD not obtained / blank', int((confirmed & a.ppd_result.isna()).sum())),
     ]
-    pd.DataFrame(flow, columns=['step', 'n']).to_csv(outdir / 'cohort_flow.csv', index=False, encoding='utf-8-sig')
+    pd.DataFrame(flow, columns=['step', 'n']).to_csv(outdir / 'cohort_flow.csv', index=False)
 
-    # ---------------- Sensitivity ----------------
-    cc = a[confirmed & a.ppd_result.notna()]
-    k, n = int((cc.ppd_result == POS).sum()), len(cc)
+    # ----- sensitivity -----
+    c = a[confirmed & a.ppd_result.notna()]
+    n, k = len(c), int((c.ppd_result == POS).sum())
     lo, hi = cp_ci(k, n)
-    sens = dict(metric='PPD sensitivity (confirmed NTM with positive or negative PPD)',
-                numerator=k, denominator=n, estimate=k / n, ci_low=lo, ci_high=hi,
-                method='Clopper-Pearson exact 95% CI')
-    pd.DataFrame([sens]).to_csv(outdir / 'ppd_sensitivity.csv', index=False, encoding='utf-8-sig')
+    sens_by_source = []
+    for s in ['Culture only', 'PCR only', 'Culture + PCR']:
+        sub = c[c.source == s]
+        if len(sub):
+            l, h = cp_ci((sub.ppd_result == POS).sum(), len(sub))
+            sens_by_source.append(dict(source=s, n=len(sub), ppd_pos=int((sub.ppd_result == POS).sum()),
+                                       sensitivity=(sub.ppd_result == POS).mean(), ci_low=l, ci_high=h))
+    pd.DataFrame(sens_by_source).to_csv(outdir / 'sensitivity_by_confirmation_source.csv', index=False)
 
-    # ---------------- Specificity / PPV / NPV ----------------
-    # Requires patients with a documented NEGATIVE culture/PCR. The export has no culture/PCR
-    # result fields (only whether a test was done, and the "positive culture" criterion checkbox),
-    # so an unchecked box cannot be treated as culture-negative.
-    notes.append('Specificity, PPV and NPV NOT estimated: this export has no culture or PCR result fields '
-                 '(biop_culture_results / biop_pcr_results are not exported). An unchecked "Positive NTM Culture" '
-                 'box does not establish a negative culture, so no non-NTM control group exists.')
+    # ----- specificity / PPV / NPV (non-confirmed comparison group) -----
+    ctrl = a[(~confirmed) & a.ppd_result.notna()]
+    if len(ctrl):
+        tn = int((ctrl.ppd_result == NEG).sum()); fp = int((ctrl.ppd_result == POS).sum())
+        tp, fn = k, n - k
+        sp = tn / (tn + fp)
+        spl, sph = cp_ci(tn, tn + fp)
+        ppv = tp / (tp + fp) if tp + fp else np.nan
+        npv = tn / (tn + fn) if tn + fn else np.nan
+        notes = [f'TP={tp} FN={fn} FP={fp} TN={tn}; specificity {100*sp:.1f}% '
+                 f'(exact 95% CI {100*spl:.1f}% to {100*sph:.1f}%); PPV {100*ppv:.1f}%; NPV {100*npv:.1f}%.',
+                 'CAUTION: this comparison group = patients NOT culture/PCR-confirmed. They met other '
+                 'inclusion criteria, so they are not proven NTM-negative. Treat as exploratory.']
+        pd.DataFrame([dict(TP=tp, FN=fn, FP=fp, TN=tn, specificity=sp, spec_ci_low=spl,
+                           spec_ci_high=sph, PPV=ppv, NPV=npv)]).to_csv(outdir / 'specificity_ppv_npv.csv', index=False)
+    else:
+        notes = ['No non-confirmed patients with a PPD result: specificity, PPV and NPV not estimable.']
 
-    # ---------------- PPD vs QuantiFERON ----------------
-    rows, tables = [], []
+    # ----- PPD vs QuantiFERON -----
+    rows = []
     for label, sub in [('All analyzed patients', a), ('Confirmed NTM only', a[confirmed])]:
         pair = sub[sub.ppd_result.notna() & sub.qg_result.notna()]
-        t = two_by_two(pair.ppd_result, pair.qg_result)
-        res = agreement(t)
-        res['population'] = label
-        rows.append(res)
-        tables.append(pd.DataFrame(t, index=['PPD negative', 'PPD positive'],
-                                   columns=['QuantiFERON negative', 'QuantiFERON positive']).assign(population=label))
-    agree = pd.DataFrame(rows)
-    agree = agree[['population'] + [c for c in agree.columns if c != 'population']]
-    agree.to_csv(outdir / 'ppd_vs_quantiferon_agreement.csv', index=False, encoding='utf-8-sig')
-    pd.concat(tables).to_csv(outdir / 'ppd_vs_quantiferon_2x2.csv', encoding='utf-8-sig')
+        r = agreement(two_by_two(pair.ppd_result, pair.qg_result))
+        r['population'] = label
+        rows.append(r)
+    pd.DataFrame(rows).to_csv(outdir / 'ppd_vs_quantiferon.csv', index=False)
 
-    # PPD result distribution by culture criterion (descriptive only)
-    dist = (pd.crosstab(a.culture_criterion.map({'Checked': 'Culture criterion checked (confirmed NTM)',
-                                                 'Unchecked': 'Culture criterion unchecked'}),
-                        a.ppd.fillna('blank'))
-            .reindex(columns=[POS, NEG, NOTOB, 'blank'], fill_value=0))
-    dist.to_csv(outdir / 'ppd_result_by_culture_criterion.csv', encoding='utf-8-sig')
+    # PCR classification audit
+    audit = rep[rep.pcr_class.notna()][['record_id', 'biop_pcr_results', 'pcr_class']]
+    audit.to_csv(outdir / 'pcr_text_classification_audit.csv', index=False)
+    a.to_csv(outdir / 'analysis_dataset.csv', index=False)
 
-    # ---------------- Charts ----------------
-    plt.rcParams.update({'font.size': 11})
+    # ----- figures -----
+    # Fig 1: sensitivity
+    fig, ax = plt.subplots(figsize=(5.5, 4.5))
+    p = k / n if n else 0
+    ax.bar(['PPD positive'], [100 * p], color='#2b6cb0', width=0.4)
+    ax.errorbar([0], [100 * p], yerr=[[100 * (p - lo)], [100 * (hi - p)]], color='black', capsize=8)
+    ax.set_ylim(0, 100); ax.set_ylabel('% of confirmed NTM')
+    ax.set_title(f'PPD sensitivity: {k}/{n} = {100*p:.1f}%\n(exact 95% CI {100*lo:.1f}-{100*hi:.1f}%)')
+    ax.set_xlim(-0.8, 0.8)
+    fig.tight_layout(); fig.savefig(outdir / 'fig1_ppd_sensitivity.png', dpi=150); plt.close(fig)
 
-    # 1. Sensitivity
-    fig, ax = plt.subplots(figsize=(8, 2.8))
-    ax.errorbar(k / n, 0, xerr=[[k / n - lo], [hi - k / n]], fmt='o', color='#1f4e79', capsize=5, markersize=9)
-    ax.set_xlim(0, 1)
-    ax.set_ylim(-1, 1)
-    ax.set_yticks([])
-    ax.xaxis.set_major_formatter(matplotlib.ticker.PercentFormatter(1))
-    ax.set_xlabel('Sensitivity with exact (Clopper-Pearson) 95% CI')
-    ax.set_title(f'PPD sensitivity in confirmed NTM: {k}/{n} = {100*k/n:.1f}% ({100*lo:.1f}% to {100*hi:.1f}%)')
-    ax.axvline(0.5, color='lightgray', ls='--', lw=1)
-    fig.tight_layout()
-    fig.savefig(outdir / 'fig1_ppd_sensitivity.png', dpi=150)
-    plt.close(fig)
-
-    # 2. PPD results by confirmed status
-    fig, ax = plt.subplots(figsize=(9, 4))
-    colors = {POS: '#c0392b', NEG: '#2e86c1', NOTOB: '#bdc3c7', 'blank': '#ecf0f1'}
+    # Fig 2: PPD result by confirmation source
+    order = ['Culture + PCR', 'Culture only', 'PCR only', 'Neither']
+    dist = (a[a.ppd_result.notna()].assign(PPD=lambda x: x.ppd_result.map({POS: 'positive', NEG: 'negative'}))
+            .groupby(['source', 'PPD']).size().unstack(fill_value=0)
+            .reindex(index=order, columns=['negative', 'positive'], fill_value=0))
+    fig, ax = plt.subplots(figsize=(8, 4))
     left = np.zeros(len(dist))
-    for col in dist.columns:
-        bars = ax.barh(dist.index, dist[col], left=left, color=colors[col], label=col, edgecolor='white')
-        for r, v, l in zip(bars, dist[col], left):
+    for col, colr in [('negative', '#a0aec0'), ('positive', '#c05621')]:
+        bars = ax.barh(dist.index, dist[col].values, left=left, color=colr, label=col)
+        for rect, v, l in zip(bars, dist[col].values, left):
             if v > 0:
-                ax.text(l + v / 2, r.get_y() + r.get_height() / 2, str(v), ha='center', va='center', fontsize=10)
+                ax.text(l + v / 2, rect.get_y() + rect.get_height() / 2, str(v),
+                        ha='center', va='center', fontsize=10)
         left += dist[col].values
-    ax.set_xlabel('Patients')
-    ax.set_title('PPD result by culture criterion')
+    ax.invert_yaxis()
+    ax.set_xlabel('Patients with PPD result'); ax.set_title('PPD result by NTM confirmation source')
     ax.legend(title='PPD', loc='lower right')
-    fig.tight_layout()
-    fig.savefig(outdir / 'fig2_ppd_result_by_culture_criterion.png', dpi=150)
-    plt.close(fig)
+    fig.tight_layout(); fig.savefig(outdir / 'fig2_ppd_result_by_confirmation_source.png', dpi=150); plt.close(fig)
 
-    # 3. PPD vs QuantiFERON agreement heatmaps
+    # Fig 3: PPD vs QuantiFERON heatmaps
     fig, axes = plt.subplots(1, 2, figsize=(11, 4.6))
     for ax, (label, sub) in zip(axes, [('All analyzed patients', a), ('Confirmed NTM only', a[confirmed])]):
         pair = sub[sub.ppd_result.notna() & sub.qg_result.notna()]
@@ -201,8 +244,7 @@ def run(src, outdir):
             for j in range(2):
                 ax.text(j, i, t[i, j], ha='center', va='center', fontsize=16,
                         color='white' if t[i, j] > t.max() / 2 else 'black')
-        ax.set_xticks([0, 1], ['QFT neg', 'QFT pos'])
-        ax.set_yticks([0, 1], ['PPD neg', 'PPD pos'])
+        ax.set_xticks([0, 1], ['QFT neg', 'QFT pos']); ax.set_yticks([0, 1], ['PPD neg', 'PPD pos'])
         r = agreement(t)
         sub_t = f"n={r['n_pairs']}"
         if 'cohen_kappa' in r:
@@ -211,54 +253,215 @@ def run(src, outdir):
             sub_t += f" | McNemar p={r['mcnemar_exact_p']:.3g}"
         ax.set_title(f'{label}\n{sub_t}', fontsize=10)
     fig.suptitle('PPD vs QuantiFERON Gold (paired positive/negative results only)')
-    fig.tight_layout()
-    fig.savefig(outdir / 'fig3_ppd_vs_quantiferon.png', dpi=150)
-    plt.close(fig)
+    fig.tight_layout(); fig.savefig(outdir / 'fig3_ppd_vs_quantiferon.png', dpi=150); plt.close(fig)
 
-    # ---------------- Summary text ----------------
+    # ----- summary text -----
     lines = ['Q1. Does PPD accurately diagnose NTM?', '=' * 40, '',
              'DEFINITIONS',
-             '- Confirmed NTM = "Positive NTM Culture" inclusion criterion checked (inclusion_criteria___1).',
-             '  Culture/PCR result text is not in this export, so no other confirmation source is available.',
+             '- Confirmed NTM = "Positive NTM Culture" inclusion criterion checked (inclusion_criteria___1)',
+             '  OR at least one positive NTM result in the biop_pcr_results free text (any intervention instance).',
+             '- PCR text counted positive if it names an NTM / mycobacterium / MAC / avium / intracellulare /',
+             '  haemophilum / chelonae / abscessus; counted negative if it starts with No / Negative; "Not reported" is treated as no result.',
+             '  Every classification is listed in pcr_text_classification_audit.csv.',
              '- Excluded: "None of the above" inclusion criterion checked (inclusion_criteria___10).',
-             '- PPD "not obtained" and blank are excluded from sensitivity; they are not treated as negative.', '',
+             '- PPD "not obtained" (9) and blank are excluded from sensitivity; they are not treated as negative.', '',
              'COHORT FLOW']
-    lines += [f'  {s}: {v}' for s, v in flow]
+    lines += [f' {s}: {v}' for s, v in flow]
     lines += ['', 'SENSITIVITY',
-              f'  {k}/{n} = {100*k/n:.1f}% (exact 95% CI {100*lo:.1f}% to {100*hi:.1f}%)', '',
-              'SPECIFICITY / PPV / NPV', '  ' + notes[0], '', 'PPD vs QUANTIFERON GOLD']
+              f' {k}/{n} = {100*k/n:.1f}% (exact 95% CI {100*lo:.1f}% to {100*hi:.1f}%)']
+    for r in sens_by_source:
+        lines.append(f"   {r['source']}: {r['ppd_pos']}/{r['n']} = {100*r['sensitivity']:.1f}% "
+                     f"(95% CI {100*r['ci_low']:.1f}% to {100*r['ci_high']:.1f}%)")
+    lines += ['', 'SPECIFICITY / PPV / NPV'] + [' ' + s for s in notes] + ['', 'PPD vs QUANTIFERON GOLD']
     for r in rows:
-        lines.append(f"  {r['population']}: n={r['n_pairs']}")
+        lines.append(f" {r['population']}: n={r['n_pairs']}")
         if r['n_pairs']:
-            lines.append(f"    % agreement {100*r['percent_agreement']:.1f}; PPD neg/QFT pos={r['discordant_ppdNeg_qgPos']}; "
+            lines.append(f"   % agreement {100*r['percent_agreement']:.1f}; PPD neg/QFT pos={r['discordant_ppdNeg_qgPos']}; "
                          f"PPD pos/QFT neg={r['discordant_ppdPos_qgNeg']}; exact McNemar p={r['mcnemar_exact_p']:.3g}")
             if 'cohen_kappa' in r:
-                lines.append(f"    Cohen kappa {r['cohen_kappa']:.3f} (95% CI {r['kappa_ci_low']:.3f} to {r['kappa_ci_high']:.3f}, "
-                             'normal approximation)')
+                lines.append(f"   Cohen kappa {r['cohen_kappa']:.3f} (95% CI {r['kappa_ci_low']:.3f} to "
+                             f"{r['kappa_ci_high']:.3f}, normal approximation)")
             else:
-                lines.append('    Cohen kappa: ' + r['kappa_note'])
+                lines.append('   Cohen kappa: ' + r['kappa_note'])
+    if len(unclassified):
+        lines += ['', 'PCR TEXT NOT CLASSIFIED (review these):']
+        lines += [f"   {r.record_id}: {r.biop_pcr_results}" for r in unclassified.itertuples()]
     lines += ['', 'Exploratory/descriptive. Small paired counts: interpret kappa and McNemar cautiously.']
     (outdir / 'summary.txt').write_text('\n'.join(lines), encoding='utf-8')
     print('\n'.join(lines))
+    run_all_ntm(a, outdir)   # <-- ADD-ON: all NTM incl. clinically diagnosed
     print(f'\nAll results and charts written to: {outdir.resolve()}')
+
+
+# =====================================================================
+# ADD-ON: ALL NTM infections, including clinically diagnosed patients
+# =====================================================================
+ALL_FIG = 'ALL_NTM_incl_clinical_diagnoses_figure.png'
+
+
+def run_all_ntm(a, outdir):
+    """All NTM patients = everyone analyzed (not 'None of the above').
+    Split into: lab-confirmed (culture criterion and/or positive PCR) vs
+    clinical/other (neither culture nor PCR; diagnosed clinically or another way).
+    No non-NTM controls exist here, so only PPD positivity (sensitivity) is estimated."""
+    a = a.copy()
+    a['group'] = np.where(a.confirmed_ntm == 1, 'Lab-confirmed\n(culture and/or PCR)',
+                          'Clinical / other\n(no culture, no PCR)')
+    G_LAB, G_CLIN = sorted(a.group.unique(), key=lambda x: x.startswith('Clinical'))
+    a['ppd_status'] = np.select(
+        [a.ppd == POS, a.ppd == NEG, a.ppd == NOT_OBTAINED],
+        ['positive', 'negative', 'not obtained'], default='blank')
+
+    def pos_stats(sub):
+        v = sub[sub.ppd_result.notna()]
+        n, k = len(v), int((v.ppd_result == POS).sum())
+        if n == 0:
+            return dict(n_total=len(sub), n_ppd=0, k_pos=0, pct=np.nan, lo=np.nan, hi=np.nan)
+        lo, hi = cp_ci(k, n)
+        return dict(n_total=len(sub), n_ppd=n, k_pos=k, pct=k / n, lo=lo, hi=hi)
+
+    res = {'All NTM (incl. clinical)': pos_stats(a),
+           'Lab-confirmed (culture and/or PCR)': pos_stats(a[a.group == G_LAB]),
+           'Clinical / other (no culture, no PCR)': pos_stats(a[a.group == G_CLIN])}
+    tab = pd.DataFrame(res).T
+    tab.to_csv(outdir / 'all_ntm_ppd_positivity.csv')
+
+    # lab-confirmed vs clinical: Fisher exact on PPD positive/negative
+    L = a[(a.group == G_LAB) & a.ppd_result.notna()]
+    C = a[(a.group == G_CLIN) & a.ppd_result.notna()]
+    f2 = [[int((L.ppd_result == POS).sum()), int((L.ppd_result == NEG).sum())],
+          [int((C.ppd_result == POS).sum()), int((C.ppd_result == NEG).sum())]]
+    fisher_p = st.fisher_exact(f2)[1] if (len(L) and len(C)) else np.nan
+
+    # PPD vs QuantiFERON in all NTM
+    pair = a[a.ppd_result.notna() & a.qg_result.notna()]
+    t_all = two_by_two(pair.ppd_result, pair.qg_result)
+    r_all = agreement(t_all)
+    pd.DataFrame([r_all]).to_csv(outdir / 'all_ntm_ppd_vs_quantiferon.csv', index=False)
+
+    # ---------------- ONE combined figure ----------------
+    fig = plt.figure(figsize=(15, 12.5))
+    gs = fig.add_gridspec(3, 2, height_ratios=[1, 1, 0.38], hspace=0.7, wspace=0.28)
+    fig.suptitle('ALL NTM infections - INCLUDES clinically diagnosed patients\n'
+                 '(not limited to culture- or PCR-confirmed cases)', fontsize=16, fontweight='bold', color='#9c2b2b')
+
+    # A: composition
+    ax = fig.add_subplot(gs[0, 0])
+    order = ['Culture + PCR', 'Culture only', 'PCR only', 'Neither']
+    names = ['Culture + PCR', 'Culture only', 'PCR only', 'Clinical / other\n(neither)']
+    cnt = [int((a.source == o).sum()) for o in order]
+    cols = ['#2b6cb0', '#4299e1', '#63b3ed', '#c05621']
+    bars = ax.bar(names, cnt, color=cols)
+    for b_, v in zip(bars, cnt):
+        ax.text(b_.get_x() + b_.get_width() / 2, v, str(v), ha='center', va='bottom', fontsize=11)
+    ax.set_ylabel('Patients'); ax.set_title(f'A. How each NTM patient was identified (n={len(a)})', fontsize=11)
+    ax.tick_params(axis='x', labelsize=9)
+
+    # B: PPD positivity with CI
+    ax = fig.add_subplot(gs[0, 1])
+    labs = ['All NTM\n(incl. clinical)', 'Lab-confirmed', 'Clinical / other']
+    vals = list(res.values())
+    ypos = [100 * v['pct'] if v['n_ppd'] else 0 for v in vals]
+    lo_e = [100 * (v['pct'] - v['lo']) if v['n_ppd'] else 0 for v in vals]
+    hi_e = [100 * (v['hi'] - v['pct']) if v['n_ppd'] else 0 for v in vals]
+    ax.bar(labs, ypos, color=['#553c9a', '#2b6cb0', '#c05621'], width=0.55)
+    ax.errorbar(range(3), ypos, yerr=[lo_e, hi_e], fmt='none', color='black', capsize=7)
+    for i, v in enumerate(vals):
+        ax.text(i, min(ypos[i] + hi_e[i] + 2, 97), f"{v['k_pos']}/{v['n_ppd']}", ha='center', fontsize=10)
+    ax.set_ylim(0, 105); ax.set_ylabel('% PPD positive (of PPD pos/neg)')
+    ttl = 'B. PPD positivity (exact 95% CI)'
+    if not np.isnan(fisher_p):
+        ttl += f'\nLab-confirmed vs clinical: Fisher p={fisher_p:.3g}'
+    ax.set_title(ttl, fontsize=11)
+
+    # C: PPD status counts by group
+    ax = fig.add_subplot(gs[1, 0])
+    cats = ['positive', 'negative', 'not obtained', 'blank']
+    ccol = ['#c05621', '#a0aec0', '#e2e8f0', '#f7fafc']
+    grp = [('All NTM', a), ('Lab-confirmed', a[a.group == G_LAB]), ('Clinical / other', a[a.group == G_CLIN])]
+    left = np.zeros(3)
+    for cat, cc in zip(cats, ccol):
+        v = np.array([int((g.ppd_status == cat).sum()) for _, g in grp])
+        br = ax.barh([n for n, _ in grp], v, left=left, color=cc, edgecolor='#718096', label=cat)
+        for r_, vv, l_ in zip(br, v, left):
+            if vv > 0:
+                ax.text(l_ + vv / 2, r_.get_y() + r_.get_height() / 2, str(vv), ha='center', va='center', fontsize=9)
+        left += v
+    ax.invert_yaxis(); ax.set_xlabel('Patients')
+    ax.set_title('C. PPD result status (not obtained / blank are NOT counted as negative)', fontsize=11)
+    ax.legend(title='PPD', loc='upper center', bbox_to_anchor=(0.5, -0.18), ncol=4, fontsize=8)
+
+    # D: PPD vs QuantiFERON, all NTM
+    ax = fig.add_subplot(gs[1, 1])
+    ax.imshow(t_all, cmap='Blues', vmin=0, vmax=max(1, t_all.max()), aspect='equal')
+    for i in range(2):
+        for j in range(2):
+            ax.text(j, i, t_all[i, j], ha='center', va='center', fontsize=18,
+                    color='white' if t_all[i, j] > t_all.max() / 2 else 'black')
+    ax.set_xticks([0, 1], ['QFT neg', 'QFT pos']); ax.set_yticks([0, 1], ['PPD neg', 'PPD pos'])
+    sub_t = f"n={r_all['n_pairs']}"
+    if 'cohen_kappa' in r_all:
+        sub_t += f" | kappa {r_all['cohen_kappa']:.2f} ({r_all['kappa_ci_low']:.2f} to {r_all['kappa_ci_high']:.2f})"
+    if 'mcnemar_exact_p' in r_all:
+        sub_t += f" | McNemar p={r_all['mcnemar_exact_p']:.3g}"
+    ax.set_title('D. PPD vs QuantiFERON, all NTM (paired pos/neg only)\n' + sub_t, fontsize=10)
+
+    # Explanation box
+    ax = fig.add_subplot(gs[2, :]); ax.axis('off')
+    expl = ('WHAT THIS FIGURE SHOWS: Every panel includes ALL NTM patients, i.e. patients with a culture- or PCR-confirmed '
+            'infection PLUS patients diagnosed clinically or by another route (no positive culture criterion and no positive PCR). '
+            'Only patients who checked "None of the above" are excluded.\n'
+            'The separate figures fig1-fig3 are different: they restrict "confirmed NTM" to culture and/or PCR.\n'
+            'LIMITS: PPD "not obtained" and blank are excluded from the positivity percentages. There are no proven non-NTM controls '
+            'in this analysis, so only PPD positivity (sensitivity-type) is estimated, not specificity, PPV or NPV. '
+            'Clinical/other patients have no lab confirmation, so some may not be true NTM; compare panel B groups with caution.')
+    ax.text(0.0, 1.0, expl, ha='left', va='top', fontsize=10, wrap=True,
+            bbox=dict(boxstyle='round', facecolor='#fff5f5', edgecolor='#9c2b2b'))
+    fig.savefig(outdir / ALL_FIG, dpi=150, bbox_inches='tight')
+    plt.close(fig)
+
+    # ---------------- summary text ----------------
+    lines = ['', '=' * 60, 'ALL NTM INFECTIONS (INCLUDING CLINICALLY DIAGNOSED)', '=' * 60,
+             'Definition: all analyzed patients (everyone except "None of the above").',
+             '  Lab-confirmed = culture criterion and/or positive PCR; Clinical/other = neither.',
+             f'  n = {len(a)} (lab-confirmed {int((a.group == G_LAB).sum())}; '
+             f'clinical/other {int((a.group == G_CLIN).sum())})', '', 'PPD POSITIVITY']
+    for name, v in res.items():
+        if v['n_ppd']:
+            lines.append(f"  {name}: {v['k_pos']}/{v['n_ppd']} = {100*v['pct']:.1f}% "
+                         f"(exact 95% CI {100*v['lo']:.1f}% to {100*v['hi']:.1f}%); PPD pos/neg available for {v['n_ppd']} of {v['n_total']}")
+        else:
+            lines.append(f"  {name}: no PPD pos/neg results")
+    if not np.isnan(fisher_p):
+        lines.append(f'  Lab-confirmed vs clinical/other PPD positivity: Fisher exact p={fisher_p:.3g}')
+    lines += ['', 'PPD vs QUANTIFERON (all NTM)', f"  n={r_all['n_pairs']}"]
+    if r_all['n_pairs']:
+        lines.append(f"  % agreement {100*r_all['percent_agreement']:.1f}; PPD neg/QFT pos={r_all['discordant_ppdNeg_qgPos']}; "
+                     f"PPD pos/QFT neg={r_all['discordant_ppdPos_qgNeg']}; exact McNemar p={r_all['mcnemar_exact_p']:.3g}")
+        if 'cohen_kappa' in r_all:
+            lines.append(f"  Cohen kappa {r_all['cohen_kappa']:.3f} (95% CI {r_all['kappa_ci_low']:.3f} to {r_all['kappa_ci_high']:.3f})")
+    lines += ['', 'No non-NTM controls in this analysis: specificity/PPV/NPV are not estimated.',
+              f'Figure: {ALL_FIG}']
+    txt = '\n'.join(lines)
+    (outdir / 'summary_all_ntm.txt').write_text(txt, encoding='utf-8')
+    print(txt)
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('xlsx', type=Path, nargs='?')
+    ap.add_argument('csv', type=Path, nargs='?')
     ap.add_argument('--out-dir', type=Path)
     a = ap.parse_args()
-    if a.xlsx:
-        src = a.xlsx.expanduser()
+    if a.csv:
+        src = a.csv.expanduser()
     else:
         here = Path(__file__).resolve().parent
-        cands = [here / FILENAME,
-                 Path('/Users/tyskyles/Mayo/Research/Weidermann Lab/Atypical Myco Code') / FILENAME]
-        src = next((p for p in cands if p.is_file()), None)
+        found = sorted(p for p in here.glob('IncidenceGeographicD_DATA_*.csv') if 'LABELS' not in p.name)
+        src = found[-1] if found else None
         if src is None:
-            ap.error('Workbook not found. Put it next to this script or pass its full path.')
+            ap.error('CSV not found. Put it next to this script or pass its full path in quotes.')
     if not src.is_file():
-        ap.error(f'Workbook not found: {src}')
+        ap.error(f'File not found: {src}')
     run(src, a.out_dir or src.parent / OUT_NAME)
 
 

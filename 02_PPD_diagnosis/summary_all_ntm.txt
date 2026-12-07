@@ -1,0 +1,21 @@
+
+============================================================
+ALL NTM INFECTIONS (INCLUDING CLINICALLY DIAGNOSED)
+============================================================
+Definition: all analyzed patients (everyone except "None of the above").
+  Lab-confirmed = culture criterion and/or positive PCR; Clinical/other = neither.
+  n = 442 (lab-confirmed 91; clinical/other 351)
+
+PPD POSITIVITY
+  All NTM (incl. clinical): 65/147 = 44.2% (exact 95% CI 36.0% to 52.6%); PPD pos/neg available for 147 of 442
+  Lab-confirmed (culture and/or PCR): 23/46 = 50.0% (exact 95% CI 34.9% to 65.1%); PPD pos/neg available for 46 of 91
+  Clinical / other (no culture, no PCR): 42/101 = 41.6% (exact 95% CI 31.9% to 51.8%); PPD pos/neg available for 101 of 351
+  Lab-confirmed vs clinical/other PPD positivity: Fisher exact p=0.374
+
+PPD vs QUANTIFERON (all NTM)
+  n=35
+  % agreement 37.1; PPD neg/QFT pos=1; PPD pos/QFT neg=21; exact McNemar p=1.1e-05
+  Cohen kappa -0.024 (95% CI -0.285 to 0.237)
+
+No non-NTM controls in this analysis: specificity/PPV/NPV are not estimated.
+Figure: ALL_NTM_incl_clinical_diagnoses_figure.png

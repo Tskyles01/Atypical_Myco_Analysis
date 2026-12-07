@@ -1,0 +1,1828 @@
+﻿instrument,field,field_label,value,n_entries,n_unique_patients
+interventionsmanagement,biop_culture_results,Free text,Negative,123,106
+interventionsmanagement,biop_culture_results,Free text,Mycobacterium avium complex,29,27
+interventionsmanagement,biop_culture_results,Free text,No growth,14,13
+interventionsmanagement,biop_culture_results,Free text,No growth after 60 days,11,11
+interventionsmanagement,biop_culture_results,Free text,Positive for MAC,11,10
+interventionsmanagement,biop_culture_results,Free text,Mycobacterium avium,9,9
+interventionsmanagement,biop_culture_results,Free text,Coagulase negative staphylococcus,7,7
+interventionsmanagement,biop_culture_results,Free text,Mycobacterium avium +,7,5
+interventionsmanagement,biop_culture_results,Free text,Staphylococcus aureus,7,7
+interventionsmanagement,biop_culture_results,Free text,positive for mycobacterium avium,5,5
+interventionsmanagement,biop_culture_results,Free text,AFB negative,4,3
+interventionsmanagement,biop_culture_results,Free text,MYCOBACTERIUM AVIUM COMPLEX Identified by DNA Probe,4,4
+interventionsmanagement,biop_culture_results,Free text,Positive for Mycobacterium Avium Complex,4,4
+interventionsmanagement,biop_culture_results,Free text,light growth mycobacterium avium complex,3,3
+interventionsmanagement,biop_culture_results,Free text,MAC,3,3
+interventionsmanagement,biop_culture_results,Free text,Mycobacterium avium complex +,3,3
+interventionsmanagement,biop_culture_results,Free text,Mycobacterium intracellulare,3,3
+interventionsmanagement,biop_culture_results,Free text,AFB and mycobacterial culture negative,2,2
+interventionsmanagement,biop_culture_results,Free text,Coagulase negative staphylococcus  Mycobacterium avium complex,2,2
+interventionsmanagement,biop_culture_results,Free text,Mycobacterium avium  Coagulase negative staphylococcus,2,2
+interventionsmanagement,biop_culture_results,Free text,Mycobacterium avium complex  Coagulase negative staphylococcus,2,2
+interventionsmanagement,biop_culture_results,Free text,Negative for all,2,2
+interventionsmanagement,biop_culture_results,Free text,Negative.,2,2
+interventionsmanagement,biop_culture_results,Free text,No acid-fast bacilli isolated,2,2
+interventionsmanagement,biop_culture_results,Free text,No growth.,2,2
+interventionsmanagement,biop_culture_results,Free text,Positive AFB,2,2
+interventionsmanagement,biop_culture_results,Free text,'+1  Staphylococcus aureus  +1   normal skin flora,1,1
+interventionsmanagement,biop_culture_results,Free text,'+mycobacterium haemophilum   AFB negative,1,1
+interventionsmanagement,biop_culture_results,Free text,acid fast bacilli,1,1
+interventionsmanagement,biop_culture_results,Free text,ACID FAST BACILLI ISOLATED,1,1
+interventionsmanagement,biop_culture_results,Free text,"acid fast bacilli positive, Mycobacterium avium",1,1
+interventionsmanagement,biop_culture_results,Free text,AFB +,1,1
+interventionsmanagement,biop_culture_results,Free text,AFB negative  no growth,1,1
+interventionsmanagement,biop_culture_results,Free text,"AFB negative. Prevotella, H.influenza, strep viridans",1,1
+interventionsmanagement,biop_culture_results,Free text,AFB positive,1,1
+interventionsmanagement,biop_culture_results,Free text,"AFB, mycobacterial culture all negative",1,1
+interventionsmanagement,biop_culture_results,Free text,All negative,1,1
+interventionsmanagement,biop_culture_results,Free text,anaerobic and aerobic cultures negative,1,1
+interventionsmanagement,biop_culture_results,Free text,anaerobic culture negative,1,1
+interventionsmanagement,biop_culture_results,Free text,anaerobic cultures negative,1,1
+interventionsmanagement,biop_culture_results,Free text,Bacterial culture negative,1,1
+interventionsmanagement,biop_culture_results,Free text,bacterial cultures negative,1,1
+interventionsmanagement,biop_culture_results,Free text,coag negative staphylococcus 1+  No mycobacterial growth,1,1
+interventionsmanagement,biop_culture_results,Free text,Coagulase neegative staphylococcus,1,1
+interventionsmanagement,biop_culture_results,Free text,Coagulase negative staphylococcus  Anaerobic gram positive cocci,1,1
+interventionsmanagement,biop_culture_results,Free text,Coagulase negative staphylococcus  Mycobacteria avium complex,1,1
+interventionsmanagement,biop_culture_results,Free text,Coagulase-negative staphylococcus,1,1
+interventionsmanagement,biop_culture_results,Free text,Coagulase-negative staphylococcus aureus,1,1
+interventionsmanagement,biop_culture_results,Free text,Coagulase-negative Staphylococcus species,1,1
+interventionsmanagement,biop_culture_results,Free text,culture negative,1,1
+interventionsmanagement,biop_culture_results,Free text,culture positive for Mycobacterium avium complex,1,1
+interventionsmanagement,biop_culture_results,Free text,"Cultures - for bacteria, fungi, and mycobacteria",1,1
+interventionsmanagement,biop_culture_results,Free text,"Cultures grew mycobacterium avium complex, susceptibilities pending, and Staph aureus (MRSA).",1,1
+interventionsmanagement,biop_culture_results,Free text,Enterococcus faecalis from broth only,1,1
+interventionsmanagement,biop_culture_results,Free text,Everything (-) besides staph epidermidis +  M. tuberculosis PCR also -,1,1
+interventionsmanagement,biop_culture_results,Free text,Few acid-fast bacilli seen   light growth Mycobacterium Haemophilum,1,1
+interventionsmanagement,biop_culture_results,Free text,growth of Mycobacterium avium,1,1
+interventionsmanagement,biop_culture_results,Free text,Haemophilus influenza,1,1
+interventionsmanagement,biop_culture_results,Free text,Heavy growth of Staphyloccus aureus (MSSA),1,1
+interventionsmanagement,biop_culture_results,Free text,"large gram positive bacilli (probable skin contaminant), no mycobacterial growth",1,1
+interventionsmanagement,biop_culture_results,Free text,Light growth Mycobacterium avium  2+ staphylococcus epidermidis,1,1
+interventionsmanagement,biop_culture_results,Free text,light growth mycobacterium haemophilum from left submandibular abscess and bilateral retropharyngeal abscess,1,1
+interventionsmanagement,biop_culture_results,Free text,light growth of Mycobacterium avium complex,1,1
+interventionsmanagement,biop_culture_results,Free text,MAC +,1,1
+interventionsmanagement,biop_culture_results,Free text,MAC complex,1,1
+interventionsmanagement,biop_culture_results,Free text,MAC+,1,1
+interventionsmanagement,biop_culture_results,Free text,Methamine silver stain is negative for fungi.  Acid-fast bacilli stains negative.,1,1
+interventionsmanagement,biop_culture_results,Free text,Mixed anaerobic flora   Mixed normal skin flora,1,1
+interventionsmanagement,biop_culture_results,Free text,mycobacteria - negative. positive for staph epi and one colony of strep mitis group (not strep pneumo),1,1
+interventionsmanagement,biop_culture_results,Free text,Mycobacteria avium complex,1,1
+interventionsmanagement,biop_culture_results,Free text,"Mycobacterial culture -, candida parapsilosis one colony",1,1
+interventionsmanagement,biop_culture_results,Free text,mycobacterial culture and AFB negative,1,1
+interventionsmanagement,biop_culture_results,Free text,Mycobacterial culture negative,1,1
+interventionsmanagement,biop_culture_results,Free text,mycobacterial culture negative. positive for pseudomonas and enterococcus faecalis,1,1
+interventionsmanagement,biop_culture_results,Free text,mycobacterium abscessus (subsepcies massiliense)  Coagulase negative staphylococcus aureus,1,1
+interventionsmanagement,biop_culture_results,Free text,Mycobacterium abscessus +,1,1
+interventionsmanagement,biop_culture_results,Free text,Mycobacterium abscessus complex +,1,1
+interventionsmanagement,biop_culture_results,Free text,Mycobacterium avian- intracellulare   note dated 3/7/2011,1,1
+interventionsmanagement,biop_culture_results,Free text,Mycobacterium avium  Coagulase-negative Staphylococcus,1,1
+interventionsmanagement,biop_culture_results,Free text,Mycobacterium avium  Streptococcus Mitis group,1,1
+interventionsmanagement,biop_culture_results,Free text,Mycobacterium avium +  Staph devriesei/haemolyticus +,1,1
+interventionsmanagement,biop_culture_results,Free text,Mycobacterium avium +  Staphylococcus Capitis +,1,1
+interventionsmanagement,biop_culture_results,Free text,MYCOBACTERIUM AVIUM COMPLEX              Identified by DNA Probe.,1,1
+interventionsmanagement,biop_culture_results,Free text,mycobacterium avium complex  coagulase negative stphylococcus,1,1
+interventionsmanagement,biop_culture_results,Free text,Mycobacterium avium complex  Staphylococcus aureus,1,1
+interventionsmanagement,biop_culture_results,Free text,Mycobacterium Avium Complex - few,1,1
+interventionsmanagement,biop_culture_results,Free text,Mycobacterium avium complex - light growth,1,1
+interventionsmanagement,biop_culture_results,Free text,mycobacterium avium complex from left neck I and D (level II),1,1
+interventionsmanagement,biop_culture_results,Free text,"mycobacterium avium complex growth (resistant to linezolid and moxifloxacin, susceptible to clarithromycin)  neisseria sp. growth (not gonorrhea or meningitidis)  strep. mitis growth (not pneumonia)  staph epi growth  gemella haemolysans growth  acremonium growth  actinomyces growth",1,1
+interventionsmanagement,biop_culture_results,Free text,"MYCOBACTERIUM AVIUM COMPLEX, Identified by DNA Probe.",1,1
+interventionsmanagement,biop_culture_results,Free text,mycobacterium avium complex. susceptible to clarithromycin,1,1
+interventionsmanagement,biop_culture_results,Free text,Mycobacterium avium complex. Warthin-Starry stain negative for Bartonella. GMS stain for fungi negative.,1,1
+interventionsmanagement,biop_culture_results,Free text,mycobacterium avium intracellulare complex,1,1
+interventionsmanagement,biop_culture_results,Free text,"Mycobacterium avium, staphylococcus aureus",1,1
+interventionsmanagement,biop_culture_results,Free text,Mycobacterium chelonae-abscessus complex,1,1
+interventionsmanagement,biop_culture_results,Free text,mycobacterium culture negative,1,1
+interventionsmanagement,biop_culture_results,Free text,mycobacterium fortuitum,1,1
+interventionsmanagement,biop_culture_results,Free text,mycobacterium haemophilum,1,1
+interventionsmanagement,biop_culture_results,Free text,MYCOBACTERIUM MARSEILLENSE,1,1
+interventionsmanagement,biop_culture_results,Free text,Mycobacterium scrofulaceum,1,1
+interventionsmanagement,biop_culture_results,Free text,mycobacterium with AFB culture negative,1,1
+interventionsmanagement,biop_culture_results,Free text,Negative - no AFB culture performed,1,1
+interventionsmanagement,biop_culture_results,Free text,Negative AFB,1,1
+interventionsmanagement,biop_culture_results,Free text,"negative AFB, mycobacterial cultures",1,1
+interventionsmanagement,biop_culture_results,Free text,negative after 42 days,1,1
+interventionsmanagement,biop_culture_results,Free text,Negative after 45 days,1,1
+interventionsmanagement,biop_culture_results,Free text,Negative for everything,1,1
+interventionsmanagement,biop_culture_results,Free text,Negative for MAC,1,1
+interventionsmanagement,biop_culture_results,Free text,Negative for myco  Positive for PAS-F staining hyphae w/ spores,1,1
+interventionsmanagement,biop_culture_results,Free text,Negative fungal and mycobacterial cultures,1,1
+interventionsmanagement,biop_culture_results,Free text,"negative mycobacterial culture, negative AFB",1,1
+interventionsmanagement,biop_culture_results,Free text,"negative, but patient was on abx at this time",1,1
+interventionsmanagement,biop_culture_results,Free text,"Negative, unknown if myco culture done",1,1
+interventionsmanagement,biop_culture_results,Free text,"Negative, unknown if myco culture done. AFB neg",1,1
+interventionsmanagement,biop_culture_results,Free text,No acid fast bacteria isolated after 5 weeks - negative,1,1
+interventionsmanagement,biop_culture_results,Free text,No acid-fast bacilli isolated.,1,1
+interventionsmanagement,biop_culture_results,Free text,No Acid-Fast Bacteria isolated at 8 weeks.,1,1
+interventionsmanagement,biop_culture_results,Free text,No AFB growth after 54 days,1,1
+interventionsmanagement,biop_culture_results,Free text,No growth after 6 weeks,1,1
+interventionsmanagement,biop_culture_results,Free text,"No growth after 60 days  Staphylococcus, coagulase negative",1,1
+interventionsmanagement,biop_culture_results,Free text,"No growth after 60 days  STAPHYLOCOCCUS, COAGULASE NEGATIVE , growth from broth only , Growth after 4 days",1,1
+interventionsmanagement,biop_culture_results,Free text,No mycobacterial growth.  Rare MRSA,1,1
+interventionsmanagement,biop_culture_results,Free text,Pending/not available..,1,1
+interventionsmanagement,biop_culture_results,Free text,Positive,1,1
+interventionsmanagement,biop_culture_results,Free text,positive   Mycobacterium avium complex,1,1
+interventionsmanagement,biop_culture_results,Free text,positive acid fast bacilli,1,1
+interventionsmanagement,biop_culture_results,Free text,Positive for coagulase + staph aureus; likely real association with atypical mycobacteria,1,1
+interventionsmanagement,biop_culture_results,Free text,POSITIVE for gram positive coccus resembling Staphylococcus,1,1
+interventionsmanagement,biop_culture_results,Free text,positive for M szulgai,1,1
+interventionsmanagement,biop_culture_results,Free text,positive for mycobacteria,1,1
+interventionsmanagement,biop_culture_results,Free text,Positive for Mycobacteria hemaphilium,1,1
+interventionsmanagement,biop_culture_results,Free text,Positive for mycobacterium,1,1
+interventionsmanagement,biop_culture_results,Free text,Positive for Mycobacterium celatum,1,1
+interventionsmanagement,biop_culture_results,Free text,Positive for mycobacterium haemophilum,1,1
+interventionsmanagement,biop_culture_results,Free text,positive microbacterium avium complex,1,1
+interventionsmanagement,biop_culture_results,Free text,"Positive, Mycobacterium Avium",1,1
+interventionsmanagement,biop_culture_results,Free text,postive for M. szulgai,1,1
+interventionsmanagement,biop_culture_results,Free text,Pseudomonas aeruginosa,1,1
+interventionsmanagement,biop_culture_results,Free text,rare staph epi,1,1
+interventionsmanagement,biop_culture_results,Free text,results not found,1,1
+interventionsmanagement,biop_culture_results,Free text,Staph epi,1,1
+interventionsmanagement,biop_culture_results,Free text,staph epi one colony. no myco growth,1,1
+interventionsmanagement,biop_culture_results,Free text,Staph epidermidis +  Cladosporium sp +  No growth on mycobacterium cultures,1,1
+interventionsmanagement,biop_culture_results,Free text,Staphylococcus epidermidis   Propionibacterium acnes  No mycobacterial growth,1,1
+interventionsmanagement,biop_culture_results,Free text,Staphylococcus saprophyticus  Viridans streptococcus,1,1
+interventionsmanagement,biop_culture_results,Free text,strep faecalis,1,1
+interventionsmanagement,biop_culture_results,Free text,Streptococcus anginosus,1,1
+interventionsmanagement,biop_pathread_oth_name,Free text,Adenoid,2,1
+interventionsmanagement,biop_pathread_oth_name,Free text,axillar lymphnode,1,1
+interventionsmanagement,biop_pathread_oth_name,Free text,Benign nerve,1,1
+interventionsmanagement,biop_pathread_oth_name,Free text,facial lesion,1,1
+interventionsmanagement,biop_pathread_oth_name,Free text,jugulodigastric,1,1
+interventionsmanagement,biop_pathread_oth_name,Free text,left facial mass,1,1
+interventionsmanagement,biop_pathread_oth_name,Free text,left neck,1,1
+interventionsmanagement,biop_pathread_oth_name,Free text,Left parotid mass,1,1
+interventionsmanagement,biop_pathread_oth_name,Free text,left submandibular sinus & tract,1,1
+interventionsmanagement,biop_pathread_oth_name,Free text,Lymph node and soft tissue left neck excision,1,1
+interventionsmanagement,biop_pathread_oth_name,Free text,lymph node right neck excision,1,1
+interventionsmanagement,biop_pathread_oth_name,Free text,parotid gland,1,1
+interventionsmanagement,biop_pathread_oth_name,Free text,perifacial lymph node,1,1
+interventionsmanagement,biop_pathread_oth_name,Free text,retropharyngeal,1,1
+interventionsmanagement,biop_pathread_oth_name,Free text,right face/neck biopsy,1,1
+interventionsmanagement,biop_pathread_oth_name,Free text,right infraorbital,1,1
+interventionsmanagement,biop_pathread_oth_name,Free text,Right posterior neck mass,1,1
+interventionsmanagement,biop_pathread_oth_name,Free text,Right Submandibular Biopsy - Salivary Gland,1,1
+interventionsmanagement,biop_pathread_oth_name,Free text,Right Superficial Neck Node,1,1
+interventionsmanagement,biop_pathread_oth_name,Free text,Right superior neck mass,1,1
+interventionsmanagement,biop_pathread_oth_name,Free text,skin and subcutaneous tissue over parotid,1,1
+interventionsmanagement,biop_pathread_oth_name,Free text,Skin Right Cervical Area Biopsy,1,1
+interventionsmanagement,biop_pathread_oth_name,Free text,Soft Tissue Excision,1,1
+interventionsmanagement,biop_pathread_oth_name,Free text,Subcutaneous Tissue,1,1
+interventionsmanagement,biop_pathread_oth_name,Free text,"Subcutaneous Tissue, Left Neck Mass",1,1
+interventionsmanagement,biop_pcr_results,Free text,Mycobacterium avium complex,24,21
+interventionsmanagement,biop_pcr_results,Free text,negative,15,13
+interventionsmanagement,biop_pcr_results,Free text,No,15,12
+interventionsmanagement,biop_pcr_results,Free text,MAC,3,3
+interventionsmanagement,biop_pcr_results,Free text,mycobacterium avium,3,3
+interventionsmanagement,biop_pcr_results,Free text,'+ for atypical mycobacteria,1,1
+interventionsmanagement,biop_pcr_results,Free text,MYCOBACTERIUM AVIUM COMPLEX Identified by DNA Probe,1,1
+interventionsmanagement,biop_pcr_results,Free text,"Mycobacterium avium complex, identified by DNA probe",1,1
+interventionsmanagement,biop_pcr_results,Free text,Mycobacterium avium intracellulare,1,1
+interventionsmanagement,biop_pcr_results,Free text,Negative (done for bartonella),1,1
+interventionsmanagement,biop_pcr_results,Free text,No (negative for TB and MAC),1,1
+interventionsmanagement,biop_pcr_results,Free text,No growth,1,1
+interventionsmanagement,biop_pcr_results,Free text,No.    PCR for M Tuberculosis,1,1
+interventionsmanagement,biop_pcr_results,Free text,Not reported!,1,1
+interventionsmanagement,biop_pcr_results,Free text,positive for M. avium subsp. hominissuis/timonense,1,1
+interventionsmanagement,biop_pcr_results,Free text,positive for Mycobacterium chelonae/abscessus complex,1,1
+interventionsmanagement,biop_pcr_results,Free text,Positive for mycobacterium haemophilum,1,1
+interventionsmanagement,biop_pcr_results,Free text,"Yes, mycobacterium avium",1,1
+medical_history_upon_original_presentation_to_any,comorb_aa,Free text,Arnold Chiari malformation,1,1
+medical_history_upon_original_presentation_to_any,comorb_aa,Free text,bronchopulmonary dysplasia,1,1
+medical_history_upon_original_presentation_to_any,comorb_aa,Free text,Congenital protruding ear,1,1
+medical_history_upon_original_presentation_to_any,comorb_aa,Free text,Eustachian Tube Disorder Bilateral,1,1
+medical_history_upon_original_presentation_to_any,comorb_aa,Free text,partial polydactyly of right thumb,1,1
+medical_history_upon_original_presentation_to_any,comorb_aa,Free text,"patent foramen ovale, VSD, arteriosus patent ductus (innocent; patient is healthy)",1,1
+medical_history_upon_original_presentation_to_any,comorb_aa,Free text,pectus excavatum,1,1
+medical_history_upon_original_presentation_to_any,comorb_aa,Free text,"PFO now resolved, delayed dental eruption, sacral dimple, neck lump at birth (suspected lipoma on US), SubQ hemangioma",1,1
+medical_history_upon_original_presentation_to_any,comorb_aa,Free text,"Sacral dimple; spinal xrays done and US of the spine demonstrated an echogenic appearance of the filum terminale, with fatty infiltration",1,1
+medical_history_upon_original_presentation_to_any,comorb_aa,Free text,Tetralogy of Fallot,1,1
+medical_history_upon_original_presentation_to_any,comorb_oth,Free text,Asthma,6,6
+medical_history_upon_original_presentation_to_any,comorb_oth,Free text,eczema,3,3
+medical_history_upon_original_presentation_to_any,comorb_oth,Free text,Agenesis of corpus callosum,1,1
+medical_history_upon_original_presentation_to_any,comorb_oth,Free text,Asymptomatic heart murmur,1,1
+medical_history_upon_original_presentation_to_any,comorb_oth,Free text,autoimmune neutropenia,1,1
+medical_history_upon_original_presentation_to_any,comorb_oth,Free text,BIlateral hearing loss,1,1
+medical_history_upon_original_presentation_to_any,comorb_oth,Free text,bronchial stenosis,1,1
+medical_history_upon_original_presentation_to_any,comorb_oth,Free text,"Chronic granulomatous disease, though not diagnosed until 1/2011",1,1
+medical_history_upon_original_presentation_to_any,comorb_oth,Free text,Co-occuring (at time of presentation) with some other illness; possibly Kawasaki disease?,1,1
+medical_history_upon_original_presentation_to_any,comorb_oth,Free text,had neonatal abstinence syndrome,1,1
+medical_history_upon_original_presentation_to_any,comorb_oth,Free text,hx of intracranial bleed,1,1
+medical_history_upon_original_presentation_to_any,comorb_oth,Free text,Hx of Pica,1,1
+medical_history_upon_original_presentation_to_any,comorb_oth,Free text,"hypertriglyceridemia, glaucoma",1,1
+medical_history_upon_original_presentation_to_any,comorb_oth,Free text,Malignant hyperthermia,1,1
+medical_history_upon_original_presentation_to_any,comorb_oth,Free text,mediastinal TB,1,1
+medical_history_upon_original_presentation_to_any,comorb_oth,Free text,multiple infections following dental procedure August 2008.,1,1
+medical_history_upon_original_presentation_to_any,comorb_oth,Free text,neutropenia,1,1
+medical_history_upon_original_presentation_to_any,comorb_oth,Free text,OSA,1,1
+medical_history_upon_original_presentation_to_any,comorb_oth,Free text,Patient was on long-term antibiotics for first 9 months,1,1
+medical_history_upon_original_presentation_to_any,comorb_oth,Free text,Pica - mulch and sand,1,1
+medical_history_upon_original_presentation_to_any,comorb_oth,Free text,Possibly Sjogren's syndrome; during some points of disease course was medicated with steroids (for >1 month),1,1
+medical_history_upon_original_presentation_to_any,comorb_oth,Free text,Premature birth,1,1
+medical_history_upon_original_presentation_to_any,comorb_oth,Free text,seizures,1,1
+medical_history_upon_original_presentation_to_any,comorb_oth,Free text,Suspected (but unconfirmed) primary immunodeficiency,1,1
+at_date_of_last_followup,comp_fnd_trans,Free text,2,3,3
+at_date_of_last_followup,comp_fnd_trans,Free text,2 months,3,3
+at_date_of_last_followup,comp_fnd_trans,Free text,3 weeks,3,3
+at_date_of_last_followup,comp_fnd_trans,Free text,4 months,3,3
+at_date_of_last_followup,comp_fnd_trans,Free text,3 months,2,2
+at_date_of_last_followup,comp_fnd_trans,Free text,6 weeks,2,2
+at_date_of_last_followup,comp_fnd_trans,Free text,.75,1,1
+at_date_of_last_followup,comp_fnd_trans,Free text,1 day,1,1
+at_date_of_last_followup,comp_fnd_trans,Free text,13 days,1,1
+at_date_of_last_followup,comp_fnd_trans,Free text,2 weeks,1,1
+at_date_of_last_followup,comp_fnd_trans,Free text,2.25 months,1,1
+at_date_of_last_followup,comp_fnd_trans,Free text,2.33,1,1
+at_date_of_last_followup,comp_fnd_trans,Free text,2.5 months,1,1
+at_date_of_last_followup,comp_fnd_trans,Free text,4,1,1
+at_date_of_last_followup,comp_fnd_trans,Free text,5 months,1,1
+at_date_of_last_followup,comp_fnd_trans,Free text,5.5 months,1,1
+at_date_of_last_followup,comp_fnd_trans,Free text,6,1,1
+at_date_of_last_followup,comp_fnd_trans,Free text,6 months,1,1
+at_date_of_last_followup,comp_fnd_trans,Free text,7 months,1,1
+at_date_of_last_followup,comp_fnd_trans,Free text,8 months,1,1
+at_date_of_last_followup,comp_fnd_trans,Free text,<1 month,1,1
+at_date_of_last_followup,comp_fnd_trans,Free text,<5 months until complete resolution,1,1
+at_date_of_last_followup,comp_fnd_trans,Free text,"end date not documented, but has been improving since surgery. In 4/22 peds visit facial weakness is not mentioned",1,1
+at_date_of_last_followup,comp_fnd_trans,Free text,Not reported,1,1
+at_date_of_last_followup,comp_fnd_trans,Free text,"Undetermined if completely resolved, no future f/u appts; note says ""she has some mild right marginal branch weakness, but does have some motion so I think the chances of recovery of function are excellent""",1,1
+at_date_of_last_followup,comp_fnd_trans,Free text,unknown,1,1
+at_date_of_last_followup,comp_fnd_trans,Free text,unsure,1,1
+interventionsmanagement,contraind_oth,Free text,"ABx given unrelated to atypical myco, but course continued during",1,1
+interventionsmanagement,contraind_oth,Free text,active infection,1,1
+interventionsmanagement,contraind_oth,Free text,active infection with abscess formation,1,1
+interventionsmanagement,contraind_oth,Free text,"adehesive lymphnode, no clear resection margins",1,1
+interventionsmanagement,contraind_oth,Free text,adenitis,1,1
+interventionsmanagement,contraind_oth,Free text,"Already had 2 surgeries, both growing H. influenzae",1,1
+interventionsmanagement,contraind_oth,Free text,"Amoxicillin failed, tried Augmentin",1,1
+interventionsmanagement,contraind_oth,Free text,Appeared to be diminishing in size following I&D,1,1
+interventionsmanagement,contraind_oth,Free text,"At time of presentation to Mayo, lesion had spontaneously ruptured and drained and seemed to be resolving.",1,1
+interventionsmanagement,contraind_oth,Free text,biopsy,1,1
+interventionsmanagement,contraind_oth,Free text,broad differential,1,1
+interventionsmanagement,contraind_oth,Free text,cervical lymphadenitis,1,1
+interventionsmanagement,contraind_oth,Free text,continued medical management of culture positive MAC,1,1
+interventionsmanagement,contraind_oth,Free text,Empiric tx for suspected GAS lymphadenitis,1,1
+interventionsmanagement,contraind_oth,Free text,family wanted to start with less intense intervention,1,1
+interventionsmanagement,contraind_oth,Free text,"felt that lesion partially overlying marginal mandibular nerve, thus suspected preoperatively full lesion would not be able to be fully resected",1,1
+interventionsmanagement,contraind_oth,Free text,had prior surgery,1,1
+interventionsmanagement,contraind_oth,Free text,I&D/biopsy,1,1
+interventionsmanagement,contraind_oth,Free text,inadequate antibiotic treatment at OSH after I&D,1,1
+interventionsmanagement,contraind_oth,Free text,"lack surgical access, high risk location",1,1
+interventionsmanagement,contraind_oth,Free text,likely would involve parotidectomy,1,1
+interventionsmanagement,contraind_oth,Free text,monitoring inflammation and symptoms,1,1
+interventionsmanagement,contraind_oth,Free text,n/a,1,1
+interventionsmanagement,contraind_oth,Free text,no drainable abscess at this time,1,1
+interventionsmanagement,contraind_oth,Free text,None reported,1,1
+interventionsmanagement,contraind_oth,Free text,Observing for 1 week to see if change in size,1,1
+interventionsmanagement,contraind_oth,Free text,"primary work up at OSH, thought it was cellulitis",1,1
+interventionsmanagement,contraind_oth,Free text,proximity to the eye,1,1
+interventionsmanagement,contraind_oth,Free text,recent decrease in drainage/improvement,1,1
+interventionsmanagement,contraind_oth,Free text,recurrent LAD 2 months post op,1,1
+interventionsmanagement,contraind_oth,Free text,suspected acute lymphadenitis,1,1
+interventionsmanagement,contraind_oth,Free text,suspected mycobacterium avium intracellulare complex,1,1
+interventionsmanagement,contraind_oth,Free text,suspected pneumonia,1,1
+interventionsmanagement,contraind_oth,Free text,thought it was infectious,1,1
+interventionsmanagement,contraind_oth,Free text,thought was infectious,1,1
+interventionsmanagement,contraind_oth,Free text,trial conservative management with antibiotics first,1,1
+interventionsmanagement,contraind_oth,Free text,"Unknown, no documentation",1,1
+interventionsmanagement,contraind_oth,Free text,unsure NTM at this point,1,1
+noted_genetic_polymorphisms,genpoly_abnorm_spec,Free text,Autosomal dominant interferon gamma receptor 1 deficiency,1,1
+noted_genetic_polymorphisms,genpoly_abnorm_spec,Free text,Chronic granulomatous disease,1,1
+noted_genetic_polymorphisms,genpoly_abnorm_spec,Free text,Hemizygous for a ~777.7 kb Deletion Encompassing the entire STS Gene; Heterozygous for a Variant of uncertain significance in CARD14,1,1
+noted_genetic_polymorphisms,genpoly_abnorm_spec,Free text,heterozygous variant of uncertain significance in IRF2BP2 and another heterozygous variant of uncertain significance in IKBKB. Both VUS have been identified in some alleles from presumed health controls tested by genome aggregation database. Both genes can be associated with autosomal dominant forms of antibody deficiency,1,1
+noted_genetic_polymorphisms,genpoly_abnorm_spec,Free text,"Hyper-IgM Syndrome, AICDA mutation",1,1
+noted_genetic_polymorphisms,genpoly_abnorm_spec,Free text,IFNGR1 mutation (Mendelian Susceptibility to Mycobacterial infection),1,1
+noted_genetic_polymorphisms,genpoly_abnorm_spec,Free text,SCID (Zap70 mutation),1,1
+noted_genetic_polymorphisms,genpoly_abnorm_spec,Free text,X-linked granulomatous disease,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin,24,23
+interventionsmanagement,int_abx_regimen,Free text,Augmentin,15,15
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 125mg q12h,14,12
+interventionsmanagement,int_abx_regimen,Free text,PO Cephalexin,13,13
+interventionsmanagement,int_abx_regimen,Free text,PO amoxicillin,11,10
+interventionsmanagement,int_abx_regimen,Free text,Clarithromycin,8,8
+interventionsmanagement,int_abx_regimen,Free text,Amoxicillin,6,6
+interventionsmanagement,int_abx_regimen,Free text,Azithromycin,6,6
+interventionsmanagement,int_abx_regimen,Free text,Clindamycin,6,6
+interventionsmanagement,int_abx_regimen,Free text,PO Cefprozil,6,6
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 150mg q12h,6,6
+interventionsmanagement,int_abx_regimen,Free text,Cephalexin,5,5
+interventionsmanagement,int_abx_regimen,Free text,IV Clindamycin,5,5
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 200mg q12h,5,5
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 250mg q12h,5,4
+interventionsmanagement,int_abx_regimen,Free text,PO Azithromycin,4,4
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 100mg q12h,4,4
+interventionsmanagement,int_abx_regimen,Free text,PO Clindamycin,4,4
+interventionsmanagement,int_abx_regimen,Free text,Bactrim,3,3
+interventionsmanagement,int_abx_regimen,Free text,Cephalexin PO,3,3
+interventionsmanagement,int_abx_regimen,Free text,IV Cefazolin,3,3
+interventionsmanagement,int_abx_regimen,Free text,PO Cephalexin 225mg q8h,3,3
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 120mg q12h,3,2
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 280mg q12h,3,3
+interventionsmanagement,int_abx_regimen,Free text,Zithromax,3,3
+interventionsmanagement,int_abx_regimen,Free text,augmentin 37mg BID (10 days)  prednisolone 11.5mg QD (5 days),2,1
+interventionsmanagement,int_abx_regimen,Free text,Cefalexin,2,2
+interventionsmanagement,int_abx_regimen,Free text,Clarithromycin 150mg po bid,2,1
+interventionsmanagement,int_abx_regimen,Free text,No information,2,1
+interventionsmanagement,int_abx_regimen,Free text,PO Cephalexin 350mg q8h,2,2
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 300mg q12h,2,2
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 400mg q12h,2,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 80mg q12h,2,2
+interventionsmanagement,int_abx_regimen,Free text,"""Multiple trials of antibiotics""  Augmentin and Cefzil discontinued after 2 weeks.  No info on dosage or time for all the antibiotics tried, no documentation.",1,1
+interventionsmanagement,int_abx_regimen,Free text,"'- isoniazide per os in 1 gift: 10 mg/kg   - rifampicine per os in 1 gift: 15 mg/kg   - pyrazinamide per os in 1 gift: 35 mg/kg   - ethionamide (ter vervanging van ethambutaol) per os in 1 gift: 20 mg/kg   - dexamethasone 0.6 mg/kg IV in 1 gift: aacidexam 9 mg, ie 7,2 mg dexamethasone",1,1
+interventionsmanagement,int_abx_regimen,Free text,0.5 tsp 250mg/5mL suspension clarithromycin BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,"1.  Azithromycin 60 mg (4.8 mg/kg per day) started November 10, 2015.  2.  Rifampin 125 mg daily (10 mg/kg per day) started November 10, 2015.  3.  Ethambutol 200 mg daily (16 mg/kg per day) started December 18, 2015.",1,1
+interventionsmanagement,int_abx_regimen,Free text,1st hospitalization 12/14/11:   Unasyn and clindamycin for a few days;  Switched to Ceftriaxone and clindamycin per ID recommendations. Discharged on Clindamycin 300 mg po tid x 10 days    2nd hospitalization 1/26/12  IV clindamycin and Unasyn,1,1
+interventionsmanagement,int_abx_regimen,Free text,"25mg/mL suspension, 7.4mg/kg/dose, PO, q12h",1,1
+interventionsmanagement,int_abx_regimen,Free text,"300 mg ethambutol, 125 mg clarithromycin",1,1
+interventionsmanagement,int_abx_regimen,Free text,80 mg BID clarithromycin  100 mg QD rifampin,1,1
+interventionsmanagement,int_abx_regimen,Free text,amoxicillin (AMOXIL) 250 MG/5ML suspension PO 2 (two) times daily.,1,1
+interventionsmanagement,int_abx_regimen,Free text,amoxicillin (oral) for 10 days,1,1
+interventionsmanagement,int_abx_regimen,Free text,Amoxicillin (unknown regimen/dosing),1,1
+interventionsmanagement,int_abx_regimen,Free text,amoxicillin 200 mg BID (length of time not specified),1,1
+interventionsmanagement,int_abx_regimen,Free text,Amoxicillin 200mg PO 3 times daily,1,1
+interventionsmanagement,int_abx_regimen,Free text,Amoxicillin 250mg PO TID,1,1
+interventionsmanagement,int_abx_regimen,Free text,amoxicillin 30mg BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,Amoxicillin 375mg orally b.i.d,1,1
+interventionsmanagement,int_abx_regimen,Free text,"amoxicillin 400/5, 6 mL twice daily for 10 days",1,1
+interventionsmanagement,int_abx_regimen,Free text,Amoxicillin 480mg (6mL) po bid,1,1
+interventionsmanagement,int_abx_regimen,Free text,Amoxicillin 720mg po bid,1,1
+interventionsmanagement,int_abx_regimen,Free text,"amoxicillin 90 mg/kg/day div TID x 10 days  clarithromycin 15 to 30 mg/kg daily po x 6 months   rifampin 15-20mg/kg daily po x 6 months  Also was on interferon gamma with immunology, MWF 0.06 mL subq inj (2,000,000 intl units/0.5mL) x 4 months",1,1
+interventionsmanagement,int_abx_regimen,Free text,"Amoxicillin and cephalexin, dosing scheme not available",1,1
+interventionsmanagement,int_abx_regimen,Free text,"Amoxicillin and then Clindamycin, dosage and length unknown    Note states that he only was able to take a couple of doses of amoxicillin",1,1
+interventionsmanagement,int_abx_regimen,Free text,Amoxicillin PO,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Amoxicillin, dosage unknown, length of regimen unknown",1,1
+interventionsmanagement,int_abx_regimen,Free text,amoxicillin-clavulanate (AUGMENTIN) 400-57 mg/5 mL suspension   Milliliter(s) by mouth twice a day 5 ml,1,1
+interventionsmanagement,int_abx_regimen,Free text,amoxicillin-pot clavulanate  amoxicillin-pot clavulanate (AUGMENTIN) 125-31.25 mg/5 mL suspension  PO q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,amoxicillin-pot clavulanate (AUGMENTIN) 400-57 mg/5 mL suspension  BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Amoxicillin/Clavulanate 4 mL, PO, 2xDay",1,1
+interventionsmanagement,int_abx_regimen,Free text,amoxicillin/potassium clavulanate,1,1
+interventionsmanagement,int_abx_regimen,Free text,Ampicillin 220mg IV q6h  Cefotaxime 220mg IV q6h,1,1
+interventionsmanagement,int_abx_regimen,Free text,ampicillin-sulbactam inj (ampicillin sodium/sulbactam sodium)    Augmentin ES-600 600-42.9 mg/5 mL suspension 5.5 mL by mouth two times a day,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Aug 20 - given Rx topic antibiotics and hydrocortisone  Aug 23 - given PO Keflex x7 days  Aug 29 - given PO amoxicillin, taken x1 day and then presented to ED",1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin  6ml PO BID  400mg/5mL,1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin  Azithromycin,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Augmentin (unknown regimen, dosing)",1,1
+interventionsmanagement,int_abx_regimen,Free text,augmentin (unspecified),1,1
+interventionsmanagement,int_abx_regimen,Free text,"augmentin 125 mg/5 mL, 7 mL every 8 hours for 10 days.",1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin 125-31.25 mg/5 mL suspension 5 mL by mouth every 12 hours x 10d,1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin 125-31.25mg/5mL take 6mL BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Augmentin 150-62.5 mg/mL, 10 ml, oralley every 12 hrs, 14 days",1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin 2.9mL po bid,1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin 200 mg- 28.5 mg BID for 10 days,1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin 200-28.5 mg/5 mL suspension 5 mL by mouth every 12 hours,1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin 200-28.5 mg/5 mL suspension 5 mL PO bid x 10d,1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin 250 mg bid,1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin 250 mg twice a day for 10 days,1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin 250-62.5 mg/5 mL suspension 5 mL by mouth every 8 hours.,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Augmentin 250mg-62.5mg/5mL, 7.75mL po bid",1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin 400 mg - 57mg/5mL ; 262mg po bid,1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin 400 mg/5 ml oral liquid,1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin 400-57 mg/ 5 mL -  3 mL twice daily for 10 days,1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin 400-57 mg/ 5 mL- 6.5 mL twice daily for 10 days,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Augmentin 400-57 mg/ 5mL, 7mL (560g) by mouth bid",1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin 400-57 mg/5 mL suspension 4 mL by mouth every 12 hours.  Take medication for 10 days for lymphadenitis,1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin 400-57 mg/5 mL suspension 5 mL by mouth every 12 hours x10d,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Augmentin 400-57 mg/5mL, 10mL po bid",1,1
+interventionsmanagement,int_abx_regimen,Free text,"Augmentin 400-57 mg/5mL, 2.5 mLs po bid",1,1
+interventionsmanagement,int_abx_regimen,Free text,"Augmentin 400-57/5mL, take 4mL po bid",1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin 400-57mg/5mL   320mg BID for 10 days,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Augmentin 400-57mg/5mL, 7mL po bid",1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin 400-57mg/ml take 2.5ml BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin 400mg/5mL 3/4 tsp bid x 10d,1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin 400mg/5mL take 3.5 mL BID (560mg/day),1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin 500mg po bid,1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin 540mg daily,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Augmentin 5d unknown dosage   Clarithromycin and Prednisolone for 5d  Additional Abx  Unknown IV abx given acutely at time of presentation, unknown PO abx given outpatient.",1,1
+interventionsmanagement,int_abx_regimen,Free text,"Augmentin 600-42.9 mg/ 5mL, 5.6 mL po bid",1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin 600-42.9 mg/5 mL oral suspension,1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin 600mg BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,augmentin BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,augmentin BID (1 week),1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin ES 600 mg bid 5w+,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Augmentin ES 600, 3.75mL po bid",1,1
+interventionsmanagement,int_abx_regimen,Free text,"Augmentin ES 600, 5 mL 2 times",1,1
+interventionsmanagement,int_abx_regimen,Free text,"Augmentin ES 600-42.9 mg/5mL, 7.29mL po bid",1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin ES 600/800 mg by mouth 2 times a day for 10 days.,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Augmentin ES-600 oral liquid 2.5 mL, PO, 2xDay, 10 days",1,1
+interventionsmanagement,int_abx_regimen,Free text,"Augmentin ES-600 oral liquid 702 mg, PO, 2xDay",1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin for 400 mg 1 teaspoon twice daily for 10 days,1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin liquid 45 mg/kg  divided twice a day for 10 days,1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin to 250 mg per 5 mL three times a day for ten days,1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin x10 d  No other info available,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Augmentin, 3.9mL po bid",1,1
+interventionsmanagement,int_abx_regimen,Free text,Augmentin-ES 600mg po bid,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Aumoxicalv 250/62.5mg, 4dd,",1,1
+interventionsmanagement,int_abx_regimen,Free text,Azithromycin  150 mg p.o. q. day,1,1
+interventionsmanagement,int_abx_regimen,Free text,Azithromycin  Amoxicillin,1,1
+interventionsmanagement,int_abx_regimen,Free text,Azithromycin (unclear dosage) x 0.25 months  Repeat azithromycin 10mg/kg per dose daily  x 5 months and Rifampin 10mg/kg per dose daily x 4 months,1,1
+interventionsmanagement,int_abx_regimen,Free text,"azithromycin (Zithromax) 200 MG/5ML suspension. Take 2.88 mL by mouth one time a day for 1 day, THEN 1.44 mL one time a day for 9 days.    amoxicillin-clavulanate (Augmentin) 600-42.9 MG/5ML suspension. Take 4.3 mL by mouth two times a day for 28 days.",1,1
+interventionsmanagement,int_abx_regimen,Free text,Azithromycin + Bactrim,1,1
+interventionsmanagement,int_abx_regimen,Free text,azithromycin 10 mg/kg/daily and rifabutin 10 mg/kg/daily,1,1
+interventionsmanagement,int_abx_regimen,Free text,Azithromycin 10 mg/kg/day (11/11/16-~week of 3/13/17)  Rifampin 10 mg/kg/day (11/11/16-week of 3/13/17),1,1
+interventionsmanagement,int_abx_regimen,Free text,Azithromycin 100mg  Rifampin 150mg  Ciprofloxacin 125mg,1,1
+interventionsmanagement,int_abx_regimen,Free text,Azithromycin 118mg daily (10mg/kg/dose)  Rifampin 118mg daily (10mg/kg/dose),1,1
+interventionsmanagement,int_abx_regimen,Free text,Azithromycin 120mg po daily for at least 3 months planned  Rifampin 250mg po daily for at least 3 months planned,1,1
+interventionsmanagement,int_abx_regimen,Free text,azithromycin 130 mg daily  rifampin 200 mg daily,1,1
+interventionsmanagement,int_abx_regimen,Free text,Azithromycin 200 mg daily x 90 days  Ethambutol 300 mg daily x 90 days  Rifampin 300 mg daily x 90 days,1,1
+interventionsmanagement,int_abx_regimen,Free text,Azithromycin 200 mg/5 mL x 5 days,1,1
+interventionsmanagement,int_abx_regimen,Free text,Azithromycin 200mg po qd  Rifampin 150mg po qd,1,1
+interventionsmanagement,int_abx_regimen,Free text,Azithromycin 200mg/5 mL,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Azithromycin 200mg/5mL  6 22.5mL po first day, then 3mL po qd",1,1
+interventionsmanagement,int_abx_regimen,Free text,Azithromycin 200mg/5ml 3/4 tsp once daily x 5 d  Continued after lack of improvement for about 1 mo,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Azithromycin 300mg po on day 1, followed by 150mg po for 4 more days.",1,1
+interventionsmanagement,int_abx_regimen,Free text,azithromycin 5 mg/kg per day and rifampin 10 mg/kg per day,1,1
+interventionsmanagement,int_abx_regimen,Free text,azithromycin 5cc daily (200mg/5cc)  rifampin 8cc daily (25mg/cc),1,1
+interventionsmanagement,int_abx_regimen,Free text,azithromycin 60mg,1,1
+interventionsmanagement,int_abx_regimen,Free text,Azithromycin 90 mg PO daily for 8 weeks  Rifampin 150 mg PO daily for 8 weeks,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Azithromycin and rifampin, dosage unk, duration ""prolonged"" but exact not known",1,1
+interventionsmanagement,int_abx_regimen,Free text,Azythromycin,1,1
+interventionsmanagement,int_abx_regimen,Free text,Bactrim 10 mg/kg/day divided q 12 hours of TMP,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Bactrim 200 per 5 mL, 10 cc bid",1,1
+interventionsmanagement,int_abx_regimen,Free text,"Bactrim 200-40 mg / 5 mL, 3.5 mL oral bid",1,1
+interventionsmanagement,int_abx_regimen,Free text,Bactrim 200-40 mg po bid,1,1
+interventionsmanagement,int_abx_regimen,Free text,Bactrim DS one bid  Biaxin 500 mg bid,1,1
+interventionsmanagement,int_abx_regimen,Free text,Bactrim DS one bid  Biaxin 500 mg bid  Rifampin 500 mg bid,1,1
+interventionsmanagement,int_abx_regimen,Free text,Bactroban topical ointment tid,1,1
+interventionsmanagement,int_abx_regimen,Free text,Biaxin 100mg BID   Rifampin 150mg QD,1,1
+interventionsmanagement,int_abx_regimen,Free text,Biaxin 125 mg BID  Ciprofloxacin liquid 150 mg BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,Biaxin 200 mg BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,Biaxin 250 mg   Rifampin 150mg   Pyrazinamide 500mg   Isoniazid 300mg,1,1
+interventionsmanagement,int_abx_regimen,Free text,Biaxin 250 mg/5 mL suspension 2 mL by mouth two times a day.,1,1
+interventionsmanagement,int_abx_regimen,Free text,Biaxin and rifampin,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Biaxin for ""extended period of time""",1,1
+interventionsmanagement,int_abx_regimen,Free text,Cefadroxil,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Cefadroxil 250/teaspoon, one teaspoon b.i.d.",1,1
+interventionsmanagement,int_abx_regimen,Free text,"Cefalexin, dose and time unknown  Was switched to Biaxin",1,1
+interventionsmanagement,int_abx_regimen,Free text,Cefazolin,1,1
+interventionsmanagement,int_abx_regimen,Free text,Cefazolin IV,1,1
+interventionsmanagement,int_abx_regimen,Free text,cefdinir,1,1
+interventionsmanagement,int_abx_regimen,Free text,Cefdinir 10d,1,1
+interventionsmanagement,int_abx_regimen,Free text,Cefdinir 250mg BID PO,1,1
+interventionsmanagement,int_abx_regimen,Free text,Cefdinir 250mg/5ml take 4ml PO daily,1,1
+interventionsmanagement,int_abx_regimen,Free text,Cefdinir 6/22/19  for a few days  IM ceftriaxone on 06/24/2019  PO Clindamycin 07/08/2019- 07/10/19  IV Unasyn 07/10-07/16/19  Augmentin 07/16/19-07/27/2019  Clindamycin IV 90mg q8hr 07/27/2019-08/01/2019,1,1
+interventionsmanagement,int_abx_regimen,Free text,cefotixin 330mg q6h IV  azithromycin 100mg OD  rifampicin 120mg OD,1,1
+interventionsmanagement,int_abx_regimen,Free text,Cefpraz,1,1
+interventionsmanagement,int_abx_regimen,Free text,Cefprozil,1,1
+interventionsmanagement,int_abx_regimen,Free text,Ceftriaxone 1gram Injection,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Ceftriaxone for 3 days, dosage unknown  Cefdinir for unknown period, unknown dosage",1,1
+interventionsmanagement,int_abx_regimen,Free text,"Ceftriaxone IM, 1 dose 50mg/kg",1,1
+interventionsmanagement,int_abx_regimen,Free text,Ceftriaxone Injection  Additional injection the following day.,1,1
+interventionsmanagement,int_abx_regimen,Free text,Ceftriaxone PO,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Cefuroxime PO, dose not reported",1,1
+interventionsmanagement,int_abx_regimen,Free text,Cefzil 150 mg po bid,1,1
+interventionsmanagement,int_abx_regimen,Free text,Cefzil 250 mg b.i.d.    2wk prednisone taper,1,1
+interventionsmanagement,int_abx_regimen,Free text,Cephalexin (KEFLEX) 250 mg/5 mL suspension 	Take 5 Milliliter(s) (250 milligram(s)) by mouth twice a day,1,1
+interventionsmanagement,int_abx_regimen,Free text,"cephalexin (KEFLEX) 250 mg/5 mL suspension; Give 3.4 mL (170 mg total, 12.5 mg/kg/dose x 13.8 kg) by mouth every 8 hours for 10 days",1,1
+interventionsmanagement,int_abx_regimen,Free text,Cephalexin 120mg PO Q6H  Clarithromycin 95mg PO Q12H,1,1
+interventionsmanagement,int_abx_regimen,Free text,cephalexin 250 mg,1,1
+interventionsmanagement,int_abx_regimen,Free text,cephalexin 250 mg/5 mL Susp 5 MLS PO Q12H #200 MLS,1,1
+interventionsmanagement,int_abx_regimen,Free text,cephalexin 250mg TID,1,1
+interventionsmanagement,int_abx_regimen,Free text,cephalexin 500 mg BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,Cephalexin BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,cephalosporin and Augmentin,1,1
+interventionsmanagement,int_abx_regimen,Free text,Cipro 500 mg bid  Doxycycline 100 mg bid,1,1
+interventionsmanagement,int_abx_regimen,Free text,Ciprofloxacin 125mg BID   Ethambutol 200mg QD,1,1
+interventionsmanagement,int_abx_regimen,Free text,Ciprofloxacin 250 mg PO BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,"ciprofloxacin oral suspension 250 mg/5 ml, 250 mg orally twice a day for 28 days with four refills  clarithromycin oral suspension 125 mg/5 ml, 5 ml twice a day for 28 days with four refills and rifampin 300 mg capsules, one capsule once daily for 28 days with four refills",1,1
+interventionsmanagement,int_abx_regimen,Free text,Clarithromycin  mg b.i.d. for 14 days,1,1
+interventionsmanagement,int_abx_regimen,Free text,clarithromycin  rifampin,1,1
+interventionsmanagement,int_abx_regimen,Free text,clarithromycin (BIAXIN) 250 mg/5 mL suspension Take by mouth twice a day 3 ml,1,1
+interventionsmanagement,int_abx_regimen,Free text,clarithromycin (further details unspecified),1,1
+interventionsmanagement,int_abx_regimen,Free text,clarithromycin 100 mg BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,clarithromycin 100 mg BID  rifampin 150 mg QD,1,1
+interventionsmanagement,int_abx_regimen,Free text,Clarithromycin 100 mg po bid,1,1
+interventionsmanagement,int_abx_regimen,Free text,clarithromycin 1000 mg BID  rifampin 150 BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,clarithromycin 100mg BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,Clarithromycin 100mg orally twice daily,1,1
+interventionsmanagement,int_abx_regimen,Free text,Clarithromycin 100mg po bid  Rifampin 150 mg po bid,1,1
+interventionsmanagement,int_abx_regimen,Free text,Clarithromycin 100mg q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,clarithromycin 105mg BID for 4 days,1,1
+interventionsmanagement,int_abx_regimen,Free text,clarithromycin 115 mg BID  rifabutin150 mg QD,1,1
+interventionsmanagement,int_abx_regimen,Free text,clarithromycin 120 mg BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,Clarithromycin 125 mg (5mL) BID   Rifampin 150 mg QD,1,1
+interventionsmanagement,int_abx_regimen,Free text,clarithromycin 125 mg BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,Clarithromycin 125 mg BID  rifabutin 75 mg QD,1,1
+interventionsmanagement,int_abx_regimen,Free text,clarithromycin 125 mg/5mL,1,1
+interventionsmanagement,int_abx_regimen,Free text,clarithromycin 15 mg/kg/day   Rifampin 150 mg QD,1,1
+interventionsmanagement,int_abx_regimen,Free text,Clarithromycin 150mg BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,"clarithromycin 175 mg QD, rifampin 350 mg",1,1
+interventionsmanagement,int_abx_regimen,Free text,"clarithromycin 25 mg/mL suspension, 7.5 mg/kg/dose (Dosing Weight), Oral, Q12H",1,1
+interventionsmanagement,int_abx_regimen,Free text,clarithromycin 250 mg BID  levofloxacin 250 mg QD,1,1
+interventionsmanagement,int_abx_regimen,Free text,Clarithromycin 250 mg BID  Rifampin 150 mg BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,clarithromycin 250 mg p.o. b.i.d. for the next ten days,1,1
+interventionsmanagement,int_abx_regimen,Free text,Clarithromycin 250 mg per  5 cc to take 1.5 cc orally twice a day for 30 days with five refills,1,1
+interventionsmanagement,int_abx_regimen,Free text,Clarithromycin 250 mg per 5 cc PO bid x 6 mo,1,1
+interventionsmanagement,int_abx_regimen,Free text,Clarithromycin 250mg bid  Ciprofloxacin 250 bid (pt did not take until 3-16-2009)  Rifampin 300mg qd (pt did not take until 3-16-2009 and stopped on 3/22/2009)  Unknown if regimen completed,1,1
+interventionsmanagement,int_abx_regimen,Free text,Clarithromycin 365 mg BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,Clarithromycin 50 mg/kg PO BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,clarithromycin 500 mg BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,Clarithromycin 500 mg BID   Rifampin 300 mg BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,Clarithromycin 62.5 mg BID for 6 weeks,1,1
+interventionsmanagement,int_abx_regimen,Free text,Clarithromycin 7.5mg per kg PO bid,1,1
+interventionsmanagement,int_abx_regimen,Free text,clarithromycin 75 mg BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,clarithromycin 77 mg BID  rifampin 150 mg QD,1,1
+interventionsmanagement,int_abx_regimen,Free text,clarithromycin 87.5  mg b.i.d. x14 days,1,1
+interventionsmanagement,int_abx_regimen,Free text,clarithromycin 90 mg BID  rifampin 100 mg BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,clarithromycin 90 mg BID  rifampin 100 mg daily,1,1
+interventionsmanagement,int_abx_regimen,Free text,Clarithromycin 90mg PO bid,1,1
+interventionsmanagement,int_abx_regimen,Free text,Clarithromycin and Rifampin,1,1
+interventionsmanagement,int_abx_regimen,Free text,"CLARITHROMYCIN E-R TABLET (BIAXIN XL): TABLET CR, 500 MG / 1 TAB, take 2 tab by mouth, EVERY  DAY, for 30 days  FOR: Antibiotic  SOURCE: Informm Rx START DATE: 04/14/05 STOP DATE: 08/12/05 FIRST RX DATE: 04/14/05    RIFAMPIN (RIFADIN): CAPSULE, 300 MG / 1 CAP, take 2 cap by mouth, EVERY DAY, for 30 doses  FOR: Antibiotic  SOURCE: Informm Rx START DATE: 04/14/05 STOP DATE: 08/12/05 FIRST RX DATE: 04/14/05    Electronically signed by UNKNOWN, PROVIDER at 05/04/2009 12:00 AM CDT",1,1
+interventionsmanagement,int_abx_regimen,Free text,Clarithromycin PO,1,1
+interventionsmanagement,int_abx_regimen,Free text,"clarithromycin, rifampon",1,1
+interventionsmanagement,int_abx_regimen,Free text,"Clarithromycin, unknown regimen",1,1
+interventionsmanagement,int_abx_regimen,Free text,clarithromyicin 100mg BID   Rifampin 150mg QD,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Clarithrymocyin  Ethambutol  Rifabutin  Unknown dosing, timing, length..",1,1
+interventionsmanagement,int_abx_regimen,Free text,clarithryomycin 150 mg BID   rifampin 150 mg QD,1,1
+interventionsmanagement,int_abx_regimen,Free text,Clavulin PO,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Clavulin, cefuroxime",1,1
+interventionsmanagement,int_abx_regimen,Free text,"Clavulin, cephalosporin",1,1
+interventionsmanagement,int_abx_regimen,Free text,Clindamycin  TMP-SMX  Unknown doses,1,1
+interventionsmanagement,int_abx_regimen,Free text,clindamycin (dose unspecified),1,1
+interventionsmanagement,int_abx_regimen,Free text,clindamycin (no dosage available),1,1
+interventionsmanagement,int_abx_regimen,Free text,clindamycin 105 mg 3 times daily for 10 days,1,1
+interventionsmanagement,int_abx_regimen,Free text,Clindamycin 120 mg IV QID (12-28-2011 thru 1-3-2012),1,1
+interventionsmanagement,int_abx_regimen,Free text,Clindamycin 140mg TID x 7 days  azithromycin 125mg daily initially planned for at least x 6 month  rifabutin 75 to 125mg daily initially planned for at least x 6 month,1,1
+interventionsmanagement,int_abx_regimen,Free text,Clindamycin 16 mL,1,1
+interventionsmanagement,int_abx_regimen,Free text,Clindamycin 5mg/kg IV q6h,1,1
+interventionsmanagement,int_abx_regimen,Free text,"clindamycin 75 mg/5 mL   112.5 mg = 7.5 mL, PO, 3xDay x 10 day(s)",1,1
+interventionsmanagement,int_abx_regimen,Free text,"clindamycin 75 mg/5 mL oral liquid) 5 Milliliter, Oral, three times a day x 10 day(s)",1,1
+interventionsmanagement,int_abx_regimen,Free text,"Clindamycin 75mg/5ml, 5ml dose 3xdaily",1,1
+interventionsmanagement,int_abx_regimen,Free text,clindamycin [CLEOCIN] 75 mg/5 mL solution 10 mL by mouth every 8 hours x 10d,1,1
+interventionsmanagement,int_abx_regimen,Free text,clindamycin [CLEOCIN] 75 mg/5 mL solution 6 mL by mouth every 6 hours,1,1
+interventionsmanagement,int_abx_regimen,Free text,Clindamycin IV 3 days  Azithromycin IV 4 days  3rd Gen Cephalosporin IV  d/c PO Azithromycin,1,1
+interventionsmanagement,int_abx_regimen,Free text,Clindamycin IV 30 mg/kg/day,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Clindamycin, unknown dosage and length of regimen (administered at the same time as the separately logged Clarithromycin)",1,1
+interventionsmanagement,int_abx_regimen,Free text,"continue bactrim for at least a month, unclear when the pt. stopped antibiotic",1,1
+interventionsmanagement,int_abx_regimen,Free text,Empiric IV linezolid and meropenem,1,1
+interventionsmanagement,int_abx_regimen,Free text,Ethambutol 400 mg or 5 ml once daily,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Imipenem 1g IV bid --> decreased to 750mg after 1 month  Amikacin 700mg Mon, Wed, and Fri --> upped to 1000mg after 1 month  Added tigecycline 50mg qd 3 weeks after the above two",1,1
+interventionsmanagement,int_abx_regimen,Free text,"Initially on Clarithromycin for 2 days - stopped due to adverse rash reaction, exchanged with Azithromycin    azithromycin [ZITHROMAX] 200 mg/5 mL suspension 1.5 mL by mouth one time daily      ethambutol [MYAMBUTOL] 100 mg tablet 2 tablets by mouth every 24 hours    rifampin [RIFADIN] 150 mg capsule 1 capsule by mouth one time daily",1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Amikacin 238.5mg via PICC daily,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Cefazolin 1000mg q8h  IV Clindamycin phosphate 250mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Cefazolin 160mg,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Cefazolin 240mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV cefazolin 275mg q8h  IV clindamycin 85mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Cefazolin 470mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Cefazolin 490 mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Cefazolin 600mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,"IV Cefazolin, clindamycin",1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Ceftriaxone  IV clindamycin,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Cefuroxime 1500mg q8h  IV Clarithromcyin 250mg q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Cefuroxime 300mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Cefuroxime 400mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Cefzil,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Ciprofloxacin 75mg q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Clindamycin 100mg q6h,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV clindamycin 100mg q8h  IV ceftriaxone 950mg q24h  IV cefazolin 320mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Clindamycin 130mg q6h,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Clindamycin 132mg  switched to PO Clindamycin 172.5mg PO 3 times daily on 7-24-2022,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV clindamycin 135mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Clindamycin 165mg q6h  PO Clarithromycin 120mg q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Clindamycin 50mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Clindamycin 70mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Clindamycin 90mg q8h  IV Cefazolin 500mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV clindamycin and bactrim,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Clindamycin phosphate 90mg 16h,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Cloxacilin 275mg q6h  IV Cefotaxime 275mg q6h,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Cloxacilin 275mg q6h  IV Cefotaxime 275mgq6h,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Cloxacillin 900mg q6h,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Cotrimoxazole 40mg q6h,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Meropenem 160mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Meropenem 300mg q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Metronidazole 40mg q6h  IV Clindamycin 90mg q8h  IV Cefotaxime 275mg q6h,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Piperacillin/tazobactam 600mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Tazocin 680mg q6h  IV gentamycin 20mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,"IV unasyn 1 dose in hospital; then augmentin 600-42.9 mg/5 mL, 3.75 mL po bid",1,1
+interventionsmanagement,int_abx_regimen,Free text,"IV unasyn 200mg/kg/day divide q6hrs  IV dexamethason 10mg, single dose",1,1
+interventionsmanagement,int_abx_regimen,Free text,IV unasyn in hospital then take home course of levofloxacin,1,1
+interventionsmanagement,int_abx_regimen,Free text,"IV unasyn, IV dexamethasone 0.5mg/kg",1,1
+interventionsmanagement,int_abx_regimen,Free text,"IV vancomycin - 60 hours    sulfamethoxazole-trimethoprim 200-40 MG/5ML oral suspension  Commonly known as: Bactrim, Septra   Dose: 8 mg/kg/day  8 mg/kg/day (6.1 mL), Oral, EVERY 12 HOURS (21 days), Shake well before taking.  For: Infection",1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Vancomycin 100mg q6h,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Vancomycin 120mg q6h,1,1
+interventionsmanagement,int_abx_regimen,Free text,IV Vancomycin 85mg q6h,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Keflex 250 mg per 5 mL, 5 mL p.o. twice daily.",1,1
+interventionsmanagement,int_abx_regimen,Free text,"Keflex 250 mg per 5 mL, 6 mL by mouth three times daily for the next two weeks",1,1
+interventionsmanagement,int_abx_regimen,Free text,"Keflex 250mg / 5mL, 1 tsp po bid",1,1
+interventionsmanagement,int_abx_regimen,Free text,Keflex 500mg PO TID,1,1
+interventionsmanagement,int_abx_regimen,Free text,moxifloxacin 400mg qd,1,1
+interventionsmanagement,int_abx_regimen,Free text,Not available,1,1
+interventionsmanagement,int_abx_regimen,Free text,omnicef,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Omnicef 250 mg/5 mL oral liquid  175 mg = 3.5 mL, PO, Daily, x 10 day(s)",1,1
+interventionsmanagement,int_abx_regimen,Free text,"Omnicef 250mg/5mL, 3mL po qd",1,1
+interventionsmanagement,int_abx_regimen,Free text,one dexamethasone 7mg injection  augmentin (dose unspecified),1,1
+interventionsmanagement,int_abx_regimen,Free text,"oral antibiotics 7 days, 3 times a day, dosage not known",1,1
+interventionsmanagement,int_abx_regimen,Free text,Oral linezolid 110mg tid (3 weeks)  Oral clarithromycin 100mg (3 months),1,1
+interventionsmanagement,int_abx_regimen,Free text,Penicillin  Metronidazole,1,1
+interventionsmanagement,int_abx_regimen,Free text,Penicillin 400mg PO twice daily,1,1
+interventionsmanagement,int_abx_regimen,Free text,Penicillin V 250 mg PO ONCE,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO amoxicillin  PO clavulanic acid,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Amoxicillin 250mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Amoxicillin TID,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Amoxicillin-clavulanate,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO amoxicillin-clavulanate 145mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Amoxicillin-clavulanic acid 150mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,"PO Amoxicillin-clavulanic acid 280mg q12h,  PO Amoxicillin suspension 170mg q24h",1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Azithromycin 125mg,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO azithromycin 128mg q24h  PO rifampin 125mg q24h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Azithromycin 160mg daily  PO Ethambutol 325mg daily  PO Moxifloxacin 160mg daily  PO Rifampin 237.5mg daily,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO azithromycin 187.5mg daily  PO ethambutol 225mg daily  PO rifampin 300mg daily,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Azithromycin 75mg q24h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Azithromycin 80mg q24h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Cefaclor,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Cefazolin 250mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Cefixime 120mg q24h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Cefuroxime,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Cephalexin 125mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Cephalexin 150mg q6h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Cephalexin 160mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO cephalexin 200mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Cephalexin 250mg q24h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Cephalexin 250mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Cephalexin 300mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Cephalexin 330mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Cephalexin 500mg QID,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Cephalexin 50mg/mL,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 110mg q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 112mg q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 125mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 130mg q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 140mg q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 150mg qqwh,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 160mg q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO clarithromycin 174mg q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 180mg q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 185mg q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 200mg bid,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 205mg q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 225mg q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 250mg q6h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 462.5mg q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 5mg q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 5mL BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 65mg q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 7.5mg q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 70mg q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 71.25mg q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 75mg q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 90mg q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clarithromycin 93mg q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,"PO Clarithromycin, PO Rifampin",1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clavulin,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clavulin 115mg q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clavulin 200mg q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clavulin 250mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clavulin 300mg q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clavulin q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clindamycin 150mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clindamycin 247.5mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clindamycin 82.5mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clindamycin 85mg twice daily,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Clindamycin palmitate oral liquid 90mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Cotrimoxazole 35mg q24h  PO Clindamycin 70mg q8h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Isoniazid 120mg,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Itraconazole 30mg q24h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Itraconazole 36mg q24h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Levofloxacin,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Rifabutin 70mg q24h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Rifampin,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Rifampin 15mg/kg/day q24h  PO Clarithromycin 25mg/kg/day q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO rifampin 200mg q24h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO rifampin 200mg q24h  PO azithromycin 200mg q24h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Rifampin 240mg q24h  PO Pyrazinamide 250mg q24h  PO Isoniazid 240mg q24h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Rifampin 380mg q24h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Rifampin 380mg q24h  PO Clarithromycin 280mg q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Septra,1,1
+interventionsmanagement,int_abx_regimen,Free text,PO Septra 5mg/kg/day q12h,1,1
+interventionsmanagement,int_abx_regimen,Free text,rifabutin 150 mg QD,1,1
+interventionsmanagement,int_abx_regimen,Free text,rifampicine 10mg/kg 2   x/dag en claythromycine 125mg 2x/dag t,1,1
+interventionsmanagement,int_abx_regimen,Free text,"rifampin (300 mg QD), azithromycin (4 mL QD) , ethambutol (100 mg QD)",1,1
+interventionsmanagement,int_abx_regimen,Free text,Rifampin (unsure of date added)  Biaxin   Ethambutol,1,1
+interventionsmanagement,int_abx_regimen,Free text,Rifampin 100mg   Biaxin 125mg,1,1
+interventionsmanagement,int_abx_regimen,Free text,rifampin 125 mg BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,Rifampin 130 mg QD  Clarithromycin 100 mg BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,Rifampin 140 mg QD   Clarithromycin 100 mg BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,"rifampin 160 mg QD, clarithromycin 120 mg BID",1,1
+interventionsmanagement,int_abx_regimen,Free text,Rifampin 200mg orally once daily,1,1
+interventionsmanagement,int_abx_regimen,Free text,rifampin 50 mg QD  clarithromycin 75 mg BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,rifampin [RIFADIN] 50 mg/mL suspension 4 mL by mouth one time daily.,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Rocephin IM, cefdinir 250 mg/5mL (take 2.5 mL po qd)",1,1
+interventionsmanagement,int_abx_regimen,Free text,single-dose IV clindamycin,1,1
+interventionsmanagement,int_abx_regimen,Free text,sulfamethoxazole-trimethoprim 200mg-40mg/5ml PO BID,1,1
+interventionsmanagement,int_abx_regimen,Free text,Trimethoprim/Sulfamethoxazole (Bactrim) 50mg by mouth twice daily for 14 days,1,1
+interventionsmanagement,int_abx_regimen,Free text,unasyn ( 200 mg/kg/day of ampicillin × 16 kg (Dosing Weight)),1,1
+interventionsmanagement,int_abx_regimen,Free text,Unknown,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Unknown, just denoted as ""oral abx"" in history and further documentation unavailable",1,1
+interventionsmanagement,int_abx_regimen,Free text,Zithromax 10 milligrams per kilogram on day 1 and 5 milligram per kilogram days 2 through 5,1,1
+interventionsmanagement,int_abx_regimen,Free text,Zithromax 100 mg/5 mL 1 teaspoon today and then one-half  teaspoon on days 2 through 5,1,1
+interventionsmanagement,int_abx_regimen,Free text,"Zithromax 100mg/5ml 1/2 tsp day 1, then 1/4tsp for 4d",1,1
+interventionsmanagement,int_abx_regimen,Free text,"Zithromax 200 mg per 5 mL, 7 mL p.o. on day No. 1, take 3.5 mL p.o. daily on days No. 2 through 30  Ciprofloxacin, unknown regimen for 4 weeks",1,1
+interventionsmanagement,int_abx_stop,Free text,switched to new regimen because of lack of response,10,2
+interventionsmanagement,int_abx_stop,Free text,9/10 days  Patient refused last dose,1,1
+interventionsmanagement,int_abx_stop,Free text,"Added on amoxicillin after MRI showed fluid in middle ear spaces and sinuses    Later, developed diarrhea and vomiting, and mother chose to stop all abx because she did not feel the adenopathy was improving",1,1
+interventionsmanagement,int_abx_stop,Free text,Amikacin stopped given high risk for ototoxicity at 1.63 months. The remaining 4 abx continued (see fourth entry),1,1
+interventionsmanagement,int_abx_stop,Free text,"Changed to a different antibiotic 1 day later (augmentin 600-42.9 mg/5mL, take 2mL po bid, 10 days)",1,1
+interventionsmanagement,int_abx_stop,Free text,Developed generalized rash,1,1
+interventionsmanagement,int_abx_stop,Free text,Diarrhea,1,1
+interventionsmanagement,int_abx_stop,Free text,"Discontinued at 0.7 month (lack of improvement in neck mass) - decided that the persistence of nodes is atypical for a bacterial lymphadenitis, and patient's persistent neutropenia is suggested to be drug induced.",1,1
+interventionsmanagement,int_abx_stop,Free text,Discontinued on 12/31 due to poor tolerance,1,1
+interventionsmanagement,int_abx_stop,Free text,had surgery,1,1
+interventionsmanagement,int_abx_stop,Free text,Increased dose,1,1
+interventionsmanagement,int_abx_stop,Free text,Lack of improvement  Changed to IM Ceftriaxone,1,1
+interventionsmanagement,int_abx_stop,Free text,"lack of improvement, rifampin added in",1,1
+interventionsmanagement,int_abx_stop,Free text,Lack of response,1,1
+interventionsmanagement,int_abx_stop,Free text,Lack of response - presented to ER,1,1
+interventionsmanagement,int_abx_stop,Free text,Lost to follow up,1,1
+interventionsmanagement,int_abx_stop,Free text,"Lymph nodes had no response, rehospitalized and put on IV unasyn",1,1
+interventionsmanagement,int_abx_stop,Free text,Mother stopped the antibiotics due to a lack of improvement.,1,1
+interventionsmanagement,int_abx_stop,Free text,"Nausea, vomiting, and stomach pain",1,1
+interventionsmanagement,int_abx_stop,Free text,no improvement switched to Clindamycin,1,1
+interventionsmanagement,int_abx_stop,Free text,No positive cultures from biopsy,1,1
+interventionsmanagement,int_abx_stop,Free text,patient did not tolerate medication due to emesis,1,1
+interventionsmanagement,int_abx_stop,Free text,Patient discontinued due to diarrhea,1,1
+interventionsmanagement,int_abx_stop,Free text,Patient not tolerating (spitting it out),1,1
+interventionsmanagement,int_abx_stop,Free text,Patient presented to ED for lack of improvement and was transitioned to Augmentin,1,1
+interventionsmanagement,int_abx_stop,Free text,Patient presented to ED for lack of improvement. ED consulted ID who recommended watchful waiting with tissue sample.,1,1
+interventionsmanagement,int_abx_stop,Free text,Patient would not take medication; could not give consistently,1,1
+interventionsmanagement,int_abx_stop,Free text,"Pt could not tolerate oral antibiotics, presented to ED febrile with vomiting",1,1
+interventionsmanagement,int_abx_stop,Free text,reaction to abx,1,1
+interventionsmanagement,int_abx_stop,Free text,Rifabutin was stopped because the microbe was not sensitive to it.,1,1
+interventionsmanagement,int_abx_stop,Free text,"Side effects (diarrhea), stopped after 5 days (half of prescribed course)",1,1
+interventionsmanagement,int_abx_stop,Free text,"side effects to medications including weight loss, decreased appetite, and fatigue so stopped at 1 month ID followup",1,1
+interventionsmanagement,int_abx_stop,Free text,"significant diarrhea, vomiting",1,1
+interventionsmanagement,int_abx_stop,Free text,"Stopped after 1 day, because risk of MRSA (parents are healthcare workers)",1,1
+interventionsmanagement,int_abx_stop,Free text,stopped after 4 days (0.13 month) because of emesis and diarrhea,1,1
+interventionsmanagement,int_abx_stop,Free text,Stopped after 7 days (0.23) because no improvement,1,1
+interventionsmanagement,int_abx_stop,Free text,Stopped early to obtain accurate cultures at Mayo,1,1
+interventionsmanagement,int_abx_stop,Free text,Stopped Rifampin after 1 month due to concern for skin changes and per physician recommendation given side effect  Family stopped giving azithromycin after about 1 month despite recommendations to continue,1,1
+interventionsmanagement,int_abx_stop,Free text,Stopped within a few days to swap to augmentin due to lack of improvement,1,1
+interventionsmanagement,int_abx_stop,Free text,surgery,1,1
+interventionsmanagement,int_abx_stop,Free text,Switch to IM Rocephin 500mg 1 dose,1,1
+interventionsmanagement,int_abx_stop,Free text,Switched regimen to Azithromycin due to positive Mycobacterium Avium Complex cultures from FNA,1,1
+interventionsmanagement,int_abx_stop,Free text,switched to Augmentin due to lack of response,1,1
+interventionsmanagement,int_abx_stop,Free text,Switched to higher dose 120mg,1,1
+interventionsmanagement,int_abx_stop,Free text,Switched to lower dose 160mg,1,1
+interventionsmanagement,int_abx_stop,Free text,"Switched to new regimen because of lack of response. Patient had significant improvement of cervical lymphadenopathy, but facial lesion persisted.",1,1
+interventionsmanagement,int_abx_stop,Free text,switched to new regimen because of surgery,1,1
+interventionsmanagement,int_abx_stop,Free text,"Switched to NTM specific antibiotics (rifampin, azithromycin)",1,1
+interventionsmanagement,int_abx_stop,Free text,Switched to Omnicef at some point,1,1
+interventionsmanagement,int_abx_stop,Free text,Switched to PO clarithromycin because of lack of response,1,1
+interventionsmanagement,int_abx_stop,Free text,switched to rifabutin on 6/14 due to resistance to rifampin on cultures,1,1
+interventionsmanagement,int_abx_stop,Free text,switched to rifampin 160 mg BID,1,1
+interventionsmanagement,int_abx_stop,Free text,"Throat swab grew beta hemolytic strep group A, so patient was switched to clarithromycin",1,1
+interventionsmanagement,int_abx_stop,Free text,Was prescribed 2 weeks (0.47 month) but stopped at 1 week because patient was admitted to hospital,1,1
+interventionsmanagement,int_abx_stop,Free text,Worsening of symptoms,1,1
+interventionsmanagement,int_clinobs_rat,Free text,"1 month of wound care with flamazine cream. inflammation decreased, wound closed, and patient remains well",1,1
+interventionsmanagement,int_clinobs_rat,Free text,76 weeks since re-presentation with swelling and skin colour changes after incision and curettage.,1,1
+interventionsmanagement,int_clinobs_rat,Free text,Decided to defer abx and check-up again in a few months,1,1
+interventionsmanagement,int_clinobs_rat,Free text,discussed option of waiting for the process to settle naturally or alternatively surgical excision. Lesion spontaneously drained and patient has been doing well,1,1
+interventionsmanagement,int_clinobs_rat,Free text,"Given the absence of any concerning features on ultrasound, and the fact that it has remained clinically stable, decided to proceed conservatively.",1,1
+interventionsmanagement,int_clinobs_rat,Free text,ID recommended no additional abx,1,1
+interventionsmanagement,int_clinobs_rat,Free text,"Initially thought to be vascular malformation, then was improving on its own.",1,1
+interventionsmanagement,int_clinobs_rat,Free text,N/A,1,1
+interventionsmanagement,int_clinobs_rat,Free text,"Parents are not interested in doing anything aggressive, and prior lymph node ruptured and self-resolved, so this lump was watched to see if it would do the same.",1,1
+interventionsmanagement,int_clinobs_rat,Free text,"proximity to facial nerve.  Spontaneous eruption with drainage.   Pus was cultured, positive for mycobacteria avium",1,1
+interventionsmanagement,int_clinobs_rat,Free text,Seemed to be improving on its own.,1,1
+interventionsmanagement,int_clinobs_rat,Free text,"The pulmonary and mediastinal findings are not dramatic enough for sarcoidosis, and I have reviewed these findings with our radiologists here.  Additionally, the pulmonary nodules are indistinct enough that a lung biopsy would probably not be helpful at this time.  In fact, it may be difficult to identify these nodules on thoracotomy.  The mediastinal lymph nodes could be biopsied but again they are not of a very dramatic size, and the yield from biopsy would probably be quite low.     I think t",1,1
+interventionsmanagement,int_clinobs_rat,Free text,Unclear if this is a recurrence of MAC or a viral/upper respiratory tract infection,1,1
+interventionsmanagement,int_inexc_type_spec_oth,Free text,Unknown,9,5
+interventionsmanagement,int_inexc_type_spec_oth,Free text,Dermatology,2,1
+interventionsmanagement,int_inexc_type_spec_oth,Free text,interventional radiology,2,1
+interventionsmanagement,int_inexc_type_spec_oth,Free text,Pediatric Surgery,2,2
+interventionsmanagement,int_inexc_type_spec_oth,Free text,Pediatrics,2,1
+interventionsmanagement,int_inexc_type_spec_oth,Free text,Haematology,1,1
+interventionsmanagement,int_inexc_type_spec_oth,Free text,Pediatrician,1,1
+interventionsmanagement,int_rat,Free text,Biopsy,5,5
+interventionsmanagement,int_rat,Free text,Incision and drainage,4,4
+interventionsmanagement,int_rat,Free text,lymphadenitis,4,3
+interventionsmanagement,int_rat,Free text,Suspected infectious cause,4,4
+interventionsmanagement,int_rat,Free text,Treatment,4,4
+interventionsmanagement,int_rat,Free text,diagnosis and treatment,3,3
+interventionsmanagement,int_rat,Free text,lack of improvement,3,3
+interventionsmanagement,int_rat,Free text,Cervical Lymphadenitis,2,2
+interventionsmanagement,int_rat,Free text,Diagnosis,2,2
+interventionsmanagement,int_rat,Free text,"diagnosis, treatment",2,2
+interventionsmanagement,int_rat,Free text,empiric treatment,2,2
+interventionsmanagement,int_rat,Free text,failed abx therapy,2,2
+interventionsmanagement,int_rat,Free text,infection,2,2
+interventionsmanagement,int_rat,Free text,Lack of improvement on abx,2,2
+interventionsmanagement,int_rat,Free text,Lymphadenopathy,2,2
+interventionsmanagement,int_rat,Free text,non-diagnostic FNA,2,2
+interventionsmanagement,int_rat,Free text,"Obtain Diagnosis, Treat Disease",2,2
+interventionsmanagement,int_rat,Free text,Treat infection,2,2
+interventionsmanagement,int_rat,Free text,treatment failure,2,2
+interventionsmanagement,int_rat,Free text,"""I really think that the writing is on the wall, and we are going to need to do an operation.""",1,1
+interventionsmanagement,int_rat,Free text,"""Treat disease""",1,1
+interventionsmanagement,int_rat,Free text,"**Only record of this is in a later appointment's visit notes, no op report",1,1
+interventionsmanagement,int_rat,Free text,*Unknown when exactly this was done - stated in Mayo note 6/1/2017 that it was done prior to 3/29/2017 because the provider thought it may be a reactive lymphadenopathy.,1,1
+interventionsmanagement,int_rat,Free text,"1 Right neck mass, consistent with branchial cleft cyst     RECOMMENDATION  Excisional removal, possible tonsillectomy if the tract extends up into the oral cavity.",1,1
+interventionsmanagement,int_rat,Free text,2 months of triple therapy along with excision,1,1
+interventionsmanagement,int_rat,Free text,7mg,1,1
+interventionsmanagement,int_rat,Free text,abscess,1,1
+interventionsmanagement,int_rat,Free text,"Abscess clinically evident, also seen on US",1,1
+interventionsmanagement,int_rat,Free text,Abscess incision and drain,1,1
+interventionsmanagement,int_rat,Free text,"abscess, failed conservative management",1,1
+interventionsmanagement,int_rat,Free text,Abx for 10 days to see if there will be a change in size of the lump on his neck.,1,1
+interventionsmanagement,int_rat,Free text,Abx Rifampin started in order to provide additional coverage for ATM infection.,1,1
+interventionsmanagement,int_rat,Free text,abx treatment failure,1,1
+interventionsmanagement,int_rat,Free text,Abx treatment failure; CT showing necrosis,1,1
+interventionsmanagement,int_rat,Free text,acute cervical lymphadenitis of unknown etiology,1,1
+interventionsmanagement,int_rat,Free text,acute lymphadenitis,1,1
+interventionsmanagement,int_rat,Free text,Acute nature of mass and some mild redness of right tonsillar pillar,1,1
+interventionsmanagement,int_rat,Free text,Acute Otitis Media concurrent,1,1
+interventionsmanagement,int_rat,Free text,Add rifampin due to occurrence of new lesions,1,1
+interventionsmanagement,int_rat,Free text,added as per Redbook's recommendation for nonresponsive cervical lymphadenitis to treat for MAC lymphadenopathy,1,1
+interventionsmanagement,int_rat,Free text,"addressing fistula, debulking and leaving residual disease behind",1,1
+interventionsmanagement,int_rat,Free text,"Admitted for further diagnostics with lymph node aspiration, LP, and lab work under anesthesia.  LP showed 26 white blood cells (WBCs) with a negative PCR for tuberculosis. However, positive LP with WBCs present, in consultation with ID specialist:  isoniazid, rifampicin, pyriazinamide, ethionamide, moxifloxacin, and dexamethasone should be started.",1,1
+interventionsmanagement,int_rat,Free text,"AFB+ from FNA indicate atypical myco, but surgical intervention is higher risk due to proximity to the facial nerve. Elect to pursue more abx treatment first.",1,1
+interventionsmanagement,int_rat,Free text,Also being treated for active TB,1,1
+interventionsmanagement,int_rat,Free text,"Although some of these diseases resolve without intervention, those that fistulized especially within the short time are likely to cause more issues going forward.  In these circumstances it is best to intervene immediately surgically to halt the process, obtain diagnosis and to cure the disease.",1,1
+interventionsmanagement,int_rat,Free text,antibiotic recommendation for atypical mycobacterium,1,1
+interventionsmanagement,int_rat,Free text,"Antibiotic treatment failure, higher success rate of complete excision",1,1
+interventionsmanagement,int_rat,Free text,"At this point, I think we can proceed with a trial of antibiotics assuming that it is an adenitis.  We will use clindamycin to treat both anaerobes and aerobic sources",1,1
+interventionsmanagement,int_rat,Free text,"At this point, I would recommend I&D and then treatment with antibiotics for a month.  I will put him on Augmentin.  We will await cultures.",1,1
+interventionsmanagement,int_rat,Free text,"At this point, we would like to go ahead and add Keflex 250 mg per 5 mL, 6 mL by mouth three times daily for the next two weeks to cover for staph infections",1,1
+interventionsmanagement,int_rat,Free text,Atyp myco of submandibular nodes suspected,1,1
+interventionsmanagement,int_rat,Free text,Atypical Mycobacteria draining lymph nodes.,1,1
+interventionsmanagement,int_rat,Free text,Atypical mycobacterial lymphadenitis and lymphadenopathy of the right face and neck that has worsened with time,1,1
+interventionsmanagement,int_rat,Free text,Augmentin 400-57 mg/5 mL suspension 5 mL by mouth every 12 hours x10d,1,1
+interventionsmanagement,int_rat,Free text,augmentin caused rash,1,1
+interventionsmanagement,int_rat,Free text,bactrim caused some improvement,1,1
+interventionsmanagement,int_rat,Free text,Bartonella serology weakly positive,1,1
+interventionsmanagement,int_rat,Free text,"Bartonella titer positive. Suspicion of false positive due to lack of cat exposure, but abx prescribed to cover Bartonella while awaiting imaging",1,1
+interventionsmanagement,int_rat,Free text,"Based on the bulk of disease seen on the scan, and the fact that family feels the neck mass is getting bigger despite medical therapy",1,1
+interventionsmanagement,int_rat,Free text,"Because of the risk of development of resistance, we need to use 3 drugs initially.  Treatment duration will depend on response to therapy but will be at least 6 months.  Hopefully we can get at least 2 months of three drug therapy.",1,1
+interventionsmanagement,int_rat,Free text,Before and after biopsy due to concerns of infection,1,1
+interventionsmanagement,int_rat,Free text,Believed to be an abscess,1,1
+interventionsmanagement,int_rat,Free text,Believed to be infected branchial cyst,1,1
+interventionsmanagement,int_rat,Free text,"Believed to be soft tissue infection, IV access was already established",1,1
+interventionsmanagement,int_rat,Free text,Best course of action would be to perform an US guided FNA biopsy of the lesion for tissue diagnosis and cultures followed by an infectious disease consult for their input with follow-up with us after these are complete.  Antibiotics have not been helpful to date so would not recommend adding antibiotic coverage at this time and will defer to our ID colleagues.,1,1
+interventionsmanagement,int_rat,Free text,Biopsy showed caseating cheesy pus reminiscent of atypical mycobacteria,1,1
+interventionsmanagement,int_rat,Free text,biopsy to guide further treatment,1,1
+interventionsmanagement,int_rat,Free text,"bone marrow biopsy to confirm that the bone marrow is working well and that the neutropenia is due to consumption in infected lesion, and that anemia is due to chronic inflammation. Rule out malignancy",1,1
+interventionsmanagement,int_rat,Free text,Broad differential,1,1
+interventionsmanagement,int_rat,Free text,"Cefazolin, clindamycin",1,1
+interventionsmanagement,int_rat,Free text,cervical adenitis empiric therapy,1,1
+interventionsmanagement,int_rat,Free text,cervical lymphadenitis of unknown etiology,1,1
+interventionsmanagement,int_rat,Free text,change in color,1,1
+interventionsmanagement,int_rat,Free text,"Child is otherwise healthy, without fevers, so pathology on the lesion is necessary. Concern about marginal mandibular nerve thus opting to avoid excisional biopsy",1,1
+interventionsmanagement,int_rat,Free text,choice of the pediatricians to treat with antibiotics,1,1
+interventionsmanagement,int_rat,Free text,Clarithromycin shown to help reverse infection caused by atypical mycobacterial infection,1,1
+interventionsmanagement,int_rat,Free text,Clindamycin IV 150mg TID  Ceftriaxone IV 750mg,1,1
+interventionsmanagement,int_rat,Free text,Co-occuring ear infection thought to potentially be cause of lymphadenopathy,1,1
+interventionsmanagement,int_rat,Free text,concern for parotid tumor,1,1
+interventionsmanagement,int_rat,Free text,Concerns of infected lymph node,1,1
+interventionsmanagement,int_rat,Free text,"concurrent strep through infection and ""suspicious bump""",1,1
+interventionsmanagement,int_rat,Free text,Conservative treatment failure,1,1
+interventionsmanagement,int_rat,Free text,Continued enlargement of level 4 lymph nodes followed with US after prior complete excision,1,1
+interventionsmanagement,int_rat,Free text,cover MRSA and cat scratch disease,1,1
+interventionsmanagement,int_rat,Free text,"CT examination demonstrates calcification in the right palpable lymph node.  Given the history of atypical TB, I would recommend surgical excision",1,1
+interventionsmanagement,int_rat,Free text,Culture from neck grew Staph Aureus,1,1
+interventionsmanagement,int_rat,Free text,culture positivity,1,1
+interventionsmanagement,int_rat,Free text,"Culture sensitivities of S. Aureus showed susceptibilities to clindamycin, cloxacillin, erythromycin, tri-sulfa",1,1
+interventionsmanagement,int_rat,Free text,Debridement and neck dissection,1,1
+interventionsmanagement,int_rat,Free text,debulk and curettage lesion to help increase time to healing,1,1
+interventionsmanagement,int_rat,Free text,debulking/biopsy,1,1
+interventionsmanagement,int_rat,Free text,decision for antibiotics given risks associated with surgical excision,1,1
+interventionsmanagement,int_rat,Free text,decrease size/number of lymph nodes,1,1
+interventionsmanagement,int_rat,Free text,Definitive treatment,1,1
+interventionsmanagement,int_rat,Free text,developed fistula on antibiotics,1,1
+interventionsmanagement,int_rat,Free text,development of cutaneous fistulas and progression to involve contralateral side,1,1
+interventionsmanagement,int_rat,Free text,"diagnose, treat",1,1
+interventionsmanagement,int_rat,Free text,"diagnose, treat disease",1,1
+interventionsmanagement,int_rat,Free text,"Diagnosis, unsure if congenital defect",1,1
+interventionsmanagement,int_rat,Free text,Diagnostic aspiration,1,1
+interventionsmanagement,int_rat,Free text,Did not resolve with abx therapy,1,1
+interventionsmanagement,int_rat,Free text,differential diagnosis of lymphoproliferative disease Vs. Exacerbation of MAC infection.,1,1
+interventionsmanagement,int_rat,Free text,"Difficult to predict how this sinus tract and possible inclusion cyst will develop, it is difficult to demonstrate the possibility of morbidity with watchful waiting. Given the multitude of unknowns, family would like to proceed with trans-oral excision.",1,1
+interventionsmanagement,int_rat,Free text,Discharge,1,1
+interventionsmanagement,int_rat,Free text,"Due to the anatomical relationships with the marginal ramus of the facial nerve, an open biopsy carries a high risk of nerve failure/damage. In consultation with the pediatrician and radiologist, the decision is made to initially perform a core biopsy under general anesthesia.",1,1
+interventionsmanagement,int_rat,Free text,elevated white cell count,1,1
+interventionsmanagement,int_rat,Free text,Enlarged lymph node present for 1 month and has continued to enlarge.,1,1
+interventionsmanagement,int_rat,Free text,Enlarged nodule in the left neck near the angle of the  jaw.,1,1
+interventionsmanagement,int_rat,Free text,enlarging abscess,1,1
+interventionsmanagement,int_rat,Free text,Enlarging neck mass,1,1
+interventionsmanagement,int_rat,Free text,"enlarging painful abscess, low clinical suspicion for NTM at the time.",1,1
+interventionsmanagement,int_rat,Free text,Enlarging parotid lymph nodes,1,1
+interventionsmanagement,int_rat,Free text,ensure that the tissue is properly analyzed for possible nontuberculous mycobacterial infection versus an H pylori infection vs lymphoma,1,1
+interventionsmanagement,int_rat,Free text,"ESTABLISH DIAGNOSIS, TREATMENT. Left Neck Mass",1,1
+interventionsmanagement,int_rat,Free text,etiology of these nodes/absceses is still unclear with previous micro showing absence of AFB and last I&D showing no growth,1,1
+interventionsmanagement,int_rat,Free text,"Examination revealed a 2.2 to 2.5 cm cystic nodule of the left preauricular region. Such cystic nodule may be an epidermal cyst, a sebaceous cyst, or less likely a dermoid cyst or hemangioma. Options were discussed with her parents, including continued observation.   Different choices including aspiration of the cyst, incision and drainage, and excision were discussed. Pros   and cons were discussed. Possible complications were all discussed, including infection, scarring, bleeding, recurrence o",1,1
+interventionsmanagement,int_rat,Free text,exclude persistent underlying bacterial process and completely cure ongoing MAC lymphadenitis,1,1
+interventionsmanagement,int_rat,Free text,Extended post-operative course of abx,1,1
+interventionsmanagement,int_rat,Free text,extension of disease,1,1
+interventionsmanagement,int_rat,Free text,Extensive trial of abx without any improvement; concerning overlying skin changes and enlarging node,1,1
+interventionsmanagement,int_rat,Free text,"failed abx management, progression of fistula",1,1
+interventionsmanagement,int_rat,Free text,Failed abx treatment,1,1
+interventionsmanagement,int_rat,Free text,"failed abx, parotid involvement",1,1
+interventionsmanagement,int_rat,Free text,"Failed outpatient antibiotics, violaceous hue over 2 separate areas that have begin to involve the skin",1,1
+interventionsmanagement,int_rat,Free text,failed prior abx therapy,1,1
+interventionsmanagement,int_rat,Free text,Failure of antibiotic treatment,1,1
+interventionsmanagement,int_rat,Free text,"failure of clindamycin, rifampin. also had culture confirmed rapid growing NTM",1,1
+interventionsmanagement,int_rat,Free text,"Failure of other treatments, inflammatory parotid abscess",1,1
+interventionsmanagement,int_rat,Free text,failure to resolve with aspiration and abx,1,1
+interventionsmanagement,int_rat,Free text,failure to respond to cephalexin and clindamycin --> potential diagnosis of atypical mycobacterium infection was considered,1,1
+interventionsmanagement,int_rat,Free text,Failure to respond to several trials of antibiotics,1,1
+interventionsmanagement,int_rat,Free text,few nodes remaining after resection,1,1
+interventionsmanagement,int_rat,Free text,"firm large swelling, suspcion of lymphoma",1,1
+interventionsmanagement,int_rat,Free text,first trial of treatment for suspected cellulitis,1,1
+interventionsmanagement,int_rat,Free text,fistula formation,1,1
+interventionsmanagement,int_rat,Free text,"for ""red ears and throat""",1,1
+interventionsmanagement,int_rat,Free text,For broader Staph coverage and improved intracellular penetration,1,1
+interventionsmanagement,int_rat,Free text,for definitive management,1,1
+interventionsmanagement,int_rat,Free text,"For lower extremity MRSA, regimen overlapped with LAN",1,1
+interventionsmanagement,int_rat,Free text,for possible anaerobic bacterial etiology,1,1
+interventionsmanagement,int_rat,Free text,Given granulomatous inflammation of FNA and persistence of adenopathy this most likely represents an atypical mycobacterial infection; Rapid change in lymph node makes surgery more urgent,1,1
+interventionsmanagement,int_rat,Free text,"given patient's SCID/bone marrow transplant, ID determined it would be best to start a drug regimen following incisional biopsy.",1,1
+interventionsmanagement,int_rat,Free text,"given patient's SCID/bone marrow transplant, ID determined patient should be on long-term abx therapy",1,1
+interventionsmanagement,int_rat,Free text,"Given the outlined history and physical examination findings, the most likely etiology is some infectious type of problem.  Given the lack of response to multiple courses of antibiotics, I would recommend removal of the submandibular node with extensive evaluation by pathology and microbiology.  In addition, I would also recommend a small preauricular flap to expose the area in the parotid for culture.  If this proves to be atypical mycobacteria, the area will likely need to be curetted out.  Gi",1,1
+interventionsmanagement,int_rat,Free text,had two cultures now growing H. influenzae and lymphadenopathy that developed post OR - should be susceptible to cefuroxime,1,1
+interventionsmanagement,int_rat,Free text,Has not responded to 8 weeks of antibiotic therapy and has fistulized,1,1
+interventionsmanagement,int_rat,Free text,"he developed a high fever, chills, and sweats and was admitted to the hospital and received a three day course of clindamycin followed by a four day course of IV azithromycin and IV third generation cephalosporin.  He was then discharged on a course of oral azithromycin.",1,1
+interventionsmanagement,int_rat,Free text,help us diagnostically and also decrease the chance of this draining spontaneously,1,1
+interventionsmanagement,int_rat,Free text,"Her PPD was positive and it is felt that this lesion on her neck represents atypical mycobacterium. Given this, surgery is certainly warranted.",1,1
+interventionsmanagement,int_rat,Free text,high clinical suspicion for NTM,1,1
+interventionsmanagement,int_rat,Free text,"high suspicion for immunodeficiency, previously isolated MSSA",1,1
+interventionsmanagement,int_rat,Free text,highest likelihood of yielding a diagnosis + needed debulking procedure,1,1
+interventionsmanagement,int_rat,Free text,Hopeful that abx will allow wound to diminish in size so that an excisional biopsy would be curative.,1,1
+interventionsmanagement,int_rat,Free text,I do not think she has a whole lot of other options as atypical mycobacteria really does not respond well to medical therapy. - note following CT displaying multiple involved nodes and providers suspect atypical micro already,1,1
+interventionsmanagement,int_rat,Free text,"I explained to the parents that with or without the need for further surgery, she will probably require a 6-12 month course of antimycobacterials for her atypical mycobacterial cervical adenitis.  Mr. and Mrs. Lloyd feel comfortable with this approach.",1,1
+interventionsmanagement,int_rat,Free text,I&D completed this day.,1,1
+interventionsmanagement,int_rat,Free text,"ID advice:  Referral to the emergency department due to headache and morning sickness:    Initially, we wanted to postpone further diagnostics due to the absence of risk factors for true tuberculosis, but now there are (headache and morning sickness).  Recommendation:  Pus evacuation for auramine staining, M. tuberculosis PCR, Mycobacterial PCR, and MGIT culture (and common Gram staining and culture): asked the ENT resident if this could be done simply through incision of the abscess (incision a",1,1
+interventionsmanagement,int_rat,Free text,ID felt neck swelling was not consistent with recurrent atypical mycobacterial infection; CT concerning for secondary infection,1,1
+interventionsmanagement,int_rat,Free text,Identification of Mass,1,1
+interventionsmanagement,int_rat,Free text,in the low likelihood of a superimposed bacterial infection with streptococcus anginosus,1,1
+interventionsmanagement,int_rat,Free text,Incision and drainage of left neck abscess,1,1
+interventionsmanagement,int_rat,Free text,"incision and drainage of multiple abscesses (postauricular, preauricular, submandibular,  and bilateral retropharyngeal) given multiple sites of involvement and obtain culture for diagnosis",1,1
+interventionsmanagement,int_rat,Free text,Incision and drainage of neck lesion,1,1
+interventionsmanagement,int_rat,Free text,"incomplete resolution with antibiotic, no glandular involvement on MRI",1,1
+interventionsmanagement,int_rat,Free text,Incomplete skin closure and overlying lack of improvement of skin changes,1,1
+interventionsmanagement,int_rat,Free text,"increase in size of lesion, increase abx coverage prior to surgery",1,1
+interventionsmanagement,int_rat,Free text,Increasing adenopathy,1,1
+interventionsmanagement,int_rat,Free text,Indications: for Infection,1,1
+interventionsmanagement,int_rat,Free text,"inflammation, allergic to penicillins",1,1
+interventionsmanagement,int_rat,Free text,initial diagnosis and treatment with incision and drainage and partial removal mass,1,1
+interventionsmanagement,int_rat,Free text,"Initial diagnosis of strep, given positive strep culture from the throat",1,1
+interventionsmanagement,int_rat,Free text,initial therapy while waiting for imaging.,1,1
+interventionsmanagement,int_rat,Free text,"Investigate for Bartonella PCR, TB culture, bacterial culture, fungal culture",1,1
+interventionsmanagement,int_rat,Free text,"invovement of submandibular gland, progression on antibiotics",1,1
+interventionsmanagement,int_rat,Free text,IV ceftriaxone 275mg q24h  IV vancomycin 70mg q6h,1,1
+interventionsmanagement,int_rat,Free text,IV clindamycin,1,1
+interventionsmanagement,int_rat,Free text,lab results,1,1
+interventionsmanagement,int_rat,Free text,Lack of improvement - persistent neck mass. Suspected Atypical mycobacterial infx,1,1
+interventionsmanagement,int_rat,Free text,"Lack of improvement from clarithromycin alone, ID suggested to add ethambutol",1,1
+interventionsmanagement,int_rat,Free text,Lack of improvement on Amoxicillin,1,1
+interventionsmanagement,int_rat,Free text,Lack of improvement on clindamycin,1,1
+interventionsmanagement,int_rat,Free text,lack of improvement with abx,1,1
+interventionsmanagement,int_rat,Free text,Lack of improvement. Removed for diagnosis and treatment.,1,1
+interventionsmanagement,int_rat,Free text,large calcified node with tract to the skin,1,1
+interventionsmanagement,int_rat,Free text,left cervical adenopathy,1,1
+interventionsmanagement,int_rat,Free text,Lesion continuing to decrease in size and positive Mycobacterium culture.  Decrease in the size of the swelling would help with the excision should there be surgery in the future.,1,1
+interventionsmanagement,int_rat,Free text,Lesion is getting worse and spreading towards neck. In dangerous area to attempt surgery.,1,1
+interventionsmanagement,int_rat,Free text,"Lesion of unspecified nature. Given the significant erythema, if this is infected, she should be on abx.",1,1
+interventionsmanagement,int_rat,Free text,"likely atypical mycobacterial infection. treatment, prevent complications.",1,1
+interventionsmanagement,int_rat,Free text,"Likely atypical mycobacterium infection, draining sinus tract, suppurative",1,1
+interventionsmanagement,int_rat,Free text,"Localized lump on the left neck that has not improved with antibiotics, suspicious for atypical mycobacteria.",1,1
+interventionsmanagement,int_rat,Free text,lump on neck and positive streptococcus throat swab,1,1
+interventionsmanagement,int_rat,Free text,Lump under the right jaw line could represent an abscess or possibly an infected or irritated lymph node.,1,1
+interventionsmanagement,int_rat,Free text,"Lymph node has increased in size, patient had previous disseminated NTM infection not involving the head and neck",1,1
+interventionsmanagement,int_rat,Free text,Mass in left neck consistent with atypical mycobacterium. Treated with Biaxin with some decreased swelling.,1,1
+interventionsmanagement,int_rat,Free text,"Modified radical neck dissection, cervical lymphadenopathy",1,1
+interventionsmanagement,int_rat,Free text,most likely atypical mycobacterial infection,1,1
+interventionsmanagement,int_rat,Free text,Most likely infectious but believed patient would not tolerate a FNA well,1,1
+interventionsmanagement,int_rat,Free text,MRSA in urine and lymphadenopathy,1,1
+interventionsmanagement,int_rat,Free text,multimodal management with combination of incision and curettage and long-term antibiotics,1,1
+interventionsmanagement,int_rat,Free text,Multiple large left-sided lymph nodes.,1,1
+interventionsmanagement,int_rat,Free text,My impression is that this represents a right neck mass which appears to be superficial and more likely a necrotic lymph node and may be an atypical Mycobacterial infection.  I have recommended excision of the mass.,1,1
+interventionsmanagement,int_rat,Free text,"Nearly 4-year-old girl with Mycobacterium avium complex cervical adenitis.  She may have had a secondary bacterial infection causing the erythema and the pus that was noted when it was initially incised.  She does not have a history that would suggest an underlying immune problem and I believe this to be the common childhood cervical adenitis that can occur with Mycobacterium avium complex.       I concur that she needs an excisional biopsy.  In keeping with that, questions were asked with regar",1,1
+interventionsmanagement,int_rat,Free text,neck mass excision,1,1
+interventionsmanagement,int_rat,Free text,Neck mass with concerning features on ultrasound.,1,1
+interventionsmanagement,int_rat,Free text,necrotic or abscessed cervical adenitis,1,1
+interventionsmanagement,int_rat,Free text,New abscess shown on US,1,1
+interventionsmanagement,int_rat,Free text,new abx in case prior myco species not responsive to Biaxin,1,1
+interventionsmanagement,int_rat,Free text,new clinical suspicion for mycobacterial infection,1,1
+interventionsmanagement,int_rat,Free text,new lesion,1,1
+interventionsmanagement,int_rat,Free text,New lesion after excisional biopsy,1,1
+interventionsmanagement,int_rat,Free text,no improvement on antibiotics,1,1
+interventionsmanagement,int_rat,Free text,no improvement w/ abx,1,1
+interventionsmanagement,int_rat,Free text,no improvement with the Augmentin,1,1
+interventionsmanagement,int_rat,Free text,No response of lymph nodes to oral Bactrim,1,1
+interventionsmanagement,int_rat,Free text,no response to abx,1,1
+interventionsmanagement,int_rat,Free text,No sign of malignancy in biopsy and inflammatory cells in biopsy suggesting infectious nature,1,1
+interventionsmanagement,int_rat,Free text,non healing cervical node,1,1
+interventionsmanagement,int_rat,Free text,none available,1,1
+interventionsmanagement,int_rat,Free text,none provided - enlarged lymph nodes in left neck,1,1
+interventionsmanagement,int_rat,Free text,"nonresponsive to Unasyn and Augmentin courses, trial antibiotics prior to consideration surgical excision",1,1
+interventionsmanagement,int_rat,Free text,Not available,1,1
+interventionsmanagement,int_rat,Free text,"Not clear, seems to be included once atypical myco suspected at an unknown time for 6 months",1,1
+interventionsmanagement,int_rat,Free text,Not responsive to abx,1,1
+interventionsmanagement,int_rat,Free text,"Obtain diagnosis, suspected to be thyroglossal  duct cyst",1,1
+interventionsmanagement,int_rat,Free text,"OBTAIN DIAGNOSIS, TREAT DISEASE.",1,1
+interventionsmanagement,int_rat,Free text,"Obtain Diagnosis, Treat Disease. Left Neck Mass.",1,1
+interventionsmanagement,int_rat,Free text,"On exam, there is indeed considerable swelling and a little bit more erythema of the posterior neck mass, and under the circumstances, we elected to go ahead and drain that so that it does spontaneously rupture on it's own.",1,1
+interventionsmanagement,int_rat,Free text,"On March 3 she underwent a second surgery, this time an excision of the involved lymph nodes.  Speaking with Dr. Bartynski, he was able to remove roughly 2/3rds of the involved lymph nodes.  The other nodes were in close proximity to the facial nerve and were not able to be resected.",1,1
+interventionsmanagement,int_rat,Free text,OSH work up (rationale not available),1,1
+interventionsmanagement,int_rat,Free text,over a year without resolution,1,1
+interventionsmanagement,int_rat,Free text,"Over the next few days, the lymph node became larger and more tender and at that time she was switched to Augmentin",1,1
+interventionsmanagement,int_rat,Free text,"Over the past weeks, the mass seems to have increased size.  They deny any drainage however.  She states that her son is not himself and hasn't been eating well since this node appeared.  I recommended that an excisional biopsy be performed.  Did explain the risks, goals and convalescence involved with the excisional biopsy.  Did also discuss with her the possibility of an overnight stay in the hospital.  If this node reveals anything besides Bartonella for example any microbacterium we would co",1,1
+interventionsmanagement,int_rat,Free text,pain associated with fluctuance,1,1
+interventionsmanagement,int_rat,Free text,"Parents preferred to continue to try conservative management before proceeding with an excisional biopsy, as recommended by the provider",1,1
+interventionsmanagement,int_rat,Free text,parents wanted to wait on definitive excision,1,1
+interventionsmanagement,int_rat,Free text,"Partial response to previous trial of Bactrim, wanted to try a longer course of it",1,1
+interventionsmanagement,int_rat,Free text,"Patient developed multiple fistula and risked condition worsening significantly to make surgical resection impossible or with severe morbidity. Thus, surgical indication was warranted despite risks.",1,1
+interventionsmanagement,int_rat,Free text,Patient had amoxicillin at hand from family doctor,1,1
+interventionsmanagement,int_rat,Free text,patient had previous allergic reaction to clarithromycin,1,1
+interventionsmanagement,int_rat,Free text,"Patient had strongly positive Bartonella henselae IgG, though negative IgM. Decided to treat for cat scratch disease, given consistent clinical findings and cat exposure history.",1,1
+interventionsmanagement,int_rat,Free text,"patient presented with neutropenia, with persisting lymph nodes",1,1
+interventionsmanagement,int_rat,Free text,Patient previously diagnosed with disseminated M.abscessus. M. abscessus is sensitive to cefotixin,1,1
+interventionsmanagement,int_rat,Free text,"Patient reacted poorly to prior abx regimen, presented to ED with high-grade fever, tachycardia, lethargy, splenomegaly",1,1
+interventionsmanagement,int_rat,Free text,Patient requested this option,1,1
+interventionsmanagement,int_rat,Free text,Patient returned after recent surgery for redness and swelling around surgical site,1,1
+interventionsmanagement,int_rat,Free text,Patient was on clarithromycin but neck swelling continued to progress.,1,1
+interventionsmanagement,int_rat,Free text,"Patient was scheduled to get an adenotonsillectomy, so biopsy was done while under anesthesia for that.",1,1
+interventionsmanagement,int_rat,Free text,PCR came back + for atypical mycobacteria from I&D/curettage,1,1
+interventionsmanagement,int_rat,Free text,"Persistant draining fistula tract resistant to abx treatment; most likely NTM, especially given history of pica",1,1
+interventionsmanagement,int_rat,Free text,persistence of disease,1,1
+interventionsmanagement,int_rat,Free text,"persistence of disease, now known atypical myco without prior targeted abx treatment",1,1
+interventionsmanagement,int_rat,Free text,persistent and prominent node post resection of nearby node found to be atypical mycobacteria,1,1
+interventionsmanagement,int_rat,Free text,Persistent lymphadenitis and severe pain despite antibiotic going on about 4-5 months now with 2 CT scans showing perhaps necrotic lymph nodes.,1,1
+interventionsmanagement,int_rat,Free text,"Persistent lymphadenopathy after relief of other symptoms (fever, anemia, etc.)",1,1
+interventionsmanagement,int_rat,Free text,"persistent mass despite antibiotic treatment, concerning for atypical myco. Given proximity to eye, IR biopsy over surgical intervention",1,1
+interventionsmanagement,int_rat,Free text,persistent right neck mass despite medical therapy,1,1
+interventionsmanagement,int_rat,Free text,Persistent swelling after incision and drainage,1,1
+interventionsmanagement,int_rat,Free text,"persistent swelling, shared decision with parents",1,1
+interventionsmanagement,int_rat,Free text,please,1,1
+interventionsmanagement,int_rat,Free text,positive cultures,1,1
+interventionsmanagement,int_rat,Free text,positive cultures for MAC,1,1
+interventionsmanagement,int_rat,Free text,Positive Cultures for Mycobacterium,1,1
+interventionsmanagement,int_rat,Free text,"Positive PPD test, supporting the diagnosis of atypical mycobacterial infection. At this point it does not appear that it is at the point of rupturing through the skin, but I think given more time this is likely going to happen, which from a cosmetic standpoint would not be ideal.",1,1
+interventionsmanagement,int_rat,Free text,possibility for increasing skin involvement or spread to other nodes in the neck must,1,1
+interventionsmanagement,int_rat,Free text,Possible cause is Mycobacterium avium complex versus Mycobacterium kansasii.,1,1
+interventionsmanagement,int_rat,Free text,possible infectious cause of swollen node,1,1
+interventionsmanagement,int_rat,Free text,Possible surgical site infection,1,1
+interventionsmanagement,int_rat,Free text,"Post-bx, suspicion for culture-negative non-tuberculosis mycobacterial cervical lymphadenitis",1,1
+interventionsmanagement,int_rat,Free text,post-excision,1,1
+interventionsmanagement,int_rat,Free text,post-I and D antibiotics with 3 sites of fistulization and no plans for surgical excision,1,1
+interventionsmanagement,int_rat,Free text,Post-I&D patient had fistula formation at operative site concerning for infection,1,1
+interventionsmanagement,int_rat,Free text,Post-op care,1,1
+interventionsmanagement,int_rat,Free text,"Post-op swelling, erythema with drainage w/ L parotid abcess",1,1
+interventionsmanagement,int_rat,Free text,potential overlying staph infection,1,1
+interventionsmanagement,int_rat,Free text,PPD+ so lymph nodes need to be removed soon to avoid a chronically draining sinus tract.,1,1
+interventionsmanagement,int_rat,Free text,preauricular necrotic skin,1,1
+interventionsmanagement,int_rat,Free text,"presence of fistula, submandibular gland involvement, no improvement on antibiotics",1,1
+interventionsmanagement,int_rat,Free text,presumed lymphadenitis with abscess,1,1
+interventionsmanagement,int_rat,Free text,Presumed parotitis,1,1
+interventionsmanagement,int_rat,Free text,prevent complications,1,1
+interventionsmanagement,int_rat,Free text,previous antibiotic treatment with cephalexin did not show improvement,1,1
+interventionsmanagement,int_rat,Free text,previous treatment failed,1,1
+interventionsmanagement,int_rat,Free text,Prior abx did not work,1,1
+interventionsmanagement,int_rat,Free text,Prior biopsy site is ulcerated and at times has drainage.,1,1
+interventionsmanagement,int_rat,Free text,"Prior failed I&D, family decision to trial antibiotics",1,1
+interventionsmanagement,int_rat,Free text,Progression of disease,1,1
+interventionsmanagement,int_rat,Free text,progression of fistula and skin necrosis,1,1
+interventionsmanagement,int_rat,Free text,progression of LAD despite incision surgical incision,1,1
+interventionsmanagement,int_rat,Free text,"progression of LAD, skin discoloration",1,1
+interventionsmanagement,int_rat,Free text,Progression of left neck disease with increase in size. Fistulous eruption within the scar in right neck area. Consensus is that he should have repeat surgery for excision,1,1
+interventionsmanagement,int_rat,Free text,Progression of skin erythema - decision for incision and drainage to not compromise any more skin,1,1
+interventionsmanagement,int_rat,Free text,"prophylaxis, given his chronic granulomatous disease",1,1
+interventionsmanagement,int_rat,Free text,"Quick progression of significant bilateral neck disease. Failure to improve after multiple courses of antibiotics, patient cannot tolerate antibiotics well either.",1,1
+interventionsmanagement,int_rat,Free text,"R Parotid biopsy, ultrasound-guided R. Parotid pain and swelling, multicystic parotids b/l on imaging.",1,1
+interventionsmanagement,int_rat,Free text,"reactive lymph node, vascular mass",1,1
+interventionsmanagement,int_rat,Free text,Recommend surgical removal as this area is still persistent but less inflamed.,1,1
+interventionsmanagement,int_rat,Free text,recurrence of mycobacterial infection,1,1
+interventionsmanagement,int_rat,Free text,recurrent LAD,1,1
+interventionsmanagement,int_rat,Free text,Recurrent mycobacterial abscesses in the right parotid; close proximity to facial nerve making surgery risky    Mentions in ID note from 4/26/2019 that this was performed to gain more info on the susceptibilities and to re-culture the mycobacteria that had already been confirmed.,1,1
+interventionsmanagement,int_rat,Free text,refill antibiotic and steroid to get them to next in-person appointment in a week,1,1
+interventionsmanagement,int_rat,Free text,Refractory to three courses of antibiotics,1,1
+interventionsmanagement,int_rat,Free text,"Removal of disease.    PRE-OPERATIVE DIAGNOSIS  Mycobacterial infection with innumerable areas of adenopathy in the right parotid, right neck, and left neck.",1,1
+interventionsmanagement,int_rat,Free text,Removal of foreign body granulomatous inflammation for biopsy,1,1
+interventionsmanagement,int_rat,Free text,"Remove Disease, Extensive Right Cervical Adenopathy, Secondary Infectious.",1,1
+interventionsmanagement,int_rat,Free text,Remove infection,1,1
+interventionsmanagement,int_rat,Free text,remove longstanding lesions and have analyzed by the microbiology and histopathology laboratories,1,1
+interventionsmanagement,int_rat,Free text,"Remove mass, Midline submental mass.",1,1
+interventionsmanagement,int_rat,Free text,"Resistance to antibiotics; still unsure of etiology (limited information, at outside institution)",1,1
+interventionsmanagement,int_rat,Free text,retropharyngeal abscess,1,1
+interventionsmanagement,int_rat,Free text,rifampin   azithromycin  dosage not available from OSH records,1,1
+interventionsmanagement,int_rat,Free text,right facial swelling,1,1
+interventionsmanagement,int_rat,Free text,Right neck adenopathy u responsive to two rounds of antibiotics and with one node with central necrosis on US.,1,1
+interventionsmanagement,int_rat,Free text,Right perifacial lymphadenopathy,1,1
+interventionsmanagement,int_rat,Free text,run flow cytometry and cytology. suspected possible lymphoma,1,1
+interventionsmanagement,int_rat,Free text,s/p surgical excision,1,1
+interventionsmanagement,int_rat,Free text,"send cultures, obtain diagnosis and tailor antibiotic treatment to growth",1,1
+interventionsmanagement,int_rat,Free text,send for culture swabs for self-expressed lymph nodes,1,1
+interventionsmanagement,int_rat,Free text,"Sensitivities of mycobacterium haemophilum were resistant to Cipro, amikacin, and doxycycline",1,1
+interventionsmanagement,int_rat,Free text,"She actually looks pretty good today but Mom says it swelled up to the size of a golf ball.  Under the circumstances, I think we are fighting a losing battle.  We will have to proceed with surgical excision of those inflamed nodes, possible superficial parotidectomy facial nerve dissection.",1,1
+interventionsmanagement,int_rat,Free text,She took Lynsey into her primary care provider who diagnosed lymphadenitis and placed her on amoxicillin.  Lynsey's older brothers had strep throat at the time and it was felt that perhaps this was a group A strep lymphadenitis.,1,1
+interventionsmanagement,int_rat,Free text,She would like to go ahead and start her on Zithromax to possibly treat her for cat-scratch disease.,1,1
+interventionsmanagement,int_rat,Free text,"since almost a year without full resolution of nodularity right face underneath poor healed incision, decision made to return to OR to remove incision site and closure",1,1
+interventionsmanagement,int_rat,Free text,"skin necrosis, failed abx",1,1
+interventionsmanagement,int_rat,Free text,"slight improvement with clindamycin. Clinically stable, so discharged home",1,1
+interventionsmanagement,int_rat,Free text,Starting to become painful for the patient,1,1
+interventionsmanagement,int_rat,Free text,still a few remaining nodes,1,1
+interventionsmanagement,int_rat,Free text,Strep pharyngitis,1,1
+interventionsmanagement,int_rat,Free text,"Strep test came back positive, thought to possibly be a reactive lymphadenopathy (and had to tx strep pharyngitis anyway, although patient did not present with any sx besides swollen lymph node)",1,1
+interventionsmanagement,int_rat,Free text,"submandibular gland involvement,  no improvement on antibiotics",1,1
+interventionsmanagement,int_rat,Free text,superficial skin infection,1,1
+interventionsmanagement,int_rat,Free text,"Suppurative appearing left submandibular LN on imaging, resistant to two courses of abx",1,1
+interventionsmanagement,int_rat,Free text,Surgical excision has better curative rate than prolonged antimicrobial therapy; parents prefer surgical option.,1,1
+interventionsmanagement,int_rat,Free text,"Surgical excision not done, although it is the preferred, curative management",1,1
+interventionsmanagement,int_rat,Free text,Surgical incision broke down and began to drain,1,1
+interventionsmanagement,int_rat,Free text,surinfection S Aureus and Moraxallea,1,1
+interventionsmanagement,int_rat,Free text,surinfection S. Pyogenes,1,1
+interventionsmanagement,int_rat,Free text,surinfection with staph aureus,1,1
+interventionsmanagement,int_rat,Free text,Suspected atypical mycobacteria infection,1,1
+interventionsmanagement,int_rat,Free text,Suspected atypical mycobacterium,1,1
+interventionsmanagement,int_rat,Free text,Suspected atypical mycobacterium - curative treatment,1,1
+interventionsmanagement,int_rat,Free text,suspected BCC,1,1
+interventionsmanagement,int_rat,Free text,suspected cat scratch disease,1,1
+interventionsmanagement,int_rat,Free text,Suspected concurrent dental infection due to dental pain,1,1
+interventionsmanagement,int_rat,Free text,Suspected disseminated MAI infection,1,1
+interventionsmanagement,int_rat,Free text,"Suspected infection, did not know etiology",1,1
+interventionsmanagement,int_rat,Free text,"Suspected infectious cause and previous culture growing MSSA, ongoing fever",1,1
+interventionsmanagement,int_rat,Free text,"Suspected infectious cause, potentially meningitis",1,1
+interventionsmanagement,int_rat,Free text,"Suspected infectious cause, previous culture growing MSSA",1,1
+interventionsmanagement,int_rat,Free text,suspected NTM,1,1
+interventionsmanagement,int_rat,Free text,suspected parotitis,1,1
+interventionsmanagement,int_rat,Free text,suspected sinusitis,1,1
+interventionsmanagement,int_rat,Free text,Suspected to have infectious cause,1,1
+interventionsmanagement,int_rat,Free text,"Suspicion of atypical mycobacterial cause of lymphadenitis, recommend excisional biopsy to confirm",1,1
+interventionsmanagement,int_rat,Free text,suspicion was that this is a thyroglossal duct cyst that has become secondarily infected.,1,1
+interventionsmanagement,int_rat,Free text,Swelling and Drainage,1,1
+interventionsmanagement,int_rat,Free text,Swelling not responsive to Augmentin,1,1
+interventionsmanagement,int_rat,Free text,Swelling preauricular area,1,1
+interventionsmanagement,int_rat,Free text,"Symptoms consistent with atypical mycobacterial lymphadenitis, surgery should be avoided if possible due to risk to marginal mandibular branch.",1,1
+interventionsmanagement,int_rat,Free text,Target Abx Treatment/Dx,1,1
+interventionsmanagement,int_rat,Free text,The goal of skin tumor removal is to obtain pathologic diagnosis along with removal of the skin lesion to prevent future complication,1,1
+interventionsmanagement,int_rat,Free text,"The next week she developed fever and again the lymph node became larger and redder and she was seen by Dr. Jeffrey Bartynski, an otolaryngologist, who did an incision and drainage",1,1
+interventionsmanagement,int_rat,Free text,the only antibiotic that has been shown to have some affect on atypical species,1,1
+interventionsmanagement,int_rat,Free text,"The presumption at this point is that this is a nontuberculous mycobacterial infection, but any case given that he has failed conservative therapy, surgical intervention does seem logical.  We did discuss that it is also an option to do nothing and just see what happens over time but that this does carry a significant risk of him developing a draining skin tract in this area",1,1
+interventionsmanagement,int_rat,Free text,therapeutic and diagnostic,1,1
+interventionsmanagement,int_rat,Free text,This is a 5-year-old boy with 3 cm adenopathy in the right submandibular space that is presumed to represent atypical mycobacterial infection.,1,1
+interventionsmanagement,int_rat,Free text,"This is likely atypical TB and will need surgical excision.  We have tentatively scheduled this for February 14.  She will need an at least partial superficial parotidectomy.  I am little concerned about the firmness of the nodes and am anticipating some difficulty and some possible facial nerve weakness temporarily.  We did discuss this, and parents understand that.  Plan would be to proceed.",1,1
+interventionsmanagement,int_rat,Free text,this was performed by maxillofacial surgeons because parents worked on this department and directly contacted the maxillofacial surgeons,1,1
+interventionsmanagement,int_rat,Free text,"This young lady with a history of a right submandibular mass, not responsive to multiple antibiotics, with initial radiology reports indicating possible moderately aggressive tumor adjacent to it within the submandibular gland capsule with subsequent fine-needle aspirate most consistent with atypical mycobacteria was brought to the OR after discussing pros, cons, benefits, risks, and alternatives to surgical treatment.",1,1
+interventionsmanagement,int_rat,Free text,"Thought it was infectious, possibly Bartonella",1,1
+interventionsmanagement,int_rat,Free text,Thought it was possibly an infected cyst or cellulitis.,1,1
+interventionsmanagement,int_rat,Free text,Thought it was secondary to otitis media,1,1
+interventionsmanagement,int_rat,Free text,Thought lymphadenopathy was related to bilateral otitis media and conjunctivitis,1,1
+interventionsmanagement,int_rat,Free text,Thought to be an abscess,1,1
+interventionsmanagement,int_rat,Free text,Thought to be an abscess that had been drained.,1,1
+interventionsmanagement,int_rat,Free text,Thought to be Bartonella,1,1
+interventionsmanagement,int_rat,Free text,Thought to be cellulitis,1,1
+interventionsmanagement,int_rat,Free text,thought to be ear and chest infection,1,1
+interventionsmanagement,int_rat,Free text,Thought to be infectious or reactive; Mother would prefer to try abx treatment before labwork or ultrasound.,1,1
+interventionsmanagement,int_rat,Free text,Thought to be related to recent otitis media and strep pharyngitis,1,1
+interventionsmanagement,int_rat,Free text,Thought to be very suspicious for a scrofula picture. Recommended wide local excision and depbridement of this area and further culture of tissue.,1,1
+interventionsmanagement,int_rat,Free text,"Thought to possibly be superficial skin lesion, patient is allergic to penicillin thus Bactrim was chosen",1,1
+interventionsmanagement,int_rat,Free text,to cover for bacteremia while blood cultures pending,1,1
+interventionsmanagement,int_rat,Free text,"To obtain a definitive diagnosis, I would recommend an excision of the lesion.  OP note:  Obtain diagnosis, remove disease",1,1
+interventionsmanagement,int_rat,Free text,To remove disease (atypical myco suspected),1,1
+interventionsmanagement,int_rat,Free text,"To test for mycobacteria, fungal, and bacteria cultures.",1,1
+interventionsmanagement,int_rat,Free text,treat concurrent otitis media,1,1
+interventionsmanagement,int_rat,Free text,Treat Disease and Obtain Diagnosis  Central Neck Mass,1,1
+interventionsmanagement,int_rat,Free text,"Treat Disease, Atypical Mycobacterium of the Right Neck",1,1
+interventionsmanagement,int_rat,Free text,"Treat Disease, Likely Atypical Mycobacterial Lymphadenitis",1,1
+interventionsmanagement,int_rat,Free text,"treat disease, prevent complications",1,1
+interventionsmanagement,int_rat,Free text,"treat disease, prevent complications  definitive excision of atypical mycobacterial infection.",1,1
+interventionsmanagement,int_rat,Free text,treat for possible atypical infection,1,1
+interventionsmanagement,int_rat,Free text,Treat potential Staph aureus and potential for atypical mycobacteria.,1,1
+interventionsmanagement,int_rat,Free text,Treat URI and Otitis Media,1,1
+interventionsmanagement,int_rat,Free text,treating according to + cultures for MAC,1,1
+interventionsmanagement,int_rat,Free text,treating according to cultures demonstrating rifampin resistance,1,1
+interventionsmanagement,int_rat,Free text,"Treating for potential bacterial cause, specifically staph aureus or GAS",1,1
+interventionsmanagement,int_rat,Free text,Treatment of atypical mycobacterial lymphadenitis,1,1
+interventionsmanagement,int_rat,Free text,"Treatment protocol to date was for atypical histiocytosis, suspicion of infectious etiology warranted another biopsy with cultures sensitive for mycobacterium haemophilum as well as DNA sequencing",1,1
+interventionsmanagement,int_rat,Free text,"treatment, diagnosis",1,1
+interventionsmanagement,int_rat,Free text,"Treatment, Establish Diagnosis",1,1
+interventionsmanagement,int_rat,Free text,"Treatment, Obtain Diagnosis. Left Neck Mass.",1,1
+interventionsmanagement,int_rat,Free text,trial of abx prior to considering surgical intervention,1,1
+interventionsmanagement,int_rat,Free text,trial of abx while awaiting imaging for surgical excision,1,1
+interventionsmanagement,int_rat,Free text,Trial of abx while obtaining imaging work up for surgery,1,1
+interventionsmanagement,int_rat,Free text,trial of abx while waiting for imaging,1,1
+interventionsmanagement,int_rat,Free text,"Try conservative treatment first, and if lymphadenopathy persists, have patient follow up with ENT",1,1
+interventionsmanagement,int_rat,Free text,under local anesthesia,1,1
+interventionsmanagement,int_rat,Free text,"unexpected diagnosis of NTM with surgical path, got post op abx",1,1
+interventionsmanagement,int_rat,Free text,Unknown date / details due to no OSH records available,1,1
+interventionsmanagement,int_rat,Free text,"Unknown history, records not available",1,1
+interventionsmanagement,int_rat,Free text,Unresponsive to abx,1,1
+interventionsmanagement,int_rat,Free text,"Unresponsive to abx; very significant size but absence of fever and inflammatory markers, wanted to rule out malignancy",1,1
+interventionsmanagement,int_rat,Free text,"Unsure of etiology, scheduled for US, ENT and ID appointment, abx in the meantime",1,1
+interventionsmanagement,int_rat,Free text,"Unsure whether mass is atypical myco, leukemia, or lymphoma. Need biopsy to rule out these.",1,1
+interventionsmanagement,int_rat,Free text,URI symptoms and right cervical lymphadenitis,1,1
+interventionsmanagement,int_rat,Free text,"URI, not atypical myco related",1,1
+interventionsmanagement,int_rat,Free text,"waiting for imaging, high clinical suspicion for NTM",1,1
+interventionsmanagement,int_rat,Free text,"We discussed the treatment options for this including doing nothing and allowing this area to potentially burn itself out, although that might leave an ugly scar or a draining fistula.  We discussed the option of antimicrobial therapy but that this, if it were truly a typical mycobacteria, would involve two or more drugs for potentially six months.  We also discussed that the success rate in the literature for this is relatively low at 60% to 70%.  Finally, we discussed the surgical option, whic",1,1
+interventionsmanagement,int_rat,Free text,wish for confirmation of diagnosis,1,1
+interventionsmanagement,int_rat,Free text,"wish for confirmation of diagnosis, surinfection, exclusion of lymphoma",1,1
+interventionsmanagement,int_rat,Free text,worsened swelling of L. submandibular region  Drooling,1,1
+interventionsmanagement,int_rat,Free text,worsening adenopathy and fistula despite abx,1,1
+interventionsmanagement,int_rat,Free text,wound drainage,1,1
+interventionsmanagement,int_rat,Free text,wound spontaneously opened and began to drain again,1,1
+interventionsmanagement,int_rat,Free text,"young age, waiting for surgical intervention",1,1
+physical_exam,lymph_other,Free text,fever,5,4
+physical_exam,lymph_other,Free text,No change,4,1
+physical_exam,lymph_other,Free text,enlarged tonsils,3,1
+physical_exam,lymph_other,Free text,mobile,3,3
+physical_exam,lymph_other,Free text,4x3cm,2,1
+physical_exam,lymph_other,Free text,cellulitic skin changes,2,2
+physical_exam,lymph_other,Free text,Draining,2,2
+physical_exam,lymph_other,Free text,Low-grade fever,2,2
+physical_exam,lymph_other,Free text,"""Almost looks like a keloid""",1,1
+physical_exam,lymph_other,Free text,"""Clearing her throat frequently""",1,1
+physical_exam,lymph_other,Free text,"""cystic""",1,1
+physical_exam,lymph_other,Free text,"""Feels like a subcutaneous lipoma""",1,1
+physical_exam,lymph_other,Free text,"""It is soft initially to palpation with a firmer character as one palpates more deeply. That is, it is a little fluctuant but not as if it is about to rupture""",1,1
+physical_exam,lymph_other,Free text,"""may have a slight degree of asymmetry of his marginal mandibular branch on the affected side""",1,1
+physical_exam,lymph_other,Free text,"""Nodular""",1,1
+physical_exam,lymph_other,Free text,"""palpable"" 2 x 2cm preauricular node; crusting evidence of drainage (post excision) so inferred fistula",1,1
+physical_exam,lymph_other,Free text,'+ granulation tissue.,1,1
+physical_exam,lymph_other,Free text,"1 cm lesion right retropharyngeal mucosa, new and concerning for intraoral atypical myco disease",1,1
+physical_exam,lymph_other,Free text,"1 week history of intermittent fever, emesis and diarrhea",1,1
+physical_exam,lymph_other,Free text,1.5 cm tonsillar lymph node on right  snoring still present,1,1
+physical_exam,lymph_other,Free text,105 fever,1,1
+physical_exam,lymph_other,Free text,2cm,1,1
+physical_exam,lymph_other,Free text,"2cm mass, slightly mobile, no drainage; increasing in size since",1,1
+physical_exam,lymph_other,Free text,2cm x 1cm hypertrophic scar,1,1
+physical_exam,lymph_other,Free text,4.5cm,1,1
+physical_exam,lymph_other,Free text,4cm now (initially 2 cm),1,1
+physical_exam,lymph_other,Free text,"4x3cm, unresolved from first pres (not documented) approx 3 weeks prior",1,1
+physical_exam,lymph_other,Free text,4x4cm,1,1
+physical_exam,lymph_other,Free text,"6cm in right deep neck, minimal warmth, nonfluctuant",1,1
+physical_exam,lymph_other,Free text,6x7cm swelling,1,1
+physical_exam,lymph_other,Free text,"A few other small lesions on the neck and cheek, thought to resemble verrucas.",1,1
+physical_exam,lymph_other,Free text,A few separate bumps in the same area,1,1
+physical_exam,lymph_other,Free text,"acute febrile 2 weeks post-op, but improved with IV vancomycin",1,1
+physical_exam,lymph_other,Free text,Additional swollen lymph node,1,1
+physical_exam,lymph_other,Free text,Afebrile.,1,1
+physical_exam,lymph_other,Free text,After the surgery performed on 10/19  Continued left facial weakness  slight discoloration    Firmness over the area of the parotid where the lymph node had been removed,1,1
+physical_exam,lymph_other,Free text,Also an erythematous papule on posterior aspect of left upper arm,1,1
+physical_exam,lymph_other,Free text,Also bilateral occipital lymph nodes (fluctuant) and pre-auricular lymph nodes (firm),1,1
+physical_exam,lymph_other,Free text,Also has had severe eczema in these areas,1,1
+physical_exam,lymph_other,Free text,also left inguinal lymph node,1,1
+physical_exam,lymph_other,Free text,Also mild lymphadenopathy on opposite side; mobile pea-sized lymph node in left groin,1,1
+physical_exam,lymph_other,Free text,Also noted small discrete anterior cervical LNs,1,1
+physical_exam,lymph_other,Free text,area of induration,1,1
+physical_exam,lymph_other,Free text,"Assumed to be worse, no comparison to prior physical exams (not documented)",1,1
+physical_exam,lymph_other,Free text,at least 4 enlarged lymph nodes with some drainage,1,1
+physical_exam,lymph_other,Free text,Bandages from limited LN resection,1,1
+physical_exam,lymph_other,Free text,bloody white discharge on 2 occasions,1,1
+physical_exam,lymph_other,Free text,cellulitis,1,1
+physical_exam,lymph_other,Free text,"Co-occuring with another unknown illness, high-grade fevers, rash, reduced appetite",1,1
+physical_exam,lymph_other,Free text,concern for cellulitis,1,1
+physical_exam,lymph_other,Free text,Continued drainage from right sided lymph node in submandibular region,1,1
+physical_exam,lymph_other,Free text,Cough with URI  Also retracted Tympanic Membrane and pus in middle ear on L.,1,1
+physical_exam,lymph_other,Free text,crusting and drainage,1,1
+physical_exam,lymph_other,Free text,Crusting at center of redness,1,1
+physical_exam,lymph_other,Free text,"Crusting, physician was unable to palpate due to pain",1,1
+physical_exam,lymph_other,Free text,decrease of swelling,1,1
+physical_exam,lymph_other,Free text,Decreased ROM neck,1,1
+physical_exam,lymph_other,Free text,Dermatologist believed this to be coincidental (and unrelated) molluscum contagiosum in the same region as the previous draining neck mass,1,1
+physical_exam,lymph_other,Free text,"description violaceous skin as ""slightly hyperpigmented""",1,1
+physical_exam,lymph_other,Free text,desquamated skin,1,1
+physical_exam,lymph_other,Free text,Difficult breathing. Fever.,1,1
+physical_exam,lymph_other,Free text,difficulty swallowing  runny nose  mildly productive cough,1,1
+physical_exam,lymph_other,Free text,"Diminished appetite, diminished energy",1,1
+physical_exam,lymph_other,Free text,Dimpling of skin over mass,1,1
+physical_exam,lymph_other,Free text,drainage,1,1
+physical_exam,lymph_other,Free text,drainage   Crusted over skin,1,1
+physical_exam,lymph_other,Free text,Drainage over the preceding few days,1,1
+physical_exam,lymph_other,Free text,drained periodically from submandibular area but has not drained in months,1,1
+physical_exam,lymph_other,Free text,"dry scab in middle of swelling (s/p break through the skin, no drainage on exam, intermittently oozes per family)",1,1
+physical_exam,lymph_other,Free text,ear pain,1,1
+physical_exam,lymph_other,Free text,"Ecchymosis, small crusting",1,1
+physical_exam,lymph_other,Free text,Enlargement since surgery,1,1
+physical_exam,lymph_other,Free text,ENT: Palpation reveals some fibrosis in the region of the incision and slight nodularity above the incision.  There is bilateral shotty lymphadenopathy in the upper cervical chains.,1,1
+physical_exam,lymph_other,Free text,Erupted and has intermittent drainage,1,1
+physical_exam,lymph_other,Free text,erythema over the nose,1,1
+physical_exam,lymph_other,Free text,Erythematous now and more crusting than previous (more drainage),1,1
+physical_exam,lymph_other,Free text,"Evidence of drainage w/ crusting, so ""worse"" presentation",1,1
+physical_exam,lymph_other,Free text,eye swelling and redness,1,1
+physical_exam,lymph_other,Free text,febrile,1,1
+physical_exam,lymph_other,Free text,Feels cystic and not fixed to underlying tissue,1,1
+physical_exam,lymph_other,Free text,fever over past couple of days,1,1
+physical_exam,lymph_other,Free text,"First presentation not available, assumed same since no progress of LAN noted",1,1
+physical_exam,lymph_other,Free text,Following I&D  mild facial swelling without skin erythema,1,1
+physical_exam,lymph_other,Free text,fullness on the R side of the oropharynx,1,1
+physical_exam,lymph_other,Free text,"fullness without palpable adenopathy, erythematous along incision",1,1
+physical_exam,lymph_other,Free text,fussy,1,1
+physical_exam,lymph_other,Free text,groin lymphadenitis,1,1
+physical_exam,lymph_other,Free text,Growing in size,1,1
+physical_exam,lymph_other,Free text,healed area of spontaneous drainage in his right posterior cervical area.,1,1
+physical_exam,lymph_other,Free text,healing incision  slightly open incision on right  no drainage,1,1
+physical_exam,lymph_other,Free text,Her younger brother had a similar neck swelling that ended up requiring 2 surgical procedures to open up and clear out (unxplained adenopathy --> strep infection --> neck abscess),1,1
+physical_exam,lymph_other,Free text,Hit by a classmate on side of the face a month ago and developed tenderness and swelling there; lump remains that is no longer improving,1,1
+physical_exam,lymph_other,Free text,Hypertrophic scar,1,1
+physical_exam,lymph_other,Free text,hypertrophic scar and fullness,1,1
+physical_exam,lymph_other,Free text,Immediately after surgery,1,1
+physical_exam,lymph_other,Free text,incision and drainage procedure 3/6/2019,1,1
+physical_exam,lymph_other,Free text,incision healing well,1,1
+physical_exam,lymph_other,Free text,increase in size  low grade fever  hoarseness,1,1
+physical_exam,lymph_other,Free text,increased fatigue,1,1
+physical_exam,lymph_other,Free text,increased from 2cm x 2cm to 5cm size,1,1
+physical_exam,lymph_other,Free text,increased fullness in the right side of the pharynx  Rotation of the larynx secondary to the mass,1,1
+physical_exam,lymph_other,Free text,increased in size,1,1
+physical_exam,lymph_other,Free text,increased size  Cystic lesion of L ear lobe,1,1
+physical_exam,lymph_other,Free text,increased swelling,1,1
+physical_exam,lymph_other,Free text,"increased swelling, drainage that started 1 day prior to presentation",1,1
+physical_exam,lymph_other,Free text,infected nodes have now infiltrated the skin and opened the surgical site incision,1,1
+physical_exam,lymph_other,Free text,internal crusting,1,1
+physical_exam,lymph_other,Free text,itching and new very small anterior nodes,1,1
+physical_exam,lymph_other,Free text,"L. external ear also erythematous and warm, with cystic lesion",1,1
+physical_exam,lymph_other,Free text,large level 2 neck mass,1,1
+physical_exam,lymph_other,Free text,larger size,1,1
+physical_exam,lymph_other,Free text,"Larger than previously described, no cervical lymphadenopathy noted this time",1,1
+physical_exam,lymph_other,Free text,Lesion gone,1,1
+physical_exam,lymph_other,Free text,Less inflammation than previous,1,1
+physical_exam,lymph_other,Free text,Linear scar,1,1
+physical_exam,lymph_other,Free text,"Linear shaped lesion 5 cm long, crusting on posterior aspect of lesion",1,1
+physical_exam,lymph_other,Free text,Low grade fever,1,1
+physical_exam,lymph_other,Free text,maintained drainage of right submandibular region lymph nodes,1,1
+physical_exam,lymph_other,Free text,malaise,1,1
+physical_exam,lymph_other,Free text,marginal mandibular nerve weakness,1,1
+physical_exam,lymph_other,Free text,Mass is smaller. Skin remains intact. Erythema and mild edema,1,1
+physical_exam,lymph_other,Free text,mass is warm,1,1
+physical_exam,lymph_other,Free text,"Measures ~2cm now, previously 1.5 cm",1,1
+physical_exam,lymph_other,Free text,mid-mandibular border has an erythematous incision with underlying lymphadenopathy,1,1
+physical_exam,lymph_other,Free text,mild lymphadenopathy of neck  evacuate pus and blood/drainage,1,1
+physical_exam,lymph_other,Free text,minimal drainage noted,1,1
+physical_exam,lymph_other,Free text,"minimal opening of incision from surgery, no drainage, no concern for fistula",1,1
+physical_exam,lymph_other,Free text,mobile and well defined,1,1
+physical_exam,lymph_other,Free text,moderate-diffuse facial swelling,1,1
+physical_exam,lymph_other,Free text,myalgias  poor sleep   runny nose,1,1
+physical_exam,lymph_other,Free text,nearby dental caries / abscess,1,1
+physical_exam,lymph_other,Free text,neck wound completely healed,1,1
+physical_exam,lymph_other,Free text,neutropenia,1,1
+physical_exam,lymph_other,Free text,"Night sweats, fatigue, poor appetite, eye pain ,balance issues",1,1
+physical_exam,lymph_other,Free text,No change in the presentation.,1,1
+physical_exam,lymph_other,Free text,no decrease in the size of the nodes   Strep symptoms were more or less resolved,1,1
+physical_exam,lymph_other,Free text,no drainage,1,1
+physical_exam,lymph_other,Free text,no drainage  well healed surgical scar,1,1
+physical_exam,lymph_other,Free text,No lymphadenopathy,1,1
+physical_exam,lymph_other,Free text,No nodes on HEENT PEx,1,1
+physical_exam,lymph_other,Free text,no obvious drainage and no surrounding erythema following I&D,1,1
+physical_exam,lymph_other,Free text,non-draining,1,1
+physical_exam,lymph_other,Free text,Not attached to nearby structures. 5cm mass,1,1
+physical_exam,lymph_other,Free text,"Not first presentation, first presentation unknown",1,1
+physical_exam,lymph_other,Free text,"Noted as more ""tense"" without ""a tremendous amount of fluctuance""",1,1
+physical_exam,lymph_other,Free text,"Noted as nontender, last PEx was mild tenderness, initial PExs displayed exquisite tenderness, hence ""better"" presentation",1,1
+physical_exam,lymph_other,Free text,"Noted as same as last pres to ENT (same physician), so appearance of nodes was assumed",1,1
+physical_exam,lymph_other,Free text,Noted as worse by same physician,1,1
+physical_exam,lymph_other,Free text,noted history of Rhinorrhea,1,1
+physical_exam,lymph_other,Free text,"Noted less tender than prior PExs hence ""better"" presentation",1,1
+physical_exam,lymph_other,Free text,Noted shoty LNs along anterior and posterior cervical changes approx 1.5 cm bilaterally,1,1
+physical_exam,lymph_other,Free text,Noted slight enlargement from last appt (2 days prior),1,1
+physical_exam,lymph_other,Free text,obstructing adenoid without exudate    patient continued to have increased volume of snoring - leading to some airway obstruction and need for an adenoidectomy.,1,1
+physical_exam,lymph_other,Free text,"Only surgical incision lesions, no drainage",1,1
+physical_exam,lymph_other,Free text,otitis media,1,1
+physical_exam,lymph_other,Free text,"Overlying scar from biopsy was erythematous and raised, but the rest of the node was not",1,1
+physical_exam,lymph_other,Free text,Overlying skin sloughing/blistering,1,1
+physical_exam,lymph_other,Free text,overlying thinning of the skin,1,1
+physical_exam,lymph_other,Free text,patient had an increase in volume of snoring that had coincided with a recent cold,1,1
+physical_exam,lymph_other,Free text,"Patient is sweating, but does not have a documented fever",1,1
+physical_exam,lymph_other,Free text,"Patient was on steroids at this point, so had generalized cheek swelling, also some pain behind the ear",1,1
+physical_exam,lymph_other,Free text,pea sized lymph node,1,1
+physical_exam,lymph_other,Free text,persistent diarrhea and emesis,1,1
+physical_exam,lymph_other,Free text,Persistent snoring and asymmetry on R side of mouth,1,1
+physical_exam,lymph_other,Free text,Persistent swelling in right posterior of the oropharynx  decrease in snoring and increase in breathing through nose,1,1
+physical_exam,lymph_other,Free text,Post surgery healing no signs of infection,1,1
+physical_exam,lymph_other,Free text,"postauricular pustular-looking papule    periorbital edema and erythema bilaterally, greater on left than on right",1,1
+physical_exam,lymph_other,Free text,posterior pharyngeal edema much improved  L. tympanic membrane erythematous with notable fluid behind the membrane  Nasal congestion,1,1
+physical_exam,lymph_other,Free text,Posterior pharyngeal wall less prominent  Breathing well  Enlarged tonsils,1,1
+physical_exam,lymph_other,Free text,Pre-op visit for another lymph node drainage procedure,1,1
+physical_exam,lymph_other,Free text,preauricular skin tags,1,1
+physical_exam,lymph_other,Free text,presence of a mass at the back of the pharynx,1,1
+physical_exam,lymph_other,Free text,previous surgical scar red without drainage  mobile,1,1
+physical_exam,lymph_other,Free text,prominent submandibular adenopathy,1,1
+physical_exam,lymph_other,Free text,protruding granulation tissue from the incision site,1,1
+physical_exam,lymph_other,Free text,Pt Mother reports that the enlargement of the nodes was 2 months prior to this visit.,1,1
+physical_exam,lymph_other,Free text,raised  1cm mobile lymph node in left posterior cervical chain.,1,1
+physical_exam,lymph_other,Free text,recurrence after excision,1,1
+physical_exam,lymph_other,Free text,recurrence of inflammation,1,1
+physical_exam,lymph_other,Free text,recurrence of lymphnode swelling,1,1
+physical_exam,lymph_other,Free text,"red, raised lesion below the previous surgical incision area",1,1
+physical_exam,lymph_other,Free text,regression of lymph nodes,1,1
+physical_exam,lymph_other,Free text,regression of lymphnode,1,1
+physical_exam,lymph_other,Free text,Rhinorrhea/cold symptoms,1,1
+physical_exam,lymph_other,Free text,Right parotid node has improved in erythema and size.  Left posterior node has increased in size.,1,1
+physical_exam,lymph_other,Free text,rubbery,1,1
+physical_exam,lymph_other,Free text,"s/p neck dissection.  Right incision site healing appropriately, nontender, no erythema, no significant swelling",1,1
+physical_exam,lymph_other,Free text,Same.,1,1
+physical_exam,lymph_other,Free text,Scab on periphery,1,1
+physical_exam,lymph_other,Free text,scar,1,1
+physical_exam,lymph_other,Free text,"Scar at site of old lump (IIA) that has since burst and resolved. New lump (IIB) is being evaluated for the first time, but was noted in pictures to be present since IIA lump was noticed.",1,1
+physical_exam,lymph_other,Free text,Scar from biopsy,1,1
+physical_exam,lymph_other,Free text,scarring left neck,1,1
+physical_exam,lymph_other,Free text,serous fluid draining,1,1
+physical_exam,lymph_other,Free text,several large palpable lymph nodes located below the lesion,1,1
+physical_exam,lymph_other,Free text,several raised areas in the R. preauricular region,1,1
+physical_exam,lymph_other,Free text,several small lymph nodes palpable in the posterior cervical chain,1,1
+physical_exam,lymph_other,Free text,significant improvement retropharyngeal lesion and x3 left neck fistulas with postop rifampin and clarithromycin,1,1
+physical_exam,lymph_other,Free text,skin breakdown  drainage,1,1
+physical_exam,lymph_other,Free text,"skin defect and fistula worse, OR was scheduled",1,1
+physical_exam,lymph_other,Free text,Slightly diminished right tympanic membrane mobility,1,1
+physical_exam,lymph_other,Free text,"slightly worse with slight erythema and minimal nodularity at incision, however no evidence or concern for fistula",1,1
+physical_exam,lymph_other,Free text,sloughed black eschar,1,1
+physical_exam,lymph_other,Free text,small amount of crusting on the skin,1,1
+physical_exam,lymph_other,Free text,Smaller but fistulized,1,1
+physical_exam,lymph_other,Free text,smooth and mobile,1,1
+physical_exam,lymph_other,Free text,snoring,1,1
+physical_exam,lymph_other,Free text,snoring much improved,1,1
+physical_exam,lymph_other,Free text,Some intermittent drainage from previous wound,1,1
+physical_exam,lymph_other,Free text,Some pea-size lymph nodes in the posterior cervical chain bilaterally,1,1
+physical_exam,lymph_other,Free text,"Sore throat, fever",1,1
+physical_exam,lymph_other,Free text,Stated that there was a normal exam  Low grade fever   Dry cough,1,1
+physical_exam,lymph_other,Free text,Status post FNA,1,1
+physical_exam,lymph_other,Free text,Strep pharyngitis  Fever  Erythematous oropharynx,1,1
+physical_exam,lymph_other,Free text,Submandibular node smaller and mobile,1,1
+physical_exam,lymph_other,Free text,superficial ulceration,1,1
+physical_exam,lymph_other,Free text,"Supple, full ROM neck. Swelling L lower parotid extending below the ear to anterior cervical area",1,1
+physical_exam,lymph_other,Free text,Swelling burst open  Drainage,1,1
+physical_exam,lymph_other,Free text,there was a preauricular swollen lymph node in addition to the swelling in the left side of the neck  noticed increase in size and redness  noted left facial droop,1,1
+physical_exam,lymph_other,Free text,"This is post-I&D from 8-10-2005, PEx noted unremarkable right parotid and cheek area with mild fullness but no other symptoms. Info from first presentation is not available to compare against, but assumed to be better given no symptoms.",1,1
+physical_exam,lymph_other,Free text,Tonsils 3+ bilaterally,1,1
+physical_exam,lymph_other,Free text,"unable to assess tenderness, runny nose preceding few days",1,1
+physical_exam,lymph_other,Free text,underlying skin changes  intermittent drainage,1,1
+physical_exam,lymph_other,Free text,"violaceous skin discoloration appears to be lessening with time, described as ""slightly hyperpigmented""  small new nodule level !B, concern for relapse/persistent disease",1,1
+physical_exam,lymph_other,Free text,Warm to the touch,1,1
+physical_exam,lymph_other,Free text,well-healed scar at site,1,1
+physical_exam,lymph_other,Free text,"White colored drainage, signficant discomfort with flexion of the neck, central yellow focus on lesions",1,1
+physical_exam,lymph_other,Free text,wound bed with healthy granulation (s/p spontaneous breakage of skin and drainage 4/15/2024),1,1
+physical_exam,lymph_other,Free text,wound opening and draining from prior procedures,1,1
+physical_exam,lymph_other,Free text,yellow scale,1,1
+serology_workup,neoplastic_oth,Free text,Flow cytometry,12,12
+serology_workup,neoplastic_oth,Free text,AFP (Alfa-foetoproteine),1,1
+serology_workup,neoplastic_oth,Free text,ESR,1,1
+serology_workup,neoplastic_oth,Free text,Flow cytometry post-op,1,1
+serology_workup,neoplastic_oth,Free text,"Flow cytometry, Karyotype/FISH",1,1
+at_date_of_last_followup,oth_fu_phys,Free text,ED,1,1
+at_date_of_last_followup,oth_fu_phys,Free text,"Haematology, BMT",1,1
+at_date_of_last_followup,oth_fu_phys,Free text,no follow up,1,1
+at_date_of_last_followup,oth_fu_phys,Free text,Pediatric Surgery,1,1
+at_date_of_last_followup,oth_fu_phys,Free text,Plastic Surgery,1,1
+at_date_of_last_followup,oth_fu_phys,Free text,Plastics,1,1
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,Family Medicine,12,12
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,EM,11,11
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,ID,7,7
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,Outpatient,6,6
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,FM,4,4
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,Unknown,4,4
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,ED,3,3
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,Infectious Disease,3,3
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,Inpatient,3,3
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,Urgent Care,3,3
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,Emergency Medicine,2,2
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,Acute Care,1,1
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,Dermatology,1,1
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,ED Provider (PA),1,1
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,Family Medicine - Walk In Clinic,1,1
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,Family Medicine Nurse Practitioner,1,1
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,Family Medicine- Nurse Practitioner,1,1
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,Immunology,1,1
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,Not known,1,1
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,Oncology,1,1
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,Orthopedic surgery,1,1
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,PA Family Medicine,1,1
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,Pediatric Radiology,1,1
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,Pediatric Sleep Medicine,1,1
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,Pediatrics - nurse practitioner,1,1
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,primary care,1,1
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,primary care - not specified,1,1
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,primary care - unspecified,1,1
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,Primary Care Physician,1,1
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,unavailable,1,1
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,Unknown (PCP),1,1
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,"Unknown, likely urgent care",1,1
+medical_history_upon_original_presentation_to_any,oth_phys,Free text,Urgent Care/Emergency Medicine,1,1
+demographics,oth_race,Free text,Hispanic/Latino,11,11
+demographics,oth_race,Free text,Latino,3,3
+demographics,oth_race,Free text,Mexican,2,2
+demographics,oth_race,Free text,Argentinian,1,1
+demographics,oth_race,Free text,Hispanic,1,1
+demographics,oth_race,Free text,"Hispanic, Latino",1,1
+demographics,oth_race,Free text,Hispanic/Latino (White vs Nonwhite not specified),1,1
+demographics,oth_race,Free text,Middle eastern,1,1
+demographics,oth_race,Free text,North Africa (Morocco),1,1
+demographics,oth_race,Free text,not specified,1,1
+demographics,oth_race,Free text,Sri Lanken,1,1
+at_date_of_last_followup,other_rec_symptoms,Free text,mandibular osteomyelitis requiring additional abx (azithromycin and doxycycline),1,1
+at_date_of_last_followup,other_rec_symptoms,Free text,"Nigh sweats, neck pain, progressive weight loss",1,1
+at_date_of_last_followup,other_rec_symptoms,Free text,recurrence of underlying branchial cleft cyst.,1,1
+at_date_of_last_followup,other_rec_symptoms,Free text,visible skin changes,1,1
+physical_exam,pe_oth_phys,Free text,EM,16,11
+physical_exam,pe_oth_phys,Free text,Emergency Medicine,6,6
+physical_exam,pe_oth_phys,Free text,Dermatology,5,4
+physical_exam,pe_oth_phys,Free text,General Surgery,5,5
+physical_exam,pe_oth_phys,Free text,Hematology/Oncology,4,2
+physical_exam,pe_oth_phys,Free text,Pediatric Surgery,4,2
+physical_exam,pe_oth_phys,Free text,ED,3,3
+physical_exam,pe_oth_phys,Free text,Plastic Surgery,2,1
+physical_exam,pe_oth_phys,Free text,Unknown (PCP),2,1
+physical_exam,pe_oth_phys,Free text,Acute Care,1,1
+physical_exam,pe_oth_phys,Free text,Bone Marrow Transplant,1,1
+physical_exam,pe_oth_phys,Free text,Dermatology Pediatrics,1,1
+physical_exam,pe_oth_phys,Free text,ED Provider (PA),1,1
+physical_exam,pe_oth_phys,Free text,ER,1,1
+physical_exam,pe_oth_phys,Free text,Family Medicine,1,1
+physical_exam,pe_oth_phys,Free text,Hospitalist,1,1
+physical_exam,pe_oth_phys,Free text,Immunology & Allergy,1,1
+physical_exam,pe_oth_phys,Free text,Orthopedic surgery,1,1
+physical_exam,pe_oth_phys,Free text,PA Family Medicine,1,1
+physical_exam,pe_oth_phys,Free text,PED Hematology and Oncology,1,1
+physical_exam,pe_oth_phys,Free text,Pediatric Hematology and Oncology,1,1
+physical_exam,pe_oth_phys,Free text,Pediatric Sleep Medicine,1,1
+physical_exam,pe_oth_phys,Free text,pediatrics hematology/oncology,1,1
+physical_exam,pe_oth_phys,Free text,physician assistant,1,1
+physical_exam,pe_oth_phys,Free text,Rheumatology,1,1
+physical_exam,pe_oth_phys,Free text,Unavailable,1,1
+physical_exam,pe_oth_phys,Free text,Urgent Care,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Clarithromycin,50,47
+interventionsmanagement,postop_ab_regimen,Free text,PO Clarithromycin,27,26
+interventionsmanagement,postop_ab_regimen,Free text,Clindamycin,8,8
+interventionsmanagement,postop_ab_regimen,Free text,Cephalexin,7,6
+interventionsmanagement,postop_ab_regimen,Free text,"clarithromycin, rifampin",6,6
+interventionsmanagement,postop_ab_regimen,Free text,"rifampin, clarithromycin",6,5
+interventionsmanagement,postop_ab_regimen,Free text,Cefazolin,4,3
+interventionsmanagement,postop_ab_regimen,Free text,IV Cefazolin,3,3
+interventionsmanagement,postop_ab_regimen,Free text,Ancef,2,2
+interventionsmanagement,postop_ab_regimen,Free text,Cefdinir,2,2
+interventionsmanagement,postop_ab_regimen,Free text,"Cephalexin, 0.25 month",2,1
+interventionsmanagement,postop_ab_regimen,Free text,Clarithromycin [BIAXIN] 125 mg/5 mL suspension 4 mL by mouth every 12 hours.       Instructions: Take medication for 10 days.,2,1
+interventionsmanagement,postop_ab_regimen,Free text,IV Vancomycin,2,1
+interventionsmanagement,postop_ab_regimen,Free text,'- Azithromycin 120 mg x1; then 60 mg daily (5 mg/kg)  - Rifampin 125 mg daily (10 mg/kg)  - ethambutol 200 mg per day (16 mg/kg per day),1,1
+interventionsmanagement,postop_ab_regimen,Free text,'-rifampin 25 mg/mL Susp 2 MLS PO BID #480 MLS  -clarithromycin 250 mg/5 mL Susp 1.5 MLS PO BID #50 MLS,1,1
+interventionsmanagement,postop_ab_regimen,Free text,7 days augmentin,1,1
+interventionsmanagement,postop_ab_regimen,Free text,amoxicillin,1,1
+interventionsmanagement,postop_ab_regimen,Free text,amoxicillin 125 mg/5 mL suspension 9 mL by mouth three times a day,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Amoxicillin 250mg/5 mL suspension 5.5 mL PO tid,1,1
+interventionsmanagement,postop_ab_regimen,Free text,amoxicillin [AMOXIL] 400 mg/5 mL suspension 8.5 mL by mouth two times a day x 10d  This is for impetigo,1,1
+interventionsmanagement,postop_ab_regimen,Free text,"Amoxicillin, SUSP, 400 MG/5 ML, 50 ML, (Amoxicillin)  6 ml twice a day for 5 days,",1,1
+interventionsmanagement,postop_ab_regimen,Free text,amoxicillin-clavulanate (AUGMENTIN) 400-57 mg/5 mL suspension   Milliliter(s) by mouth twice a day 5 ml,1,1
+interventionsmanagement,postop_ab_regimen,Free text,amoxicillin125 mg/5 mL suspension 7.5 mL by mouth every 8 hours for 7 days.,1,1
+interventionsmanagement,postop_ab_regimen,Free text,amoxicillin200 mg/5 mL suspension 7.5 mL by mouth every 12 hours for 7 days,1,1
+interventionsmanagement,postop_ab_regimen,Free text,amoxiclav,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Ancef  amoxicillin [AMOXIL] 200 mg/5 mL suspension 7.5 mL by mouth every 12 hours. 7days after surgery to prevent infection,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Ancef 25 mg/kg while drain in place,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Ancef 300 mg IV times three doses.   Bacitran  Ethambutol 200 mg once daily x 1 mo,1,1
+interventionsmanagement,postop_ab_regimen,Free text,augmentin,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Augmentin (7cc po bid x 10 days),1,1
+interventionsmanagement,postop_ab_regimen,Free text,Augmentin 15mg/kg/dose x 7 days,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Augmentin 400-57mg/5mL 2.5ml BID,1,1
+interventionsmanagement,postop_ab_regimen,Free text,"augmentin 5 days, surinfection",1,1
+interventionsmanagement,postop_ab_regimen,Free text,Augmentin 500 mg PO BID  1 wk,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Augmentin 600mg BID x 1mo,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Augmentin 7 days  250-62.5mg/mL suspension 5mL PO BID,1,1
+interventionsmanagement,postop_ab_regimen,Free text,"Augmentin, 7 day course",1,1
+interventionsmanagement,postop_ab_regimen,Free text,Azithromycin,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Azithromycin + Rifampin for 3 months,1,1
+interventionsmanagement,postop_ab_regimen,Free text,"azithromycin 100 mg/5 mL oral liquid, Daily, x 5 day(s)",1,1
+interventionsmanagement,postop_ab_regimen,Free text,Azithromycin 100mg  Rifampin 150mg  Ciprofloxacin 125mg  x8week,1,1
+interventionsmanagement,postop_ab_regimen,Free text,azithromycin 125mg  rifabutin 125mg  Clindamycin 140mg,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Azithromycin 125mg x 5d,1,1
+interventionsmanagement,postop_ab_regimen,Free text,azithromycin 140mg qd  rifampin 150mg qd,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Azithromycin 175 mg PO daily (10 mg/kg/day  Rifampin 250 mg PO daily (15 mg/kg),1,1
+interventionsmanagement,postop_ab_regimen,Free text,azithromycin 2.5cc (200mg/5cc) po daily x 5 days,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Azithromycin 200mg on day #1 and 100mg on days #2-5,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Azithromycin 65 mg PO Suspension,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Azithromycin 7 days,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Azithromycin 7 days  Cefdinir 10 days,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Azithromycin 75mg by mouth for seven days.  Trimethoprim/Sulfamethoxazole (Bactrim) 50mg by mouth twice daily for seven days,1,1
+interventionsmanagement,postop_ab_regimen,Free text,"azithromycin [ZITHROMAX] 100 mg/5 mL suspension 2.5 mL daily for 4 days, starting 4/2/2015",1,1
+interventionsmanagement,postop_ab_regimen,Free text,Azithromycin for 10 days,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Azithromycin IV Vial 130 mg x 2 (OD and POD1)    azithromycin [ZITHROMAX] 100 mg/5 mL suspension 6.5 mL by mouth one time daily.  2 weeks - this was discontinued on POD 1,1,1
+interventionsmanagement,postop_ab_regimen,Free text,"azithromycin, clarithromycin, ethambutol",1,1
+interventionsmanagement,postop_ab_regimen,Free text,"azithromycin, clarithromycin, rifampin",1,1
+interventionsmanagement,postop_ab_regimen,Free text,"azithromycin, ethambutol, rifampin",1,1
+interventionsmanagement,postop_ab_regimen,Free text,"Bactrim 200mg/5ml take 10ml BID x10d   Patient was non-compliant, had emesis with this medication/refused.",1,1
+interventionsmanagement,postop_ab_regimen,Free text,Bactrim x 10 days,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Bactroban apply to left facial lesion four times a day.  Cleocin 75/5 Give 10 ml by mouth four times a day for 10 days.,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Biaxin 250 mg/5 mL suspension 2 mL by mouth two times a day.  Rifampin [RIFADIN] 50 mg/mL suspension 4 mL by mouth one time daily.    Both for approx. 2wks until ID f/u,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Calrithromycin,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Cefalexin 150 mg bid,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Cefalexin 200 mg po tid 6 days,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Cefazolin 260 mg x 3 IV,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Cefazolin 500 mg IV q 8hrs started 02/25  Discharged on Cephalexin 125mg q6h for 10days,1,1
+interventionsmanagement,postop_ab_regimen,Free text,cefazolin 600 mg q.8 hours while drain is in place,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Cefazolin IV 300mg q8h  Metronidazole IV 90mg q6h,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Cefazolin IV Syringe 360 mg x 2    amoxicillin-clavulanate [AUGMENTIN] 250-62.5 mg/5 mL suspension 6 mL by mouth every 12 hours.,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Cefazolin IV Syringe 400 MG,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Cefazolin IV Syringe 400 mg x 3 POD1,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Cefazolin IV Syringe 425 mg x 2   cefazolin IV overnight after surgery,1,1
+interventionsmanagement,postop_ab_regimen,Free text,"Cefazolin, clindamycin",1,1
+interventionsmanagement,postop_ab_regimen,Free text,"Cefotaxime, metronidazole, cloxacilin",1,1
+interventionsmanagement,postop_ab_regimen,Free text,cefotixin 330mg q6h IV  azithromycin 100mg OD  rifampicin 120mg OD,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Ceftriaxone,1,1
+interventionsmanagement,postop_ab_regimen,Free text,ceftriaxone  Cefdinir 7d 165mg QID,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Cephalexin 100mg PO suspension x 4    cephalexin 125 mg/5 mL suspension 4 mL by mouth three times a day.       Instructions: Take medication for 7 days,1,1
+interventionsmanagement,postop_ab_regimen,Free text,"cephalexin 125 mg/5 mL suspension 7 mL by mouth every 12 hours.    Indication, Site, and Additional Prescription Instructions:      Take medication for 10 days.",1,1
+interventionsmanagement,postop_ab_regimen,Free text,Cephalexin 200mg QID x10d,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Cephalexin 200mg TID x5d,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Cephalexin 250 mg/5 mL suspension 3.5 mL by mouth every 6 hours.       Indication: prevent infection.       Instructions: Take medication for 5 days.  Bacitracin 500 unit/g ointment topically two times a day.       Site: Wound.       Instructions: apply to incision twice a day starting 5 days after surgery.,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Cephalexin 350 mg qd during admission    cephalexin 250 mg/5 mL suspension 7 mL by mouth two times a day.       Instructions: Take medication for 5 days.,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Cephalexin 6days -> Clarithromycin 10 days,1,1
+interventionsmanagement,postop_ab_regimen,Free text,cephalexin [KEFLEX] 250 mg capsule 1 CAPSULE by mouth four times a day x 10d,1,1
+interventionsmanagement,postop_ab_regimen,Free text,"Ciprodex, OTIC SUSP, 0.3%-0.1%, 7.5 ML, (Ciprofloxacin/Dexamethasone)  Disp : 1 - 7.5 ML, Directions : FOUR drops instilled in both ears twice a day for 7 days",1,1
+interventionsmanagement,postop_ab_regimen,Free text,ciprofloxacin,1,1
+interventionsmanagement,postop_ab_regimen,Free text,clarithromycin (BIAXIN) 250 mg/5 mL suspension Take by mouth twice a day 3 ml for infection,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Clarithromycin + rifampin,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Clarithromycin 100mg po bid for 1 month,1,1
+interventionsmanagement,postop_ab_regimen,Free text,"Clarithromycin 100mg po bid, 6 weeks",1,1
+interventionsmanagement,postop_ab_regimen,Free text,clarithromycin 105 mg/ 5 mL-  3 mL BID for 10 days,1,1
+interventionsmanagement,postop_ab_regimen,Free text,"clarithromycin 15 mg/kg divided b.i.d., ethambutol 20 mg/kg once a day, and rifabutin 5 mg/kg once a day.",1,1
+interventionsmanagement,postop_ab_regimen,Free text,Clarithromycin 150 mg PO bid,1,1
+interventionsmanagement,postop_ab_regimen,Free text,clarithromycin [BIAXIN] 125 mg/5 mL suspension 2.5 mL by mouth every 12 hours.  10 days,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Clarithromycin PO,1,1
+interventionsmanagement,postop_ab_regimen,Free text,clarithromycin x 0.33 months,1,1
+interventionsmanagement,postop_ab_regimen,Free text,clarithromycin/rifabutin,1,1
+interventionsmanagement,postop_ab_regimen,Free text,clarithromyicin 100mg BID   Rifampin 150mg QD,1,1
+interventionsmanagement,postop_ab_regimen,Free text,clarithryomycin,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Clavulin,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Clindamycin 10 mg/kg/dose TID for 7 days,1,1
+interventionsmanagement,postop_ab_regimen,Free text,clindamycin 105 mg 3 times daily for 10 days,1,1
+interventionsmanagement,postop_ab_regimen,Free text,clindamycin 10mg/kg/dose TID x 10 days,1,1
+interventionsmanagement,postop_ab_regimen,Free text,clindamycin 14 days,1,1
+interventionsmanagement,postop_ab_regimen,Free text,clindamycin 2 weeks,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Clindamycin IV 110mg  Clindamycin Phosphate IV 110mg x 2 (POD1),1,1
+interventionsmanagement,postop_ab_regimen,Free text,IV Cefazolin  PO Cephalexin,1,1
+interventionsmanagement,postop_ab_regimen,Free text,IV clindamycin  Was then discharged on 2/6 with PO 750mg Clindamycin TID,1,1
+interventionsmanagement,postop_ab_regimen,Free text,IV clindamycin + oral clindamycin,1,1
+interventionsmanagement,postop_ab_regimen,Free text,IV clindamycin 120 mg every hours for 1  day   than Augmentin 250-62.5  mg / 5 mL- 5.5 mL twice daily for 7 days,1,1
+interventionsmanagement,postop_ab_regimen,Free text,IV clindamycin 90 mg q8h,1,1
+interventionsmanagement,postop_ab_regimen,Free text,IV clindamycin x 3 days and ceftriaxone x 1 day following surgery while inpatient,1,1
+interventionsmanagement,postop_ab_regimen,Free text,IV nafcillin x3d   Dicloxacillin 62.5mg/5ml 1tsp 4x/d,1,1
+interventionsmanagement,postop_ab_regimen,Free text,IV piperacillin-tazobactam 3.375 q6h,1,1
+interventionsmanagement,postop_ab_regimen,Free text,IV Unasyn 1000 mg q6h for 3 days  Augmentin 600mg-42.9mg TID for 7 days,1,1
+interventionsmanagement,postop_ab_regimen,Free text,IV Unasyn 300 mg/kg Two Days  Augmentin 125mg/ml 5ml BID x 10 days  Bacitracin topical 1 application BID to wound,1,1
+interventionsmanagement,postop_ab_regimen,Free text,IV Unasyn 900mg q6hrs to Augmentin 400mg-57mg/5cc 3.5cc TID at discharge total 14 days,1,1
+interventionsmanagement,postop_ab_regimen,Free text,"IV unasyn while in hospital --> @ d/c: Augmentin 600-42.8mg/5mL, 7.5mL po bid for next 7 days",1,1
+interventionsmanagement,postop_ab_regimen,Free text,Keflex,1,1
+interventionsmanagement,postop_ab_regimen,Free text,keflex 1 day,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Keflex 125 mg TID x 7 days,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Keflex 125 mg/5 ml oral liquid 4x a day for 10 days,1,1
+interventionsmanagement,postop_ab_regimen,Free text,"Keflex 250 mg per teaspoon, 3/4 of a teaspoon, by mouth four times a day for ten days.",1,1
+interventionsmanagement,postop_ab_regimen,Free text,Keflex 50 mg/kg/day q6h until drain removed (1/5),1,1
+interventionsmanagement,postop_ab_regimen,Free text,Keflex 7 days,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Levofloxacin,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Minocycline,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Not stated,1,1
+interventionsmanagement,postop_ab_regimen,Free text,PO biaxin,1,1
+interventionsmanagement,postop_ab_regimen,Free text,PO Cephalexin,1,1
+interventionsmanagement,postop_ab_regimen,Free text,PO Cloxacillin  PO Amoxicillin,1,1
+interventionsmanagement,postop_ab_regimen,Free text,QID Clindamycin IV,1,1
+interventionsmanagement,postop_ab_regimen,Free text,rifampin 150mg daily   clarithromycin 125 mg BID for 1 month,1,1
+interventionsmanagement,postop_ab_regimen,Free text,"rifampin, clarithromycin, ancef",1,1
+interventionsmanagement,postop_ab_regimen,Free text,"rifampin, clarithromycin, ethambutol",1,1
+interventionsmanagement,postop_ab_regimen,Free text,RX     Biaxin  125 mg/5 mL Susp 3.5 MLS PO Q12H #10 DAYS SUPPLY     Active     29Jan10  2:28pm                     RX     Capital with Codeine  120-12 mg/5 mL Susp 2.5 MLS PO Q4H prn #120 MLS     Active     29Jan10  2:28pm,1,1
+interventionsmanagement,postop_ab_regimen,Free text,same,1,1
+interventionsmanagement,postop_ab_regimen,Free text,"sulfamethoxazole-trimethoprim (Bactrim, Septra) 200-40 MG/5ML oral suspension   Indications: Infection	Take 7.7 mL by mouth every 12 hours for 14 days. Shake well before taking. Indications: Infection    prednisoLONE (Prelone) 15 MG/5ML syrup 	Take 4.1 mL by mouth one time a day for 7 days. Take with food or milk.    clindamycin (Cleocin) 75 MG/5ML solution   Indications: Infection	Take 8.2 mL by mouth 2 (two) times a day for 14 days. Shake well before taking. Indications: Infection",1,1
+interventionsmanagement,postop_ab_regimen,Free text,Unasyn,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Unasyn 700mg IV q6hours,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Unasyn and then Augmentin,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Unasyn IV 450 mg q.6 hours,1,1
+interventionsmanagement,postop_ab_regimen,Free text,"unknown ""postoperative course of antibiotics""",1,1
+interventionsmanagement,postop_ab_regimen,Free text,Vancomycin,1,1
+interventionsmanagement,postop_ab_regimen,Free text,Zithromax,1,1
+interventionsmanagement,postop_ab_regimen,Free text,"Zithromycin, 0.47 month (14 days)",1,1
+interventionsmanagement,postop_ab_regimen,Free text,Zosyn 1.3 g q6h   Vancomycin 235 mg q6h,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Clarithromycin,18,17
+interventionsmanagement,preop_ab_regimen,Free text,Cefazolin,9,7
+interventionsmanagement,preop_ab_regimen,Free text,PO Clarithromycin,9,9
+interventionsmanagement,preop_ab_regimen,Free text,"clarithromycin, rifampin",8,7
+interventionsmanagement,preop_ab_regimen,Free text,"rifampin, clarithromycin",7,6
+interventionsmanagement,preop_ab_regimen,Free text,Ancef,6,5
+interventionsmanagement,preop_ab_regimen,Free text,Clindamycin,4,4
+interventionsmanagement,preop_ab_regimen,Free text,IV Cefazolin,3,3
+interventionsmanagement,preop_ab_regimen,Free text,Azithromycin,2,2
+interventionsmanagement,preop_ab_regimen,Free text,Cefazolin IV Injection 1gm  Cefazolin IV 350 mg,2,2
+interventionsmanagement,preop_ab_regimen,Free text,unasyn,2,2
+interventionsmanagement,preop_ab_regimen,Free text,10 day course of Bactrim 200mg-40mg 3mL BID,1,1
+interventionsmanagement,preop_ab_regimen,Free text,1gm Cefazolin IV,1,1
+interventionsmanagement,preop_ab_regimen,Free text,"Abx mentioned in prior note (see Rationale field), no drug names/dosages/regimen listed",1,1
+interventionsmanagement,preop_ab_regimen,Free text,Amoxicillin 125mg TID,1,1
+interventionsmanagement,preop_ab_regimen,Free text,amoxicillin-clavulanate (Augmentin) 600-42.9 MG/5ML suspension   Indications: Infection	Take 4.6 mL by mouth two times a day for 7 days. Shake well before use. Indications: Infection,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Amp-sulbactam,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Ampicillin IV Vial 400 mg  Ampicillin IV 400 mg,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Ancef 600mg g,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Ancef IV 550mg,1,1
+interventionsmanagement,preop_ab_regimen,Free text,"Ancef, not planned but given accidentally",1,1
+interventionsmanagement,preop_ab_regimen,Free text,Augmentin 400-57mg/5mL 2.5ml BID,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Augmentin x 0.17 months  Cephalexin x 0.25 months,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Azithromycin  Rifampin,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Azithromycin 120 mg every day for 30 days  Rifampin 8 ml PO every day for 30 days,1,1
+interventionsmanagement,preop_ab_regimen,Free text,azithromycin 125mg  rifabutin 125mg  Clindamycin 140mg TID,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Azithromycin IV VIAL 150 MG   Azithromycin IV 150 mg,1,1
+interventionsmanagement,preop_ab_regimen,Free text,cefazolin 1 gram IV,1,1
+interventionsmanagement,preop_ab_regimen,Free text,cefazolin 1000mg,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Cefazolin 1gm,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Cefazolin 250mg IV,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Cefazolin 255mg x 2 IV,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Cefazolin 325mg,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Cefazolin 350 mg,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Cefazolin 400mg x2,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Cefazolin 500mg IV,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Cefazolin 750mg IV,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Cefazolin IV 230 mg  Cefazolin IV Syringe 230 MG,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Cefazolin IV 600 mg,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Cefazolin IV Syringe 250MG  Cefazolin IV 250mg,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Cefazolin IV syringe 330 mg  Cefazolin IV Injection 1gm  Cefazolin IV 330 mg  Cefazolin IV Syringe 330 mg  Cefazolin IV 330 mg,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Cefazolin IV Syringe 350 mg  Cefazolin 350 mg,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Cefazolin IV Syringe 410 mg  Cefazolin IV Injection 1 gm  Cefazolin IV 410 mg,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Cefazolin IV Syringe 420MG  Cefazolin IV 420 mg,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Cefazolin IV Syringe 430 mg  Cefazolin IV 430 mg,1,1
+interventionsmanagement,preop_ab_regimen,Free text,cefotixin 330mg q6h IV  azithromycin 100mg OD  rifampicin 120mg OD,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Ceftriaxone,1,1
+interventionsmanagement,preop_ab_regimen,Free text,cephalexin 125 mg/5 mL Susp 5 MLS PO Q6H #100 MLS,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Clairthromycin,1,1
+interventionsmanagement,preop_ab_regimen,Free text,clarithromycin  rifampin,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Clarithromycin + rifampin,1,1
+interventionsmanagement,preop_ab_regimen,Free text,"clarithromycin, rifabutin",1,1
+interventionsmanagement,preop_ab_regimen,Free text,Clindamycin 600 mg,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Clindamycin IV,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Clindamycin Phosphate IV 110mg,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Clindamycin Phosphate IV 180 mg  clindamycin IV 180 mg,1,1
+interventionsmanagement,preop_ab_regimen,Free text,"Clindamycin, 0.3 month (9 days)",1,1
+interventionsmanagement,preop_ab_regimen,Free text,"Cloxacilin, cefotaxime",1,1
+interventionsmanagement,preop_ab_regimen,Free text,IV Ancef 300mg,1,1
+interventionsmanagement,preop_ab_regimen,Free text,IV Ancef 380mg,1,1
+interventionsmanagement,preop_ab_regimen,Free text,IV antibiotic therapy,1,1
+interventionsmanagement,preop_ab_regimen,Free text,IV Cefazolin 500mg,1,1
+interventionsmanagement,preop_ab_regimen,Free text,IV Cefuroxime,1,1
+interventionsmanagement,preop_ab_regimen,Free text,IV clindamycin,1,1
+interventionsmanagement,preop_ab_regimen,Free text,IV clindamycin 100mg q8h  IV ceftriaxone 950mg q24h  IV cefazolin 320mg q8h,1,1
+interventionsmanagement,preop_ab_regimen,Free text,IV clindamycin 120 mg every 8 hours,1,1
+interventionsmanagement,preop_ab_regimen,Free text,IV Cloxacillin,1,1
+interventionsmanagement,preop_ab_regimen,Free text,IV unasyn,1,1
+interventionsmanagement,preop_ab_regimen,Free text,IV Unasyn 900mg q6hrs,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Keflex 10days PO before OP  Ampicillin IV Vial 820 mg  Ampicillin IV 820 mg,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Levofloxacin,1,1
+interventionsmanagement,preop_ab_regimen,Free text,"levofloxacin, clarithyromycin",1,1
+interventionsmanagement,preop_ab_regimen,Free text,Minocycline,1,1
+interventionsmanagement,preop_ab_regimen,Free text,Not stated,1,1
+interventionsmanagement,preop_ab_regimen,Free text,peroperative augmentin,1,1
+interventionsmanagement,preop_ab_regimen,Free text,PO clavulin,1,1
+interventionsmanagement,txfail_spec_oth,Free text,diagnosed as NTM,1,1
+interventionsmanagement,txfail_spec_oth,Free text,drooling and warmth to touch,1,1
+interventionsmanagement,txfail_spec_oth,Free text,Enlarged node in the submandibular region,1,1
+interventionsmanagement,txfail_spec_oth,Free text,erupted and has intermittent drainage,1,1
+interventionsmanagement,txfail_spec_oth,Free text,eye swelling and redness,1,1
+interventionsmanagement,txfail_spec_oth,Free text,few nodes remaining,1,1
+interventionsmanagement,txfail_spec_oth,Free text,got diagnosis only and improved pain,1,1
+interventionsmanagement,txfail_spec_oth,Free text,Improved but did not resolve completely - complete excision done 2 months into abx regimen and abx continued another month,1,1
+interventionsmanagement,txfail_spec_oth,Free text,"Improvement in size and drainage, but not completely",1,1
+interventionsmanagement,txfail_spec_oth,Free text,Increased tenderness,1,1
+interventionsmanagement,txfail_spec_oth,Free text,increasing tenderness,1,1
+interventionsmanagement,txfail_spec_oth,Free text,Initially improved but later got larger and more red,1,1
+interventionsmanagement,txfail_spec_oth,Free text,intermittent drainage,1,1
+interventionsmanagement,txfail_spec_oth,Free text,Lack of follow up after course completed,1,1
+interventionsmanagement,txfail_spec_oth,Free text,left facial droop,1,1
+interventionsmanagement,txfail_spec_oth,Free text,New lesion,1,1
+interventionsmanagement,txfail_spec_oth,Free text,New onset pain with chewing,1,1
+interventionsmanagement,txfail_spec_oth,Free text,nodes still remaining,1,1
+interventionsmanagement,txfail_spec_oth,Free text,non-diagnostic,1,1
+interventionsmanagement,txfail_spec_oth,Free text,Not related,1,1
+interventionsmanagement,txfail_spec_oth,Free text,patient developed neutropenia,1,1
+interventionsmanagement,txfail_spec_oth,Free text,Persistence of left neck pain and sore throat with progressive weight loss and occasional night sweats,1,1
+interventionsmanagement,txfail_spec_oth,Free text,possible persistent infection,1,1
+interventionsmanagement,txfail_spec_oth,Free text,Progression of tenderness,1,1
+interventionsmanagement,txfail_spec_oth,Free text,Skin sloughing,1,1
+interventionsmanagement,txfail_spec_oth,Free text,"The area of violaceous discoloration has decreased in size but continues to be present. Some palpable lymph nodes, although smaller than previous visit.",1,1
+interventionsmanagement,txfail_watch,Free text,1 month - then repeat visit notes that there was some continued overlying skin erythema and step off - continued observation. There is a suggestion in the notes that there is a scar that was planned for potential later revision,1,1
+interventionsmanagement,txfail_watch,Free text,1.5 months   Mass stayed same size with no progression or erythema. No drainage.  Patient instructed at this point to continue to watch for progression as opposed to an abx regimen.,1,1
+interventionsmanagement,txfail_watch,Free text,"10 days  lack of improvement and OR on Oct 27 expressed pus, suggestive of bacterial etiology",1,1
+interventionsmanagement,txfail_watch,Free text,"11/28/2015 - 1/20/2016, Approx. 1.75 mo.  Experienced reddening and repeat ED visit 3 days later, then no improvement. Lesion was stable leading to imaging and prescription of Clarithromycin being called in.",1,1
+interventionsmanagement,txfail_watch,Free text,13 months - surgical excision,1,1
+interventionsmanagement,txfail_watch,Free text,17 months. Resolution,1,1
+interventionsmanagement,txfail_watch,Free text,"2.66 month. 1 month of wound care with flamazine cream. inflammation decreased, wound closed, and patient remains well",1,1
+interventionsmanagement,txfail_watch,Free text,"20 days   no improvement, waiting for surgery  later recommendation for different antibiotic",1,1
+interventionsmanagement,txfail_watch,Free text,24 weeks,1,1
+interventionsmanagement,txfail_watch,Free text,3 weeks.  Abscess development,1,1
+interventionsmanagement,txfail_watch,Free text,"4.5 months, node grew larger and had overlying skin changes",1,1
+interventionsmanagement,txfail_watch,Free text,6 months   eventually was an increase in the size of the lymph node and continued drainage   required a complete excision,1,1
+interventionsmanagement,txfail_watch,Free text,6.5 months. Patient's area of concern eventually spontaneously drained and settled,1,1
+interventionsmanagement,txfail_watch,Free text,"8 months, no further tratment",1,1
+interventionsmanagement,txfail_watch,Free text,86 days (from office visit when physical exam was done to next admission day). Result was neck dissection,1,1
+interventionsmanagement,txfail_watch,Free text,"9 months (post 3 mo abx to 12-3-2012), cervical lymphadenopathy recurred",1,1
+interventionsmanagement,txfail_watch,Free text,9-20-2013 to 3-14-2014 where complete excision was done (approx 6 mo),1,1
+interventionsmanagement,txfail_watch,Free text,Complete excision recommended but parents preferred to observe. Last f/u 11/8/2016- likely resolved on its own,1,1
+interventionsmanagement,txfail_watch,Free text,enlarged lymph node burst and expressed purulent discharge. Flattened in size after rupture and further watched. 3 months.,1,1
+interventionsmanagement,txfail_watch,Free text,Followed until 2-26-2018 when skin was confirmed healed with no underlying swelling,1,1
+interventionsmanagement,txfail_watch,Free text,ID is currently following patient and restarted antibiotics given new nodule level Ib,1,1
+interventionsmanagement,txfail_watch,Free text,"Initially had excisional biopsy scheduled, but patient had to cancel due to GI illness the day before scheduled surgery. Surgery never rescheduled after mass was seen to have reduced in size one week later on US imaging. No further follow up after 8/28/2017",1,1
+interventionsmanagement,txfail_watch,Free text,Lesion blew up and drained again after abx,1,1
+interventionsmanagement,txfail_watch,Free text,"No follow up records availabel, just discharge summary notes ""if there is any positive growth from the pathology specimen"" ID will coordinate with PCP outpatient treatment regimen",1,1
+interventionsmanagement,txfail_watch,Free text,"not provided, patient told to return should lesion get worse. Never presented again.",1,1
+interventionsmanagement,txfail_watch,Free text,"Over the next two years continued to monitor. Recurrent cervical lymphadenopathy and potential parotid cyst. After this period, although patient continued to struggle with generalized fatigue and recurrent infections of various origins, there was no official recurrence of NTM",1,1
+interventionsmanagement,txfail_watch,Free text,"Patient was recommended to get surgery and scheduled 4-2, but never showed up for pre-op appointment. No other records from this patient.",1,1
+interventionsmanagement,txfail_watch,Free text,Pending future testing - no info given in chart,1,1
+interventionsmanagement,txfail_watch,Free text,Resolution confirmed at follow-up 3 months later,1,1
+interventionsmanagement,txfail_watch,Free text,"six-nine months  Drainage noted from lymph node leading to a decrease in size, other involved lymph node was unaffected.    Eventually watched the lesion for a total of   24 months before the excision.  Eventually required surgical excision",1,1
+interventionsmanagement,txfail_watch,Free text,Size of new preauricular node was much smaller at 9-20-2012. Confirmed resolved at 01-10-2013,1,1
+interventionsmanagement,txfail_watch,Free text,"Swelling in lateral aspect of scar noted 10-08-2015. Watchful waiting for 2.3 months, resolution confirmed 12-17-2015.",1,1
+interventionsmanagement,txfail_watch,Free text,Until 11/30/20 with appointment at Mayo. By 1/25/21 mass was basically entirely gone.,1,1
+interventionsmanagement,txfail_watch,Free text,Waited for 2 more months with no improvement before consulting ENT/scheduling CT,1,1
+interventionsmanagement,txfail_watch,Free text,watch to see if there was any increase in the size of the lymph node. If there was to be any increase in the size of the lymph node the patient was suggested to seek a consult with ENT or pursue a course of Abx per ID. There is no record that the patient or their parents reached back out suggesting that the size of the node improved.,1,1
+interventionsmanagement,txfail_watch,Free text,"watched for 3 years, swelling recurred, with spontaneous resolution",1,1
+interventionsmanagement,txfail_watch,Free text,"watched for a year with repeat US. got MRI demonstrating parotid involvement. recommended to get surgery, but parents declined and LAD improved on its own",1,1
+interventionsmanagement,txfail_watch,Free text,Watchful waiting for 1.83 months until surgical excision 4-27-2015,1,1
+interventionsmanagement,txfail_watch,Free text,"Watchful waiting for 1month, then seen in follow-up 2-17-2011. Suggested using Amica cream to help with discoloration",1,1
+interventionsmanagement,txfail_watch,Free text,Watchful waiting with imaging form 12-2-2015 until 7-22-2020 where excisional biopsy was done,1,1

@@ -1,0 +1,2 @@
+n_pairs,percent_agreement,discordant_ppdNeg_qgPos,discordant_ppdPos_qgNeg,mcnemar_exact_p,cohen_kappa,kappa_ci_low,kappa_ci_high
+35,0.37142857142857144,1,21,1.0967254638671875e-05,-0.02393617021276597,-0.284704754670535,0.2368324142450031

@@ -4,3 +4,7 @@
 
 *.xlsx
 /ntm_summary/
+
+
+# Ignore patient research dataset
+IncidenceGeographicD_DATA_2026-12-06_1834.csv

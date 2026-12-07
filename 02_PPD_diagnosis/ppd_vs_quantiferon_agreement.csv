@@ -1,3 +1,0 @@
-﻿population,n_pairs,percent_agreement,discordant_ppdNeg_qgPos,discordant_ppdPos_qgNeg,mcnemar_exact_p,cohen_kappa,kappa_ci_low,kappa_ci_high
-All analyzed patients,35,0.37142857142857144,1,21,1.0967254638671875e-05,-0.02393617021276597,-0.284704754670535,0.2368324142450031
-Confirmed NTM only,11,0.36363636363636365,0,7,0.015625,0.07228915662650603,-0.34214289636839906,0.48672120962141113
