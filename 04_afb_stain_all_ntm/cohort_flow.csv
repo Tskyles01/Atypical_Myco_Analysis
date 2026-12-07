@@ -1,0 +1,13 @@
+step,n
+Patients in export (one row each),446
+"Excluded: ""None of the above"" inclusion criterion",4
+ALL NTM patients analyzed (culture/PCR NOT required),442
+  of which lab-confirmed (culture criterion and/or positive PCR),91
+  of which clinical / other (neither),351
+Had a biopsy or excision (int_type 3 or 4),418
+  with a node location (biop_loc checked),309
+  PATHOLOGY READ AVAILABLE (primary population),279
+    lab-confirmed,76
+    clinical / other,203
+  biopsy with location but NO biop_pathread fields checked (excluded),30
+No biopsy/excision with node location = no pathology report (excluded),133

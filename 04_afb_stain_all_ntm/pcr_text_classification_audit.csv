@@ -1,0 +1,73 @@
+record_id,biop_pcr_results,pcr_class
+2,No growth,negative
+3,Positive for mycobacterium haemophilum,positive
+14,+ for atypical mycobacteria,positive
+6224-12,Mycobacterium avium complex,positive
+6224-12,Mycobacterium avium complex,positive
+6224-15,Mycobacterium avium complex,positive
+6224-16,Mycobacterium avium complex,positive
+6224-22,"Mycobacterium avium complex, identified by DNA probe",positive
+6224-23,Mycobacterium Avium Complex,positive
+6224-24,Mycobacterium Avium Complex,positive
+6224-28,Mycobacterium Avium Complex,positive
+6224-31,Mycobacterium avium complex,positive
+6224-36,No (negative for TB and MAC),negative
+6224-40,MYCOBACTERIUM AVIUM COMPLEX Identified by DNA Probe,positive
+6224-53,Mycobacterium avium complex,positive
+6224-80,Negative,negative
+6224-81,MAC,positive
+6224-85,Mycobacterium avium intracellulare,positive
+6224-91,No,negative
+6224-92,No,negative
+6224-93,Negative (done for bartonella),negative
+6224-100,Mycobacterium avium complex,positive
+6224-101,Mycobacterium avium complex,positive
+6228-2,"Yes, mycobacterium avium",positive
+6228-2,negative,negative
+6228-3,negative,negative
+6228-4,negative,negative
+6228-5,positive for Mycobacterium chelonae/abscessus complex,positive
+6228-6,positive for M. avium subsp. hominissuis/timonense,positive
+6228-7,negative,negative
+6228-7,negative,negative
+6228-8,negative,negative
+6228-9,no,negative
+6229-1,No,negative
+6229-1,No,negative
+6229-3,No,negative
+6229-3,No,negative
+6229-3,No,negative
+6229-7,mycobacterium avium complex,positive
+6229-7,Mycobacterium avium complex,positive
+6229-7,Mycobacterium avium complex,positive
+6229-8,Negative,negative
+6229-8,Mycobacterium avium complex,positive
+6229-10,mycobacterium avium,positive
+6229-12,mycobacterium avium complex,positive
+6229-14,mycobacterium avium,positive
+6229-16,No,negative
+6229-18,Mycobacterium avium complex,positive
+6229-21,Mycobacterium avium complex,positive
+6229-24,Mycobacterium avium complex,positive
+6229-28,Mycobacterium avium complex,positive
+6229-30,Mycobacterium avium complex,positive
+6229-31,No,negative
+6229-41,No,negative
+6229-45,mycobacterium avium complex,positive
+6229-47,No,negative
+6229-51,No,negative
+6229-62,No,negative
+6229-80,Negative,negative
+6229-88,Negative,negative
+6229-88,Negative,negative
+6229-90,negative,negative
+6229-106,negative,negative
+6233-25,No.    PCR for M Tuberculosis,negative
+6591-9,no,negative
+6591-12,mycobacterium avium complex,positive
+6591-13,mycobacterium avium complex,positive
+6591-16,mycobacterium avium,positive
+6591-20,negative,negative
+6591-21,MAC,positive
+6591-22,negative,negative
+6591-31,MAC,positive

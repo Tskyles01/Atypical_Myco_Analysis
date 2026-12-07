@@ -1,0 +1,10 @@
+step,n
+Patients in export (one row each),446
+"Excluded: ""None of the above"" inclusion criterion",4
+Patients analyzed,442
+  Confirmed NTM (culture criterion OR positive PCR),91
+  Culture criterion only,56
+  PCR only (culture criterion not checked),23
+  Culture + PCR,12
+  Confirmed NTM with QuantiFERON positive/negative,14
+  Confirmed NTM with QuantiFERON not obtained / blank,77

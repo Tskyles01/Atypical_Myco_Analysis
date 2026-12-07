@@ -1,0 +1,68 @@
+Q5. Does acid-fast bacillus (AFB) staining accurately diagnose NTM? (ALL NTM patients)
+======================================================================
+
+DEFINITIONS
+- Population = ALL patients except those who checked "None of the above" (inclusion_criteria___10).
+  A positive culture or PCR is NOT required. Lab-confirmed (culture criterion inclusion_criteria___1 and/or a positive
+  NTM result in the biop_pcr_results free text) vs clinical/other (neither) is shown as a subgroup only.
+- Pathology read available = an intervention instance with int_type 3 or 4, a biop_loc___* box checked, and at least
+  one biop_pathread_*___* box checked. Patients are counted once (any qualifying instance).
+- AFB+ = any biop_pathread_*___4 checked. Necrotizing granulomas = any biop_pathread_*___1 checked.
+  An unchecked AFB box means AFB was not reported positive; it does not prove a negative stain.
+- Culture positive = culture criterion checked. Culture negative = culture criterion not checked AND a mycobacterial
+  culture was performed (biop_mbculture = 1). Other patients have unknown culture status and are left out of AFB-vs-culture.
+  CAUTION: clinical/other patients have no positive culture by definition, so every culture-known patient in that
+  subgroup is culture-negative and the AFB-vs-culture result there (and pooled across all NTM) is built in. Rely on
+  the lab-confirmed row for an interpretable AFB-vs-culture comparison.
+- Because the population includes patients with no lab confirmation, the overall AFB figure is "percent AFB positive",
+  not true sensitivity. Sensitivity in the strict sense applies to the lab-confirmed subgroup only.
+
+COHORT FLOW
+  Patients in export (one row each): 446
+  Excluded: "None of the above" inclusion criterion: 4
+  ALL NTM patients analyzed (culture/PCR NOT required): 442
+    of which lab-confirmed (culture criterion and/or positive PCR): 91
+    of which clinical / other (neither): 351
+  Had a biopsy or excision (int_type 3 or 4): 418
+    with a node location (biop_loc checked): 309
+    PATHOLOGY READ AVAILABLE (primary population): 279
+      lab-confirmed: 76
+      clinical / other: 203
+    biopsy with location but NO biop_pathread fields checked (excluded): 30
+  No biopsy/excision with node location = no pathology report (excluded): 133
+
+PRIMARY: PERCENT OF ALL NTM PATIENTS WITH A PATHOLOGY READ WHOSE PATHOLOGY WAS AFB POSITIVE
+  106/279 = 38.0% (exact 95% CI 32.3% to 44.0%)
+
+SECONDARY: NECROTIZING GRANULOMAS
+  250/279 = 89.6% (exact 95% CI 85.4% to 92.9%)
+  AFB and necrotizing granulomas together: 101; AFB and/or necrotizing: 255/279 = 91.4% (exact 95% CI 87.5% to 94.4%)
+
+BY SUBGROUP
+  Lab-confirmed (culture and/or PCR): AFB+ 38/76 = 50.0% (exact 95% CI 38.3% to 61.7%)
+                                      Necrotizing granulomas 70/76 = 92.1% (exact 95% CI 83.6% to 97.0%)
+  Clinical / other: AFB+ 68/203 = 33.5% (exact 95% CI 27.0% to 40.4%)
+                    Necrotizing granulomas 180/203 = 88.7% (exact 95% CI 83.5% to 92.7%)
+  Lab-confirmed vs clinical/other (Fisher exact): AFB p=0.013; necrotizing granulomas p=0.511
+
+BY HOW THE PATIENT WAS IDENTIFIED (AFB+)
+  Culture + PCR: 7/12 = 58.3% (95% CI 27.7% to 84.8%)
+  Culture only: 22/43 = 51.2% (95% CI 35.5% to 66.7%)
+  PCR only: 9/21 = 42.9% (95% CI 21.8% to 66.0%)
+  Neither (clinical / other): 68/203 = 33.5% (95% CI 27.0% to 40.4%)
+
+AFB STAIN vs CULTURE (exact McNemar test)
+  All NTM with pathology read: n=248
+    % agreement 64.9; AFB neg/culture pos=26; AFB pos/culture neg=61; exact McNemar p=0.000224
+    Cohen kappa 0.172 (95% CI 0.032 to 0.312, normal approximation)
+  Lab-confirmed with pathology read: n=75
+    % agreement 53.3; AFB neg/culture pos=26; AFB pos/culture neg=9; exact McNemar p=0.00599
+    Cohen kappa 0.061 (95% CI -0.166 to 0.288, normal approximation)
+  Clinical / other with pathology read: n=173
+    % agreement 69.9; AFB neg/culture pos=0; AFB pos/culture neg=52; exact McNemar p=4.44e-16
+    Cohen kappa 0.000 (95% CI -0.227 to 0.227, normal approximation)
+
+No proven non-NTM controls: specificity, PPV and NPV are not estimated.
+
+Exploratory/descriptive. Only patients with a biopsy/excision and a pathology read are included, so results do not
+apply to patients managed without tissue. Clinical/other patients have no lab confirmation; some may not be true NTM.

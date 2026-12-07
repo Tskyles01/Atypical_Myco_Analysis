@@ -1,0 +1,42 @@
+Q3. Does QuantiFERON-TB Gold accurately diagnose NTM?
+==================================================
+
+DEFINITIONS
+- Confirmed NTM = "Positive NTM Culture" inclusion criterion checked (inclusion_criteria___1)
+  OR at least one positive NTM result in the biop_pcr_results free text (any intervention instance).
+- PCR text counted positive if it names an NTM / mycobacterium / MAC / avium / intracellulare /
+  haemophilum / chelonae / abscessus; counted negative if it starts with No / Negative; "Not reported" is treated as no result.
+  Every classification is listed in pcr_text_classification_audit.csv.
+- Excluded: "None of the above" inclusion criterion checked (inclusion_criteria___10).
+- QuantiFERON "not obtained" (9) and blank are excluded from sensitivity; they are not treated as negative.
+
+COHORT FLOW
+  Patients in export (one row each): 446
+  Excluded: "None of the above" inclusion criterion: 4
+  Patients analyzed: 442
+    Confirmed NTM (culture criterion OR positive PCR): 91
+    Culture criterion only: 56
+    PCR only (culture criterion not checked): 23
+    Culture + PCR: 12
+    Confirmed NTM with QuantiFERON positive/negative: 14
+    Confirmed NTM with QuantiFERON not obtained / blank: 77
+
+SENSITIVITY
+  1/14 = 7.1% (exact 95% CI 0.2% to 33.9%)
+  Culture only: 1/9 = 11.1% (95% CI 0.3% to 48.2%)
+  PCR only: 0/3 = 0.0% (95% CI 0.0% to 70.8%)
+  Culture + PCR: 0/2 = 0.0% (95% CI 0.0% to 84.2%)
+
+SPECIFICITY / PPV / NPV
+  TP=1 FN=13 FP=2 TN=33; specificity 94.3% (exact 95% CI 80.8% to 99.3%); PPV 33.3%; NPV 71.7%.
+  CAUTION: this comparison group = patients NOT culture/PCR-confirmed. They met other inclusion criteria, so they are not proven NTM-negative. Treat as exploratory.
+
+QUANTIFERON GOLD vs PPD
+  All analyzed patients: n=35
+    % agreement 37.1; QFT neg/PPD pos=21; QFT pos/PPD neg=1; exact McNemar p=1.1e-05
+    Cohen kappa -0.024 (95% CI -0.285 to 0.237, normal approximation)
+  Confirmed NTM only: n=14
+    % agreement 28.6; QFT neg/PPD pos=10; QFT pos/PPD neg=0; exact McNemar p=0.00195
+    Cohen kappa 0.041 (95% CI -0.277 to 0.359, normal approximation)
+
+Exploratory/descriptive. Small paired counts: interpret kappa and McNemar cautiously.

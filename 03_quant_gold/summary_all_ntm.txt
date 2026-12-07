@@ -1,0 +1,21 @@
+
+============================================================
+ALL NTM INFECTIONS (INCLUDING CLINICALLY DIAGNOSED) - QUANTIFERON
+============================================================
+Definition: all analyzed patients (everyone except "None of the above").
+  Lab-confirmed = culture criterion and/or positive PCR; Clinical/other = neither.
+  n = 442 (lab-confirmed 91; clinical/other 351)
+
+QUANTIFERON POSITIVITY
+  All NTM (incl. clinical): 3/49 = 6.1% (exact 95% CI 1.3% to 16.9%); QuantiFERON pos/neg available for 49 of 442
+  Lab-confirmed (culture and/or PCR): 1/14 = 7.1% (exact 95% CI 0.2% to 33.9%); QuantiFERON pos/neg available for 14 of 91
+  Clinical / other (no culture, no PCR): 2/35 = 5.7% (exact 95% CI 0.7% to 19.2%); QuantiFERON pos/neg available for 35 of 351
+  Lab-confirmed vs clinical/other QuantiFERON positivity: Fisher exact p=1
+
+QUANTIFERON vs PPD (all NTM)
+  n=35
+  % agreement 37.1; QFT neg/PPD pos=21; QFT pos/PPD neg=1; exact McNemar p=1.1e-05
+  Cohen kappa -0.024 (95% CI -0.285 to 0.237)
+
+No non-NTM controls in this analysis: specificity/PPV/NPV are not estimated.
+Figure: ALL_NTM_incl_clinical_diagnoses_quantiferon_figure.png
