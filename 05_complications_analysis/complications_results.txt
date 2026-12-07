@@ -1,0 +1,124 @@
+Records (non-repeating rows): 446
+Excluded 'None of the above' only: 4
+
+=== FOLLOW-UP STATUS ===
+                        Status   n    %
+    followup=1 (had follow-up) 375 84.8
+followup=0 (lost to follow-up)  35  7.9
+                followup blank  32  7.2
+
+Complication denominator (followup=1): N = 375
+Note: comp___* are recorded at last follow-up; not attributable to a specific intervention.
+
+=== OVERALL COMPLICATION RATES (exact Clopper-Pearson 95% CI) ===
+           Complication   n   N    %  95% CI low  95% CI high                     n (%; 95% CI)
+Medication side effects  14 375  3.7         2.1          6.2     14/375 (3.7%; 95% CI 2.1-6.2)
+                Fistula  40 375 10.7         7.7         14.2   40/375 (10.7%; 95% CI 7.7-14.2)
+Unsatisfactory scarring  20 375  5.3         3.3          8.1     20/375 (5.3%; 95% CI 3.3-8.1)
+  Facial nerve weakness  59 375 15.7        12.2         19.8  59/375 (15.7%; 95% CI 12.2-19.8)
+        Frey's syndrome   7 375  1.9         0.8          3.8      7/375 (1.9%; 95% CI 0.8-3.8)
+       Any complication 124 375 33.1        28.3         38.1 124/375 (33.1%; 95% CI 28.3-38.1)
+
+=== FACIAL NERVE WEAKNESS: PERMANENT vs TRANSIENT ===
+                 Type  n  of facial nerve weakness (N)                   n (%; 95% CI)  % of whole cohort (N=375)
+            Permanent 16                            59 16/59 (27.1%; 95% CI 16.4-40.3)                        4.3
+            Transient 41                            59 41/59 (69.5%; 95% CI 56.1-80.8)                       10.9
+Not specified (blank)  2                            59    2/59 (3.4%; 95% CI 0.4-11.7)                        0.5
+
+Transient weakness - recorded duration (free text) and months:
+record_id              first_int_lbl                                                                                                                                                                                                 comp_fnd_trans  months                parse_note
+        5                Antibiotics                                                                                                                                                                                                            NaN     NaN                     blank
+        8                Antibiotics                                                                                                                                                                                                           2.33    2.33 unitless (assumed months)
+       13                Antibiotics                                                                                                                                                                                                          1 day    0.03                    parsed
+       18                Antibiotics                                                                                                                                                                                                            NaN     NaN                     blank
+       19                Antibiotics                                                                                                                                                                                                        3 weeks    0.69                    parsed
+   6224-3                Antibiotics                                                                                                                                                                                                        13 days    0.43                    parsed
+   6224-6                Antibiotics Undetermined if completely resolved, no future f/u appts; note says "she has some mild right marginal branch weakness, but does have some motion so I think the chances of recovery of function are excellent"     NaN               not codable
+  6224-16 Incomplete excision/biopsy                                                                                                                                                                                                            NaN     NaN                     blank
+  6224-20 Incomplete excision/biopsy                                                                                                                                                                            <5 months until complete resolution    5.00                    parsed
+  6224-29          Complete excision                                                                                                                                                                                                       2 months    2.00                    parsed
+  6224-30                Antibiotics                                                                                                                                                                                                        6 weeks    1.38                    parsed
+  6224-33          Complete excision                                                                                                                                                                                                       4 months    4.00                    parsed
+  6224-37                Antibiotics                                                                                                                                                                                                     2.5 months    2.50                    parsed
+  6224-39          Complete excision                                                                                                                                                                                                       5 months    5.00                    parsed
+  6224-42                Antibiotics                                                                                                                                                                                                            .75    0.75 unitless (assumed months)
+  6224-60                Antibiotics                                                                                                                                                                                                       3 months    3.00                    parsed
+  6224-72                Antibiotics                                                                                                                                                                                                            NaN     NaN                     blank
+  6224-81 Incomplete excision/biopsy                                                                                                                                                                                                       <1 month    1.00                    parsed
+  6224-82          Complete excision                                                                                                                                                                                                              6    6.00 unitless (assumed months)
+  6224-83 Incomplete excision/biopsy                                                                                                                                                                                                    2.25 months    2.25                    parsed
+  6224-87                Antibiotics                                                                                                                                                                                                              2    2.00 unitless (assumed months)
+  6224-92                Antibiotics                                                                                                                                                                                                              2    2.00 unitless (assumed months)
+  6224-96                Antibiotics                                                                                                                                                                                                              4    4.00 unitless (assumed months)
+  6224-99                Antibiotics                                                                                                                                                                                                              2    2.00 unitless (assumed months)
+ 6224-108                Antibiotics                                                                                             end date not documented, but has been improving since surgery. In 4/22 peds visit facial weakness is not mentioned     NaN               not codable
+ 6224-114                Antibiotics                                                                                                                                                                                                       4 months    4.00                    parsed
+ 6224-117                Antibiotics                                                                                                                                                                                                        3 weeks    0.69                    parsed
+   6229-2          Complete excision                                                                                                                                                                                                   Not reported     NaN               not codable
+  6229-51                Antibiotics                                                                                                                                                                                                       8 months    8.00                    parsed
+  6229-53                Antibiotics                                                                                                                                                                                                       7 months    7.00                    parsed
+   6591-1                Antibiotics                                                                                                                                                                                                       4 months    4.00                    parsed
+   6591-2                Antibiotics                                                                                                                                                                                                        3 weeks    0.69                    parsed
+   6591-3                Antibiotics                                                                                                                                                                                                        2 weeks    0.46                    parsed
+   6591-5                Antibiotics                                                                                                                                                                                                        6 weeks    1.38                    parsed
+  6591-12                Antibiotics                                                                                                                                                                                                        unknown     NaN               not codable
+  6591-16 Incomplete excision/biopsy                                                                                                                                                                                                     5.5 months    5.50                    parsed
+  6591-17                Antibiotics                                                                                                                                                                                                       3 months    3.00                    parsed
+  6591-27                Antibiotics                                                                                                                                                                                                         unsure     NaN               not codable
+  6591-30          Complete excision                                                                                                                                                                                                       2 months    2.00                    parsed
+  6591-31 Incomplete excision/biopsy                                                                                                                                                                                                       2 months    2.00                    parsed
+  6591-33                Antibiotics                                                                                                                                                                                                       6 months    6.00                    parsed
+
+Duration, explicit units only: n=25, median 2.2 mo (IQR 1.0-4.0), range 0.0-8.0
+Duration, all codable (unitless = months): n=32, median 2.1 mo (IQR 1.3-4.0), range 0.0-8.0
+Transient with no codable duration: 9 of 41
+
+=== COMPLICATIONS BY FIRST INTERVENTION TYPE ===
+(Excluded: 3 with no int_type recorded)
+           Complication   Clinical observation (N=5)              Antibiotics (N=191) Incomplete excision/biopsy (N=60)        Complete excision (N=116)  p (overall)                                                Test
+Medication side effects 1/5 (20.0%; 95% CI 0.5-71.6)     9/191 (4.7%; 95% CI 2.2-8.8)      3/60 (5.0%; 95% CI 1.0-13.9)     1/116 (0.9%; 95% CI 0.0-4.7)       0.0699 Chi-square (>20% expected <5; interpret cautiously)
+                Fistula  0/5 (0.0%; 95% CI 0.0-52.2)  27/191 (14.1%; 95% CI 9.5-19.9)      5/60 (8.3%; 95% CI 2.8-18.4)    8/116 (6.9%; 95% CI 3.0-13.1)       0.1686 Chi-square (>20% expected <5; interpret cautiously)
+Unsatisfactory scarring  0/5 (0.0%; 95% CI 0.0-52.2)   11/191 (5.8%; 95% CI 2.9-10.1)     8/60 (13.3%; 95% CI 5.9-24.6)     1/116 (0.9%; 95% CI 0.0-4.7)       0.0060 Chi-square (>20% expected <5; interpret cautiously)
+  Facial nerve weakness  0/5 (0.0%; 95% CI 0.0-52.2) 40/191 (20.9%; 95% CI 15.4-27.4)     9/60 (15.0%; 95% CI 7.1-26.6)   10/116 (8.6%; 95% CI 4.2-15.3)       0.0264 Chi-square (>20% expected <5; interpret cautiously)
+        Frey's syndrome  0/5 (0.0%; 95% CI 0.0-52.2)     4/191 (2.1%; 95% CI 0.6-5.3)      3/60 (5.0%; 95% CI 1.0-13.9)     0/116 (0.0%; 95% CI 0.0-3.1)       0.1370 Chi-square (>20% expected <5; interpret cautiously)
+       Any complication 1/5 (20.0%; 95% CI 0.5-71.6) 81/191 (42.4%; 95% CI 35.3-49.8)   23/60 (38.3%; 95% CI 26.1-51.8) 19/116 (16.4%; 95% CI 10.2-24.4)       0.0000 Chi-square (>20% expected <5; interpret cautiously)
+
+=== PAIRWISE FISHER vs COMPLETE EXCISION (Holm-adjusted within each complication) ===
+           Complication                                      Comparison  OR (Fisher)  p raw  p Holm
+Medication side effects       Clinical observation vs Complete excision        28.75 0.0813  0.2438
+Medication side effects                Antibiotics vs Complete excision         5.69 0.0960  0.2438
+Medication side effects Incomplete excision/biopsy vs Complete excision         6.05 0.1154  0.2438
+                Fistula       Clinical observation vs Complete excision         0.00 1.0000  1.0000
+                Fistula                Antibiotics vs Complete excision         2.22 0.0639  0.1916
+                Fistula Incomplete excision/biopsy vs Complete excision         1.23 0.7655  1.0000
+Unsatisfactory scarring       Clinical observation vs Complete excision         0.00 1.0000  1.0000
+Unsatisfactory scarring                Antibiotics vs Complete excision         7.03 0.0345  0.0689
+Unsatisfactory scarring Incomplete excision/biopsy vs Complete excision        17.69 0.0009  0.0026
+  Facial nerve weakness       Clinical observation vs Complete excision         0.00 1.0000  1.0000
+  Facial nerve weakness                Antibiotics vs Complete excision         2.81 0.0042  0.0125
+  Facial nerve weakness Incomplete excision/biopsy vs Complete excision         1.87 0.2087  0.4174
+        Frey's syndrome       Clinical observation vs Complete excision          NaN 1.0000  1.0000
+        Frey's syndrome                Antibiotics vs Complete excision          inf 0.3012  0.6023
+        Frey's syndrome Incomplete excision/biopsy vs Complete excision          inf 0.0383  0.1149
+       Any complication       Clinical observation vs Complete excision         1.28 1.0000  1.0000
+       Any complication                Antibiotics vs Complete excision         3.76 0.0000  0.0000
+       Any complication Incomplete excision/biopsy vs Complete excision         3.17 0.0025  0.0050
+
+=== FACIAL NERVE TYPE BY FIRST INTERVENTION ===
+type                        Not specified (blank)  Permanent  Transient
+first_int_lbl                                                          
+Antibiotics                                     1         10         29
+Complete excision                               1          3          6
+Incomplete excision/biopsy                      0          3          6
+
+=== TRANSIENT FN DURATION: NOT CODABLE INTO MONTHS (n=9 of 41) ===
+record_id                                                                                                                                                                                                 comp_fnd_trans  parse_note
+        5                                                                                                                                                                                                        (blank)       blank
+       18                                                                                                                                                                                                        (blank)       blank
+   6224-6 Undetermined if completely resolved, no future f/u appts; note says "she has some mild right marginal branch weakness, but does have some motion so I think the chances of recovery of function are excellent" not codable
+  6224-16                                                                                                                                                                                                        (blank)       blank
+  6224-72                                                                                                                                                                                                        (blank)       blank
+ 6224-108                                                                                             end date not documented, but has been improving since surgery. In 4/22 peds visit facial weakness is not mentioned not codable
+   6229-2                                                                                                                                                                                                   Not reported not codable
+  6591-12                                                                                                                                                                                                        unknown not codable
+  6591-27                                                                                                                                                                                                         unsure not codable
