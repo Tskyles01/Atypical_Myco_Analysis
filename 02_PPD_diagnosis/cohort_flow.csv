@@ -1,0 +1,10 @@
+﻿step,n
+All patients (patient-level rows),446
+"Excluded: ""None of the above"" inclusion criterion checked",4
+Patients analyzed,442
+Confirmed NTM (positive NTM culture criterion checked),68
+"  Confirmed, PPD positive",16
+"  Confirmed, PPD negative",17
+"  Confirmed, PPD not obtained",29
+"  Confirmed, PPD blank",6
+Not culture-confirmed (criterion unchecked; NOT proof of non-NTM),374

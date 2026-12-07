@@ -1,0 +1,5 @@
+﻿,QuantiFERON negative,QuantiFERON positive,population
+PPD negative,12,1,All analyzed patients
+PPD positive,21,1,All analyzed patients
+PPD negative,3,0,Confirmed NTM only
+PPD positive,7,1,Confirmed NTM only

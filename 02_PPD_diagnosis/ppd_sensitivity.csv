@@ -1,0 +1,2 @@
+﻿metric,numerator,denominator,estimate,ci_low,ci_high,method
+PPD sensitivity (confirmed NTM with positive or negative PPD),16,33,0.48484848484848486,0.3079634436047083,0.6645555216114442,Clopper-Pearson exact 95% CI

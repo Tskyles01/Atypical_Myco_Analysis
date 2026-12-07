@@ -1,0 +1,7 @@
+﻿intervention_type,n_instances,n_unique_patients,n_failure_yes,n_failure_no,n_blank,n_unrecognized,denominator_yes_or_no,pct_failure
+clinical observation,18,18,7,10,1,0,17,41.18
+abx,592,280,470,110,12,0,580,81.03
+incomplete excision (biopsy),203,155,134,60,9,0,194,69.07
+complete excision,371,344,42,225,104,0,267,15.73
+[blank],1,1,0,0,1,0,0,
+[unexpected],0,0,0,0,0,0,0,

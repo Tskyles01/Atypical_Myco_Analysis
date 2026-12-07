@@ -1,0 +1,35 @@
+Q1. Does PPD accurately diagnose NTM?
+========================================
+
+DEFINITIONS
+- Confirmed NTM = "Positive NTM Culture" inclusion criterion checked (inclusion_criteria___1).
+  Culture/PCR result text is not in this export, so no other confirmation source is available.
+- Excluded: "None of the above" inclusion criterion checked (inclusion_criteria___10).
+- PPD "not obtained" and blank are excluded from sensitivity; they are not treated as negative.
+
+COHORT FLOW
+  All patients (patient-level rows): 446
+  Excluded: "None of the above" inclusion criterion checked: 4
+  Patients analyzed: 442
+  Confirmed NTM (positive NTM culture criterion checked): 68
+    Confirmed, PPD positive: 16
+    Confirmed, PPD negative: 17
+    Confirmed, PPD not obtained: 29
+    Confirmed, PPD blank: 6
+  Not culture-confirmed (criterion unchecked; NOT proof of non-NTM): 374
+
+SENSITIVITY
+  16/33 = 48.5% (exact 95% CI 30.8% to 66.5%)
+
+SPECIFICITY / PPV / NPV
+  Specificity, PPV and NPV NOT estimated: this export has no culture or PCR result fields (biop_culture_results / biop_pcr_results are not exported). An unchecked "Positive NTM Culture" box does not establish a negative culture, so no non-NTM control group exists.
+
+PPD vs QUANTIFERON GOLD
+  All analyzed patients: n=35
+    % agreement 37.1; PPD neg/QFT pos=1; PPD pos/QFT neg=21; exact McNemar p=1.1e-05
+    Cohen kappa -0.024 (95% CI -0.285 to 0.237, normal approximation)
+  Confirmed NTM only: n=11
+    % agreement 36.4; PPD neg/QFT pos=0; PPD pos/QFT neg=7; exact McNemar p=0.0156
+    Cohen kappa 0.072 (95% CI -0.342 to 0.487, normal approximation)
+
+Exploratory/descriptive. Small paired counts: interpret kappa and McNemar cautiously.

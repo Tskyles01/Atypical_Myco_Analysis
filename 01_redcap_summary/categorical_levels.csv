@@ -1,0 +1,152 @@
+﻿instrument,field,field_label,unit_of_analysis,level,n,denominator_nonblank,pct_of_nonblank
+demographics,sex,Sex,patient,Female,250,445,56.18
+demographics,sex,Sex,patient,Male,195,445,43.82
+demographics,country,Country of residence,patient,United States of America (the),324,445,72.81
+demographics,country,Country of residence,patient,Canada,111,445,24.94
+demographics,country,Country of residence,patient,Belgium,10,445,2.25
+demographics,state,State of residence,patient,MN-Minnesota,188,323,58.2
+demographics,state,State of residence,patient,WI-Wisconsin,34,323,10.53
+demographics,state,State of residence,patient,IL-Illinois,33,323,10.22
+demographics,state,State of residence,patient,AZ-Arizona,32,323,9.91
+demographics,state,State of residence,patient,IA-Iowa,17,323,5.26
+demographics,state,State of residence,patient,ND-North Dakota,8,323,2.48
+demographics,state,State of residence,patient,SD-South Dakota,4,323,1.24
+demographics,state,State of residence,patient,IN-Indiana,2,323,0.62
+demographics,state,State of residence,patient,FL-Florida,1,323,0.31
+demographics,state,State of residence,patient,WY-Wyoming,1,323,0.31
+demographics,state,State of residence,patient,WA-Washington,1,323,0.31
+demographics,state,State of residence,patient,NV-Nevada,1,323,0.31
+demographics,state,State of residence,patient,CA-California,1,323,0.31
+demographics,demographics_complete,Complete?,patient,Incomplete,4,446,0.9
+demographics,demographics_complete,Complete?,patient,Unverified,0,446,0.0
+demographics,demographics_complete,Complete?,patient,Complete,442,446,99.1
+inclusion_criteria,inclusion_criteria_complete,Complete?,patient,Incomplete,145,446,32.51
+inclusion_criteria,inclusion_criteria_complete,Complete?,patient,Unverified,0,446,0.0
+inclusion_criteria,inclusion_criteria_complete,Complete?,patient,Complete,301,446,67.49
+medical_history_upon_original_presentation_to_any,phys,What specialist?,patient,Pediatrics/Family Medicine,143,422,33.89
+medical_history_upon_original_presentation_to_any,phys,What specialist?,patient,ENT,129,422,30.57
+medical_history_upon_original_presentation_to_any,phys,What specialist?,patient,Other,81,422,19.19
+medical_history_upon_original_presentation_to_any,phys,What specialist?,patient,EM/Urgent Care,57,422,13.51
+medical_history_upon_original_presentation_to_any,phys,What specialist?,patient,General surgery,11,422,2.61
+medical_history_upon_original_presentation_to_any,phys,What specialist?,patient,OMFS,1,422,0.24
+medical_history_upon_original_presentation_to_any,idpresent,Did subject present to ID?,patient,No,168,337,49.85
+medical_history_upon_original_presentation_to_any,idpresent,Did subject present to ID?,patient,Yes,169,337,50.15
+medical_history_upon_original_presentation_to_any,asa,ASA    Grade American Society of Anesthesiologists (ASA) Grading   1 A normal healthy patient   2 A patient with a mild systemic disease   3 A patient with a severe systemic disease that is not life-threatening   4 A patient with a severe systemic disease that is a constant threat to life   5 A moribund patient who is not expected to survive without the operation. The patient is not expected to survive beyond the next 24 hours without surgery   6 A brain-dead patient whose organs are being removed with the intention of transplanting them into another patient   ,patient,I,261,342,76.32
+medical_history_upon_original_presentation_to_any,asa,ASA    Grade American Society of Anesthesiologists (ASA) Grading   1 A normal healthy patient   2 A patient with a mild systemic disease   3 A patient with a severe systemic disease that is not life-threatening   4 A patient with a severe systemic disease that is a constant threat to life   5 A moribund patient who is not expected to survive without the operation. The patient is not expected to survive beyond the next 24 hours without surgery   6 A brain-dead patient whose organs are being removed with the intention of transplanting them into another patient   ,patient,II,67,342,19.59
+medical_history_upon_original_presentation_to_any,asa,ASA    Grade American Society of Anesthesiologists (ASA) Grading   1 A normal healthy patient   2 A patient with a mild systemic disease   3 A patient with a severe systemic disease that is not life-threatening   4 A patient with a severe systemic disease that is a constant threat to life   5 A moribund patient who is not expected to survive without the operation. The patient is not expected to survive beyond the next 24 hours without surgery   6 A brain-dead patient whose organs are being removed with the intention of transplanting them into another patient   ,patient,III,14,342,4.09
+medical_history_upon_original_presentation_to_any,medical_history_upon_original_presentation_to_any_complete,Complete?,patient,Incomplete,111,446,24.89
+medical_history_upon_original_presentation_to_any,medical_history_upon_original_presentation_to_any_complete,Complete?,patient,Unverified,0,446,0.0
+medical_history_upon_original_presentation_to_any,medical_history_upon_original_presentation_to_any_complete,Complete?,patient,Complete,335,446,75.11
+physical_exam,pe_phys,What specialty?,exam instance,ENT,714,1294,55.18
+physical_exam,pe_phys,What specialty?,exam instance,Pediatrics/Family Medicine,249,1294,19.24
+physical_exam,pe_phys,What specialty?,exam instance,ID,176,1294,13.6
+physical_exam,pe_phys,What specialty?,exam instance,EM/Urgent Care,90,1294,6.96
+physical_exam,pe_phys,What specialty?,exam instance,Other,65,1294,5.02
+physical_exam,pain,Pain,exam instance,No,968,1121,86.35
+physical_exam,pain,Pain,exam instance,Yes,153,1121,13.65
+physical_exam,comp_prev,Overall presentation compared to previous,exam instance,Same,446,1269,35.15
+physical_exam,comp_prev,Overall presentation compared to previous,exam instance,Worse,345,1269,27.19
+physical_exam,comp_prev,Overall presentation compared to previous,exam instance,First presentation,310,1269,24.43
+physical_exam,comp_prev,Overall presentation compared to previous,exam instance,Better,168,1269,13.24
+physical_exam,physical_exam_complete,Complete?,exam instance,Incomplete,121,1385,8.74
+physical_exam,physical_exam_complete,Complete?,exam instance,Unverified,1,1385,0.07
+physical_exam,physical_exam_complete,Complete?,exam instance,Complete,1263,1385,91.19
+lab_work_at_any_time,crp_elevate,Inflammatory markers (CRP) elevated,patient,No,80,132,60.61
+lab_work_at_any_time,crp_elevate,Inflammatory markers (CRP) elevated,patient,Yes,52,132,39.39
+lab_work_at_any_time,quant_gold,Quant gold,patient,positive (+),3,275,1.09
+lab_work_at_any_time,quant_gold,Quant gold,patient,negative (-),46,275,16.73
+lab_work_at_any_time,quant_gold,Quant gold,patient,not obtained,226,275,82.18
+lab_work_at_any_time,ppd,PPD,patient,positive (+),65,296,21.96
+lab_work_at_any_time,ppd,PPD,patient,negative (-),83,296,28.04
+lab_work_at_any_time,ppd,PPD,patient,not obtained,148,296,50.0
+lab_work_at_any_time,lab_work_at_any_time_complete,Complete?,patient,Incomplete,144,446,32.29
+lab_work_at_any_time,lab_work_at_any_time_complete,Complete?,patient,Unverified,0,446,0.0
+lab_work_at_any_time,lab_work_at_any_time_complete,Complete?,patient,Complete,302,446,67.71
+serology_workup,serology_workup_complete,Complete?,patient,Incomplete,139,446,31.17
+serology_workup,serology_workup_complete,Complete?,patient,Unverified,1,446,0.22
+serology_workup,serology_workup_complete,Complete?,patient,Complete,306,446,68.61
+imaging,im_type,Type,imaging instance,US,466,989,47.12
+imaging,im_type,Type,imaging instance,CT,305,989,30.84
+imaging,im_type,Type,imaging instance,MRI,69,989,6.98
+imaging,im_type,Type,imaging instance,CXR,149,989,15.07
+imaging,im_cxr_nod,"On CXR, were there pulmonary nodules",imaging instance,No,138,147,93.88
+imaging,im_cxr_nod,"On CXR, were there pulmonary nodules",imaging instance,Yes,9,147,6.12
+imaging,imaging_complete,Complete?,imaging instance,Incomplete,111,995,11.16
+imaging,imaging_complete,Complete?,imaging instance,Unverified,3,995,0.3
+imaging,imaging_complete,Complete?,imaging instance,Complete,881,995,88.54
+noted_genetic_polymorphisms,genpoly,Was it done (check miscellaneous tab under labs),patient,No,306,322,95.03
+noted_genetic_polymorphisms,genpoly,Was it done (check miscellaneous tab under labs),patient,Yes,16,322,4.97
+noted_genetic_polymorphisms,genpoly_abnorm,Was it abnormal,patient,No,8,16,50.0
+noted_genetic_polymorphisms,genpoly_abnorm,Was it abnormal,patient,Yes,8,16,50.0
+noted_genetic_polymorphisms,noted_genetic_polymorphisms_complete,Complete?,patient,Incomplete,123,446,27.58
+noted_genetic_polymorphisms,noted_genetic_polymorphisms_complete,Complete?,patient,Unverified,0,446,0.0
+noted_genetic_polymorphisms,noted_genetic_polymorphisms_complete,Complete?,patient,Complete,323,446,72.42
+consultations_to_other_specialties,consultations_to_other_specialties_complete,Complete?,patient,Incomplete,123,446,27.58
+consultations_to_other_specialties,consultations_to_other_specialties_complete,Complete?,patient,Unverified,0,446,0.0
+consultations_to_other_specialties,consultations_to_other_specialties_complete,Complete?,patient,Complete,323,446,72.42
+interventionsmanagement,int_type,Type of intervention,intervention instance,clinical observation,18,1184,1.52
+interventionsmanagement,int_type,Type of intervention,intervention instance,abx,592,1184,50.0
+interventionsmanagement,int_type,Type of intervention,intervention instance,incomplete excision (biopsy),203,1184,17.15
+interventionsmanagement,int_type,Type of intervention,intervention instance,complete excision,371,1184,31.33
+interventionsmanagement,int_abx_complete,Administered to completion?,intervention instance,No,65,541,12.01
+interventionsmanagement,int_abx_complete,Administered to completion?,intervention instance,Yes,476,541,87.99
+interventionsmanagement,preop_ab,Preoperative abx use,intervention instance,No,248,391,63.43
+interventionsmanagement,preop_ab,Preoperative abx use,intervention instance,Yes,143,391,36.57
+interventionsmanagement,postop_ab,Postoperative antibiotics (immediate postop period),intervention instance,No,139,397,35.01
+interventionsmanagement,postop_ab,Postoperative antibiotics (immediate postop period),intervention instance,Yes,258,397,64.99
+interventionsmanagement,exc_skin,Did involved skin need to be removed?,intervention instance,No,246,407,60.44
+interventionsmanagement,exc_skin,Did involved skin need to be removed?,intervention instance,Yes,161,407,39.56
+interventionsmanagement,int_inexc_type,Type of incomplete excision or biopsy,intervention instance,I&D,61,193,31.61
+interventionsmanagement,int_inexc_type,Type of incomplete excision or biopsy,intervention instance,FNA,51,193,26.42
+interventionsmanagement,int_inexc_type,Type of incomplete excision or biopsy,intervention instance,excisional biopsy,27,193,13.99
+interventionsmanagement,int_inexc_type,Type of incomplete excision or biopsy,intervention instance,incision and curettage,23,193,11.92
+interventionsmanagement,int_inexc_type,Type of incomplete excision or biopsy,intervention instance,selective neck dissection,14,193,7.25
+interventionsmanagement,int_inexc_type,Type of incomplete excision or biopsy,intervention instance,incisional biopsy,12,193,6.22
+interventionsmanagement,int_inexc_type,Type of incomplete excision or biopsy,intervention instance,core needle,5,193,2.59
+interventionsmanagement,int_inexc_type_specialty,Who did procedure (specialty),intervention instance,ENT,422,476,88.66
+interventionsmanagement,int_inexc_type_specialty,Who did procedure (specialty),intervention instance,Radiology,21,476,4.41
+interventionsmanagement,int_inexc_type_specialty,Who did procedure (specialty),intervention instance,Other,19,476,3.99
+interventionsmanagement,int_inexc_type_specialty,Who did procedure (specialty),intervention instance,Gen Surg,8,476,1.68
+interventionsmanagement,int_inexc_type_specialty,Who did procedure (specialty),intervention instance,Facial Plastics,3,476,0.63
+interventionsmanagement,int_inexc_type_specialty,Who did procedure (specialty),intervention instance,OMFS,2,476,0.42
+interventionsmanagement,int_inexc_type_specialty,Who did procedure (specialty),intervention instance,Medicine/ID,1,476,0.21
+interventionsmanagement,int_comexc_fnm,Facial nerve monitoring?,intervention instance,No,102,251,40.64
+interventionsmanagement,int_comexc_fnm,Facial nerve monitoring?,intervention instance,Yes,149,251,59.36
+interventionsmanagement,int_comexc_dfg,Dermal fat graft?,intervention instance,No,234,236,99.15
+interventionsmanagement,int_comexc_dfg,Dermal fat graft?,intervention instance,Yes,2,236,0.85
+interventionsmanagement,int_comexc_stp,Superficial vs total parotid,intervention instance,N/A,170,235,72.34
+interventionsmanagement,int_comexc_stp,Superficial vs total parotid,intervention instance,Superficial,59,235,25.11
+interventionsmanagement,int_comexc_stp,Superficial vs total parotid,intervention instance,Total parotid,6,235,2.55
+interventionsmanagement,int_comexc_subglremove,"If level 1b done, was submandibular gland also removed?",intervention instance,No,93,199,46.73
+interventionsmanagement,int_comexc_subglremove,"If level 1b done, was submandibular gland also removed?",intervention instance,N/A,89,199,44.72
+interventionsmanagement,int_comexc_subglremove,"If level 1b done, was submandibular gland also removed?",intervention instance,Yes,17,199,8.54
+interventionsmanagement,biop_culture,Was a culture done,intervention instance,No,48,445,10.79
+interventionsmanagement,biop_culture,Was a culture done,intervention instance,Yes,397,445,89.21
+interventionsmanagement,biop_mbculture,Was a mycobacterial culture done,intervention instance,No,48,383,12.53
+interventionsmanagement,biop_mbculture,Was a mycobacterial culture done,intervention instance,Yes,335,383,87.47
+interventionsmanagement,biop_pcr,Was PCR (broad range) done,intervention instance,No,353,427,82.67
+interventionsmanagement,biop_pcr,Was PCR (broad range) done,intervention instance,Yes,74,427,17.33
+interventionsmanagement,txfail,Treatment failure,intervention instance,No,405,1058,38.28
+interventionsmanagement,txfail,Treatment failure,intervention instance,Yes,653,1058,61.72
+interventionsmanagement,txfail_done,What was done with failure,intervention instance,watchful waiting,42,643,6.53
+interventionsmanagement,txfail_done,What was done with failure,intervention instance,new intervention,601,643,93.47
+interventionsmanagement,interventionsmanagement_complete,Complete?,intervention instance,Incomplete,148,1185,12.49
+interventionsmanagement,interventionsmanagement_complete,Complete?,intervention instance,Unverified,2,1185,0.17
+interventionsmanagement,interventionsmanagement_complete,Complete?,intervention instance,Complete,1035,1185,87.34
+at_date_of_last_followup,followup,Has patient had follow-up appointment since treatment?,patient,No,35,412,8.5
+at_date_of_last_followup,followup,Has patient had follow-up appointment since treatment?,patient,Yes,377,412,91.5
+at_date_of_last_followup,fu_phys,What specialty?,patient,ENT,311,369,84.28
+at_date_of_last_followup,fu_phys,What specialty?,patient,ID,42,369,11.38
+at_date_of_last_followup,fu_phys,What specialty?,patient,Pediatrics/FM,9,369,2.44
+at_date_of_last_followup,fu_phys,What specialty?,patient,Other,6,369,1.63
+at_date_of_last_followup,fu_phys,What specialty?,patient,OMFS,1,369,0.27
+at_date_of_last_followup,comp_fnd,"If facial nerve weakness, specify",patient,permanent,16,57,28.07
+at_date_of_last_followup,comp_fnd,"If facial nerve weakness, specify",patient,transient,41,57,71.93
+at_date_of_last_followup,persistent_disease,Evidence of persistent/recurrent disease,patient,No,290,316,91.77
+at_date_of_last_followup,persistent_disease,Evidence of persistent/recurrent disease,patient,Yes,26,316,8.23
+at_date_of_last_followup,recurrence_symptoms,What symptoms?,patient,Persistant lymphadenopathy,12,18,66.67
+at_date_of_last_followup,recurrence_symptoms,What symptoms?,patient,Other,4,18,22.22
+at_date_of_last_followup,recurrence_symptoms,What symptoms?,patient,Persistant fistula,2,18,11.11
+at_date_of_last_followup,at_date_of_last_followup_complete,Complete?,patient,Incomplete,105,446,23.54
+at_date_of_last_followup,at_date_of_last_followup_complete,Complete?,patient,Unverified,1,446,0.22
+at_date_of_last_followup,at_date_of_last_followup_complete,Complete?,patient,Complete,340,446,76.23

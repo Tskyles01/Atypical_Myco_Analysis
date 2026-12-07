@@ -361,7 +361,7 @@ def run(source,out):
 def main():
     parser=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('xlsx',type=Path,nargs='?',help='Optional explicit path to the exact export')
-    parser.add_argument('--out-dir',type=Path,help='Defaults to ntm_summary next to the workbook')
+    parser.add_argument('--out-dir',type=Path,help='Defaults to 01_redcap_summary next to the workbook')
     args=parser.parse_args()
     if args.xlsx is None:
         matches=sorted(p for p in DEFAULT_DIR.glob(PATTERN) if p.is_file() and not p.name.startswith('~$'))
@@ -371,96 +371,9 @@ def main():
     else:
         source=args.xlsx.expanduser()
     if not source.is_file(): parser.error(f'Workbook not found: {source}')
-    run(source,args.out_dir.expanduser() if args.out_dir else source.parent/'ntm_summary')
+    run(source,args.out_dir.expanduser() if args.out_dir else source.parent/'01_redcap_summary')
 
 if __name__=='__main__': main()
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -611,5 +524,5 @@ def plot_summaries(summary_dir):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('summary_dir',type=Path,nargs='?',default=Path('ntm_summary'))
+    parser.add_argument('summary_dir',type=Path,nargs='?',default=Path('01_redcap_summary'))
     plot_summaries(parser.parse_args().summary_dir)
