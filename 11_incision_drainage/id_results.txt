@@ -1,0 +1,71 @@
+Records (non-repeating rows): 446
+Excluded 'None of the above' only: 4
+
+Incomplete-excision (int_type=3) instances by type:
+label
+I&D                                        60
+FNA                                        51
+Excisional biopsy                          27
+Incision & curettage                       23
+Selective neck dissection                  14
+Incisional biopsy                          12
+Incomplete excision (type not recorded)    10
+Core needle biopsy                          5
+
+================================================================================
+I&D EFFECTIVENESS (index = first I&D)
+================================================================================
+                                                Step   n
+                                   Eligible patients 442
+Patients with >=1 I&D (int_type=3, int_inexc_type=1)  56
+                       ...with followup = 1 (cohort)  53
+               Excluded: txfail missing on index I&D   2
+                                          Analyzable  51
+                                Patients with >1 I&D   3
+                Index I&D was the first intervention  18
+
+Outcomes after I&D (exact Clopper-Pearson 95% CI):
+                                                       Outcome  Total  Evaluable  Event n    %  95% CI low  95% CI high                   n (%; 95% CI)  Not evaluable
+                     Cure (txfail=0 AND no persistent disease)     51         51       11 21.6        11.3         35.3 11/51 (21.6%; 95% CI 11.3-35.3)              0
+                          Index I&D not failed (txfail=0 only)     51         51       11 21.6        11.3         35.3 11/51 (21.6%; 95% CI 11.3-35.3)              0
+                               Re-intervention (txfail_done=2)     51         51       39 76.5        62.5         87.2 39/51 (76.5%; 95% CI 62.5-87.2)              0
+Supplemental: any later intervention recorded (abx or surgery)     51         51       45 88.2        76.1         95.6 45/51 (88.2%; 95% CI 76.1-95.6)              0
+                         Supplemental: later complete excision     51         51       30 58.8        44.2         72.4 30/51 (58.8%; 95% CI 44.2-72.4)              0
+                                            Fistula (comp___2)     51         51        7 13.7         5.7         26.3   7/51 (13.7%; 95% CI 5.7-26.3)              0
+Failed I&D with txfail_done blank (re-intervention not evaluable): 0
+Fistula: patient-level comp___2, any time during treatment; I&D creates a drainage tract, so this cannot be attributed to the I&D alone.
+
+What was done after failed I&D (txfail_done)  n
+                            New intervention 39
+                            Watchful waiting  1
+
+Next recorded intervention after failed I&D  n
+                                Antibiotics 20
+                          Complete excision 14
+                          Excisional biopsy  2
+                                        I&D  1
+           No further intervention recorded  1
+                  Selective neck dissection  1
+                                        FNA  1
+
+================================================================================
+INSTANCE LEVEL: every I&D instance
+================================================================================
+                                           Outcome  Patients  Total  Evaluable  Event n    %  95% CI low  95% CI high                   n (%; 95% CI)  Not evaluable
+          All I&D instances: not failed (txfail=0)        56     60         58       11 19.0         9.9         31.4  11/58 (19.0%; 95% CI 9.9-31.4)              2
+All I&D instances: re-intervention (txfail_done=2)        56     60         58       45 77.6        64.7         87.5 45/58 (77.6%; 95% CI 64.7-87.5)              2
+                               1st I&D: not failed        56     56         54       11 20.4        10.6         33.5 11/54 (20.4%; 95% CI 10.6-33.5)              2
+                     Repeat I&D (2nd+): not failed         3      4          4        0  0.0         0.0         60.2     0/4 (0.0%; 95% CI 0.0-60.2)              0
+
+================================================================================
+COMPARISON WITH COMPLETE EXCISION
+================================================================================
+Primary: I&D analyzable n=51 vs complete excision (no I&D ever) analyzable n=192 (CE patients with no I&D: 310; followup=1: 265)
+Sensitivity (first surgery): I&D first n=43 vs complete excision first n=156; first surgery was another incomplete-excision type (excluded): 101
+                          Comparison                                   Outcome                             I&D                 Complete excision  I&D %  CE %  OR (I&D vs CE)  95% CI low  95% CI high  Haldane correction  Fisher p
+         Primary: I&D vs CE (no I&D) Cure (txfail=0 AND no persistent disease) 11/51 (21.6%; 95% CI 11.3-35.3) 162/192 (84.4%; 95% CI 78.5-89.2)   21.6  84.4           0.051       0.024        0.110               False    0.0000
+         Primary: I&D vs CE (no I&D)           Re-intervention (txfail_done=2) 39/51 (76.5%; 95% CI 62.5-87.2)    16/192 (8.3%; 95% CI 4.8-13.2)   76.5   8.3          35.750      15.667       81.574               False    0.0000
+         Primary: I&D vs CE (no I&D)                        Fistula (comp___2)   7/51 (13.7%; 95% CI 5.7-26.3)  29/192 (15.1%; 95% CI 10.4-21.0)   13.7  15.1           0.894       0.367        2.178               False    1.0000
+Sensitivity: first surgery I&D vs CE Cure (txfail=0 AND no persistent disease)  9/43 (20.9%; 95% CI 10.0-36.0) 134/156 (85.9%; 95% CI 79.4-90.9)   20.9  85.9           0.043       0.018        0.103               False    0.0000
+Sensitivity: first surgery I&D vs CE           Re-intervention (txfail_done=2) 33/43 (76.7%; 95% CI 61.4-88.2)    14/156 (9.0%; 95% CI 5.0-14.6)   76.7   9.0          33.471      13.669       81.962               False    0.0000
+Sensitivity: first surgery I&D vs CE                        Fistula (comp___2)   6/43 (14.0%; 95% CI 5.3-27.9)   20/156 (12.8%; 95% CI 8.0-19.1)   14.0  12.8           1.103       0.413        2.944               False    0.8024

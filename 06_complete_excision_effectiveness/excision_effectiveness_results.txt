@@ -1,0 +1,66 @@
+Records (non-repeating rows): 446
+Excluded 'None of the above' only: 4
+
+=== COHORT ===
+                                                     Step   n
+                                        Eligible patients 442
+                   Had >=1 complete excision (int_type=4) 344
+                    ...and followup = 1 (analysis cohort) 298
+         Excluded: txfail missing on excision instance(s)  73
+  Excluded: txfail present but persistent_disease missing   0
+                         Analyzable for success (primary) 225
+Patients with >1 complete-excision instance: 21
+Note: patients with txfail=1 are counted as failures even if persistent_disease is blank.
+
+=== TREATMENT SUCCESS AFTER COMPLETE EXCISION (exact Clopper-Pearson 95% CI) ===
+                               Definition  Success n  N analyzable  % success  95% CI low  95% CI high                     n (%; 95% CI)  Not analyzable
+ Primary: all complete-excision instances        185           225       82.2        76.6         87.0 185/225 (82.2%; 95% CI 76.6-87.0)              73
+Sensitivity: first complete excision only        185           225       82.2        76.6         87.0 185/225 (82.2%; 95% CI 76.6-87.0)              73
+
+Reasons for non-success (primary):
+                     Reason  n
+            txfail = 1 only 24
+persistent_disease = 1 only  9
+                       Both  7
+
+=== DURATION OF DISEASE (time_res: presentation -> last known disease identification, months) ===
+                                  Group                                             Summary
+           Analysis cohort (followup=1) n=229, median 3.0 mo (IQR 1.8-6.2), range 0.2-111.0
+                 Analyzable for success n=214, median 3.0 mo (IQR 1.8-6.9), range 0.2-111.0
+                                Success  n=184, median 2.8 mo (IQR 1.7-5.0), range 0.2-59.0
+                            Not success n=30, median 9.8 mo (IQR 4.9-19.5), range 0.6-111.0
+Success vs not success (Mann-Whitney U)                                            p=0.0000
+time_res blank in analysis cohort: 69 of 298
+
+=== COMPLICATIONS IN COMPLETE-EXCISION COHORT (followup=1) ===
+Note: comp___* recorded at last follow-up, any time during treatment; not attributable to the excision itself.
+           Complication   n   N    %  95% CI low  95% CI high                     n (%; 95% CI)
+Medication side effects   9 298  3.0         1.4          5.7      9/298 (3.0%; 95% CI 1.4-5.7)
+                Fistula  34 298 11.4         8.0         15.6   34/298 (11.4%; 95% CI 8.0-15.6)
+Unsatisfactory scarring  13 298  4.4         2.3          7.3     13/298 (4.4%; 95% CI 2.3-7.3)
+  Facial nerve weakness  53 298 17.8        13.6         22.6  53/298 (17.8%; 95% CI 13.6-22.6)
+        Frey's syndrome   7 298  2.3         0.9          4.8      7/298 (2.3%; 95% CI 0.9-4.8)
+       Any complication 102 298 34.2        28.9         39.9 102/298 (34.2%; 95% CI 28.9-39.9)
+
+Facial nerve weakness type:
+comp_fnd
+Transient        36
+Permanent        15
+Not specified     2
+
+Complications by treatment success:
+           Complication                  Success (N=185)              Not success (N=40)  p (Fisher)
+Medication side effects     9/185 (4.9%; 95% CI 2.2-9.0)     0/40 (0.0%; 95% CI 0.0-8.8)      0.3674
+                Fistula  25/185 (13.5%; 95% CI 8.9-19.3)  9/40 (22.5%; 95% CI 10.8-38.5)      0.1515
+Unsatisfactory scarring    10/185 (5.4%; 95% CI 2.6-9.7)    3/40 (7.5%; 95% CI 1.6-20.4)      0.7066
+  Facial nerve weakness 43/185 (23.2%; 95% CI 17.4-30.0) 10/40 (25.0%; 95% CI 12.7-41.2)      0.8381
+        Frey's syndrome     6/185 (3.2%; 95% CI 1.2-6.9)    1/40 (2.5%; 95% CI 0.1-13.2)      1.0000
+       Any complication 81/185 (43.8%; 95% CI 36.5-51.3) 21/40 (52.5%; 95% CI 36.1-68.5)      0.3817
+
+=== COMPLETE EXCISION ONLY VS ADDITIONAL TREATMENT ===
+                      Treatment group  Success n   N  Success (%)  95% CI low  95% CI high                     n (%; 95% CI)
+               Complete excision only         17  19    89.473684   66.862334    98.698784   17/19 (89.5%; 95% CI 66.9-98.7)
+Complete excision + another treatment        168 206    81.553398   75.571427    86.603006 168/206 (81.6%; 95% CI 75.6-86.6)
+
+Fisher's exact p-value: 0.5386056310787775
+Odds ratio: 1.9226190476190477

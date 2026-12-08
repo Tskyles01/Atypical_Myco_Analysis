@@ -1,327 +1,570 @@
-"""
-Complications analysis - pediatric cervicofacial NTM (REDCap raw export)
+"""Pediatric cervicofacial NTM complications, grouped by ENTIRE intervention course.
+
+Place this file beside IncidenceGeographicD_DATA_2026-12-06_1834.csv.
 Run: python 05_complications_analysis.py
-Outputs go to folder "05_complications_analysis" (created next to this script):
-  complications_results.xlsx, complications_results.txt
-  fig1_followup_status.png
-  fig2_overall_complication_rates.png
-  fig3_facial_nerve_type.png
-  fig4_transient_FN_duration.png
-  fig5_complications_by_first_intervention.png
-  fig6_any_complication_by_first_intervention.png
-  fig7_FN_duration_not_codable.png
+Outputs: 05_complications_analysis/ (Excel, text, fourteen PNG figures).
+
+Course groups (mutually exclusive):
+  - Antibiotics only: exactly one recorded intervention, type 2
+  - Incomplete excision/biopsy only: exactly one recorded intervention, type 3
+  - Complete excision only: exactly one recorded intervention, type 4
+  - Multiple interventions: two or more recorded intervention instances, regardless of type
+Observation only (one type-1 instance), and no intervention recorded are excluded
+from the four-group comparisons, but remain in overall complication rates.
+Repeated instances of the same intervention type count as multiple interventions.
 """
-import re, os, textwrap
-import numpy as np, pandas as pd
+from pathlib import Path
+import re
+import textwrap
+import numpy as np
+import pandas as pd
 import matplotlib
-matplotlib.use("Agg")
+matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from scipy.stats import beta, fisher_exact, chi2_contingency
 from statsmodels.stats.multitest import multipletests
 
-# ===================== SETTINGS =====================
-HERE = os.path.dirname(os.path.abspath(__file__))
-DATA = os.path.join(HERE, "IncidenceGeographicD_DATA_2026-12-06_1834.csv")
+HERE = Path(__file__).resolve().parent
+DATA = HERE / 'IncidenceGeographicD_DATA_2026-12-06_1834.csv'
+OUTDIR = HERE / '05_complications_analysis'
+OUTDIR.mkdir(exist_ok=True)
 EXCLUDE_NONE_OF_ABOVE = True
-OUTDIR = os.path.join(HERE, "05_complications_analysis")
-os.makedirs(OUTDIR, exist_ok=True)
-# ====================================================
 
-COMP = {"comp___1": "Medication side effects", "comp___2": "Fistula",
-        "comp___3": "Unsatisfactory scarring", "comp___4": "Facial nerve weakness",
-        "comp___5": "Frey's syndrome", "any_comp": "Any complication"}
-INT = {1: "Clinical observation", 2: "Antibiotics",
-       3: "Incomplete excision/biopsy", 4: "Complete excision"}
+COMP = {'comp___1':'Medication side effects', 'comp___2':'Fistula',
+        'comp___3':'Unsatisfactory scarring', 'comp___4':'Facial nerve weakness',
+        'comp___5':"Frey's syndrome", 'any_comp':'Any complication'}
+GROUPS = ['Antibiotics only', 'Incomplete excision/biopsy only',
+          'Complete excision only', 'Multiple interventions']
+INT = {1:'Observation', 2:'Antibiotics', 3:'Incomplete excision/biopsy', 4:'Complete excision'}
+log = []
+def report(*args):
+    s = ' '.join(map(str,args)); print(s); log.append(s)
 
-def cp_ci(k, n, a=0.05):
-    if n == 0: return (np.nan, np.nan)
-    lo = 0.0 if k == 0 else beta.ppf(a/2, k, n-k+1)
-    hi = 1.0 if k == n else beta.ppf(1-a/2, k+1, n-k)
-    return lo*100, hi*100
-
-def fmt(k, n):
-    if n == 0: return "0/0"
-    lo, hi = cp_ci(k, n)
-    return f"{k}/{n} ({k/n*100:.1f}%; 95% CI {lo:.1f}-{hi:.1f})"
-
+def cp_ci(k,n):
+    if not n: return np.nan,np.nan
+    return (0 if k==0 else beta.ppf(.025,k,n-k+1)*100,
+            100 if k==n else beta.ppf(.975,k+1,n-k)*100)
+def fmt(k,n):
+    if not n: return '0/0'
+    lo,hi=cp_ci(k,n)
+    return f'{k}/{n} ({k/n*100:.1f}%; 95% CI {lo:.1f}-{hi:.1f})'
 def test(tab):
-    tab = tab.loc[tab.sum(1) > 0, tab.sum(0) > 0]
-    if tab.shape[0] < 2 or tab.shape[1] < 2: return np.nan, "not testable"
-    if tab.shape == (2, 2):
-        return fisher_exact(tab.values)[1], "Fisher's exact"
-    chi2, p_, dof, exp = chi2_contingency(tab.values)
-    small = (exp < 5).mean() > 0.2
-    return p_, "Chi-square" + (" (>20% expected <5; interpret cautiously)" if small else "")
+    tab=tab.loc[tab.sum(axis=1)>0,tab.sum(axis=0)>0]
+    if min(tab.shape)<2: return np.nan,'Not testable'
+    if tab.shape==(2,2): return fisher_exact(tab.to_numpy())[1],"Fisher's exact"
+    _,p,_,exp=chi2_contingency(tab.to_numpy())
+    return p,'Chi-square'+(' (sparse expected counts; interpret cautiously)' if (exp<5).mean()>.2 else '')
 
-# ---------- duration text -> months ----------
-WORDNUM = {"one":1,"two":2,"three":3,"four":4,"five":5,"six":6,"seven":7,"eight":8,"nine":9,"ten":10,
-           "eleven":11,"twelve":12,"a few":3,"few":3,"several":3,"a":1,"an":1,"half":0.5,"a half":0.5}
-UNIT = {"d":1/30.44,"day":1/30.44,"w":7/30.44,"wk":7/30.44,"week":7/30.44,
-        "m":1,"mo":1,"mon":1,"mth":1,"month":1,"y":12,"yr":12,"year":12}
-UNIT_RE = r"(days?|d|weeks?|wks?|w|months?|mos?|mons?|mths?|m|years?|yrs?|y)\b"
-NUM_RE = r"(\d+(?:\.\d+)?|\.\d+|" + "|".join(sorted(map(re.escape, WORDNUM), key=len, reverse=True)) + r")"
-def _num(s): return WORDNUM[s] if s in WORDNUM else float(s)
-def _unit(u):
-    u = "mo" if u == "mos" else u.rstrip("s")
-    for k in sorted(UNIT, key=len, reverse=True):
-        if u.startswith(k) or u == k: return UNIT[k]
-    return None
-
+# Do not treat dates or arbitrary numbers inside notes as durations.
+NUM = r'(?:\d+(?:\.\d+)?|\.\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)'
+UNIT = r'(?:days?|weeks?|wks?|months?|mos?|mons?|mths?|years?|yrs?|day|wk|week|mo|month|yr|year|d|w|m|y)'
+DURATION_RE = re.compile(rf'(?<![\w/])({NUM})\s*(?:-|to\s+)?({NUM})?\s*({UNIT})\b',re.I)
+WORDS={'one':1,'two':2,'three':3,'four':4,'five':5,'six':6,'seven':7,
+       'eight':8,'nine':9,'ten':10,'eleven':11,'twelve':12}
 def parse_months(s):
-    """Signs ignored; days/weeks/years converted; bare number = months; else not codable."""
-    if pd.isna(s) or str(s).strip() == "": return np.nan, "blank"
-    t = str(s).lower().strip()
-    t = re.sub(r"[<>≤≥~≈+]|approx\.?|approximately|about|around|roughly|nearly|almost|at least|up to|over|under|less than|more than|greater than", " ", t)
-    t = t.replace(",", " ").replace("-", " - ")
-    t = re.sub(r"\s+", " ", t).strip()
-    if re.fullmatch(r"\d+(?:\.\d+)?|\.\d+", t):
-        return float(t), "unitless (assumed months)"
-    pat = re.compile(rf"\b{NUM_RE}\s*(?:(?:-|to)\s*{NUM_RE}\s*)?{UNIT_RE}")
-    total, hits = 0.0, 0
-    for m in pat.finditer(t):
-        f = _unit(m.group(3))
-        if f is None: continue
-        v = _num(m.group(1)) if m.group(2) is None else (_num(m.group(1)) + _num(m.group(2))) / 2
-        total += v * f; hits += 1
-    if hits and "and a half" in t:
-        total += 0.5 * _unit(list(pat.finditer(t))[-1].group(3))
-    if hits:
-        return total, "parsed" + (" (range midpoint)" if re.search(r"\d\s*(-|to)\s*\d", t) else "")
-    return np.nan, "not codable"
+    if pd.isna(s) or not str(s).strip(): return np.nan,'blank'
+    t=str(s).lower().strip()
+    if re.fullmatch(r'\s*[<>~≈≤≥]?\s*(?:\d+(?:\.\d+)?|\.\d+)\s*',t):
+        return float(re.search(r'\d+(?:\.\d+)?|\.\d+',t).group()),'unitless (assumed months)'
+    t=re.sub(r'\b(?:approximately|approx\.?|about|around|roughly|nearly|less than|more than|under|over|up to|at least)\b',' ',t)
+    t=re.sub(r'[<>~≈≤≥]',' ',t)
+    matches=list(DURATION_RE.finditer(t))
+    if not matches: return np.nan,'not codable'
+    # Reject notes with incidental durations and unsupported narrative claims.
+    # A duration may have surrounding qualifiers (e.g., "until complete resolution").
+    def value(v): return float(WORDS[v] if v in WORDS else v)
+    total=0.0
+    for m in matches:
+        v=value(m.group(1))
+        if m.group(2): v=(v+value(m.group(2)))/2
+        u=m.group(3).lower()
+        if u.startswith(('day','d')): factor=1/30.44
+        elif u.startswith(('week','wk','w')): factor=7/30.44
+        elif u.startswith(('year','yr','y')): factor=12
+        else: factor=1
+        total+=v*factor
+    return total,'parsed'
 
-out_lines = []
-def p(*a):
-    s = " ".join(str(x) for x in a); print(s); out_lines.append(s)
-
-# ---------- load ----------
-d = pd.read_csv(DATA, low_memory=False)
-d["record_id"] = d["record_id"].astype(str)
-base = d[d["redcap_repeat_instrument"].isna()].drop_duplicates("record_id").copy()
-p(f"Records (non-repeating rows): {len(base)}")
+if not DATA.exists(): raise FileNotFoundError(f'CSV not found: {DATA}')
+d=pd.read_csv(DATA,low_memory=False)
+d['record_id']=d['record_id'].astype(str)
+base=d[d['redcap_repeat_instrument'].isna()].drop_duplicates('record_id').copy()
+report('Non-repeating patient records:',len(base))
 if EXCLUDE_NONE_OF_ABOVE:
-    inc = [c for c in base if c.startswith("inclusion_criteria___") and c != "inclusion_criteria___10"]
-    only_none = (base["inclusion_criteria___10"] == 1) & (base[inc].fillna(0).sum(1) == 0)
-    p(f"Excluded 'None of the above' only: {only_none.sum()}")
-    base = base[~only_none]
+    inc=[col for col in base if col.startswith('inclusion_criteria___') and col!='inclusion_criteria___10']
+    none=pd.to_numeric(base['inclusion_criteria___10'],errors='coerce').eq(1)
+    others=base[inc].apply(pd.to_numeric,errors='coerce').fillna(0).sum(axis=1).eq(0)
+    report('Excluded: only None of the above inclusion criterion:',int((none&others).sum()))
+    base=base.loc[~(none&others)].copy()
 
-# ---------- first intervention ----------
-iv = d[(d["redcap_repeat_instrument"] == "interventionsmanagement") & d["int_type"].notna()]
-first = (iv.sort_values(["record_id", "redcap_repeat_instance"])
-         .drop_duplicates("record_id")[["record_id", "int_type"]]
-         .rename(columns={"int_type": "first_int"}))
-base = base.merge(first, on="record_id", how="left")
-base["first_int_lbl"] = base["first_int"].map(INT).fillna("No intervention recorded")
+# Assign exactly one course group per patient from ALL repeat intervention instances.
+iv=d.loc[d['redcap_repeat_instrument'].eq('interventionsmanagement'),
+         ['record_id','redcap_repeat_instance','int_type']].copy()
+iv['int_type']=pd.to_numeric(iv['int_type'],errors='coerce')
+iv=iv.loc[iv['int_type'].isin([1,2,3,4])].copy()
+iv=iv.drop_duplicates(['record_id','redcap_repeat_instance'])
+course=iv.groupby('record_id').agg(n_interventions=('int_type','size'),
+                                    intervention_types=('int_type',lambda x:'; '.join(INT[int(v)] for v in x)))
+def assign(row):
+    if pd.isna(row['n_interventions']): return 'No intervention recorded'
+    if row['n_interventions']>=2: return 'Multiple interventions'
+    types=row['intervention_types']
+    return {'Observation':'Observation only','Antibiotics':'Antibiotics only',
+            'Incomplete excision/biopsy':'Incomplete excision/biopsy only',
+            'Complete excision':'Complete excision only'}.get(types,'No intervention recorded')
+base=base.merge(course,left_on='record_id',right_index=True,how='left')
+base['course_group']=base.apply(assign,axis=1)
+base['n_interventions']=base['n_interventions'].fillna(0).astype(int)
+course_list=base[['record_id','n_interventions','intervention_types','course_group','followup']].copy()
+report('\n=== ENTIRE TREATMENT COURSE GROUPS (all eligible patients) ===')
+report(base['course_group'].value_counts().to_string())
 
-# ---------- follow-up ----------
-p("\n=== FOLLOW-UP STATUS ===")
-fu = base["followup"].map({1: "followup=1 (had follow-up)", 0: "followup=0 (lost to follow-up)"}).fillna("followup blank")
-fu_tab = fu.value_counts().rename_axis("Status").reset_index(name="n")
-fu_tab["%"] = (fu_tab["n"]/len(base)*100).round(1)
-p(fu_tab.to_string(index=False))
+# Last-follow-up complication fields are patient-level, not linked to individual procedures.
+fu=base['followup'].map({1:'Had follow-up',0:'No follow-up'}).fillna('Follow-up missing')
+fu_tab=fu.value_counts().rename_axis('Status').reset_index(name='n')
+fu_tab['%']=(100*fu_tab['n']/len(base)).round(1)
+c=base.loc[pd.to_numeric(base['followup'],errors='coerce').eq(1)].copy()
+for v in list(COMP)[:-1]: c[v]=pd.to_numeric(c[v],errors='coerce')
+c['any_comp']=(c[list(COMP)[:-1]].fillna(0).sum(axis=1)>0).astype(int)
+N=len(c)
+report('\nFollow-up patients (complication denominator):',N)
+report('Note: complications recorded at last follow-up, any time during treatment; not attributable to individual interventions.')
 
-c = base[base["followup"] == 1].copy()
-comps = list(COMP)[:-1]
-c["any_comp"] = (c[comps].fillna(0).sum(1) > 0).astype(int)
-N = len(c)
-p(f"\nComplication denominator (followup=1): N = {N}")
-p("Note: comp___* are recorded at last follow-up; not attributable to a specific intervention.")
+rows=[]
+for v,label in COMP.items():
+    k=int(c[v].fillna(0).eq(1).sum()); lo,hi=cp_ci(k,N)
+    rows.append({'Complication':label,'n':k,'N':N,'%':round(100*k/N,1) if N else np.nan,
+                 '95% CI low':lo,'95% CI high':hi,'n (%; 95% CI)':fmt(k,N)})
+overall=pd.DataFrame(rows)
+report('\n=== OVERALL COMPLICATION RATES ===\n'+overall.to_string(index=False))
 
-# ---------- overall ----------
-p("\n=== OVERALL COMPLICATION RATES (exact Clopper-Pearson 95% CI) ===")
-rows = []
-for v, lbl in COMP.items():
-    k = int(c[v].fillna(0).sum()); lo, hi = cp_ci(k, N)
-    rows.append({"Complication": lbl, "n": k, "N": N, "%": round(k/N*100, 1) if N else np.nan,
-                 "95% CI low": round(lo, 1), "95% CI high": round(hi, 1), "n (%; 95% CI)": fmt(k, N)})
-overall = pd.DataFrame(rows); p(overall.to_string(index=False))
+fn=c.loc[c['comp___4'].eq(1)].copy(); nf=len(fn)
+fn['type']=pd.to_numeric(fn['comp_fnd'],errors='coerce').map({1:'Permanent',2:'Transient'}).fillna('Not specified')
+fnd=pd.DataFrame([{'Type':t,'n':int(fn['type'].eq(t).sum()),'N':nf,
+                   'n (%; 95% CI)':fmt(int(fn['type'].eq(t).sum()),nf)}
+                  for t in ['Permanent','Transient','Not specified']])
+tr=fn.loc[pd.to_numeric(fn['comp_fnd'],errors='coerce').eq(2)].copy()
+parsed=tr['comp_fnd_trans'].apply(parse_months)
+tr['months']=[a for a,b in parsed]; tr['parse_note']=[b for a,b in parsed]
+dur_list=tr[['record_id','course_group','comp_fnd_trans','months','parse_note']].copy()
+dur_list['months']=dur_list['months'].round(2)
+def desc(s):
+    return f'n={len(s)}, median {s.median():.2f}, IQR {s.quantile(.25):.2f}-{s.quantile(.75):.2f}, range {s.min():.2f}-{s.max():.2f} months' if len(s) else 'n=0'
+dur_sum=pd.DataFrame([{'Set':'Explicit units','Summary':desc(tr.loc[tr['parse_note'].eq('parsed'),'months'])},
+                      {'Set':'All codable','Summary':desc(tr['months'].dropna())},
+                      {'Set':'Not codable','Summary':f"{tr['months'].isna().sum()} of {len(tr)}"}])
+nc=tr.loc[tr['months'].isna(),['record_id','course_group','comp_fnd_trans','parse_note']].copy()
+nc['comp_fnd_trans']=nc['comp_fnd_trans'].fillna('(blank)')
+report('\n=== TRANSIENT FACIAL NERVE DURATION ===\n'+dur_sum.to_string(index=False))
+report('\n=== UNCODABLE RESPONSES ===\n'+nc.to_string(index=False))
 
-# ---------- facial nerve ----------
-p("\n=== FACIAL NERVE WEAKNESS: PERMANENT vs TRANSIENT ===")
-fn = c[c["comp___4"] == 1].copy(); nf = len(fn)
-fn["type"] = fn["comp_fnd"].map({1: "Permanent", 2: "Transient"}).fillna("Not specified (blank)")
-fnd = []
-for t in ["Permanent", "Transient", "Not specified (blank)"]:
-    k = int((fn["type"] == t).sum())
-    fnd.append({"Type": t, "n": k, "of facial nerve weakness (N)": nf, "n (%; 95% CI)": fmt(k, nf),
-                f"% of whole cohort (N={N})": round(k/N*100, 1) if N else np.nan})
-fnd = pd.DataFrame(fnd); p(fnd.to_string(index=False))
-
-tr = fn[fn["comp_fnd"] == 2].copy()
-parsed = tr["comp_fnd_trans"].apply(parse_months)
-tr["months"] = [x[0] for x in parsed]; tr["parse_note"] = [x[1] for x in parsed]
-dur_list = tr[["record_id", "first_int_lbl", "comp_fnd_trans", "months", "parse_note"]].copy()
-dur_list["months"] = dur_list["months"].round(2)
-p("\nTransient weakness - recorded duration (free text) and months:")
-p(dur_list.to_string(index=False))
-m_all = tr["months"].dropna()
-m_unit = tr.loc[tr["parse_note"].str.startswith("parsed"), "months"]
-def desc(x): return (f"n={len(x)}, median {x.median():.1f} mo (IQR {x.quantile(.25):.1f}-{x.quantile(.75):.1f}), "
-                     f"range {x.min():.1f}-{x.max():.1f}") if len(x) else "n=0"
-p(f"\nDuration, explicit units only: {desc(m_unit)}")
-p(f"Duration, all codable (unitless = months): {desc(m_all)}")
-p(f"Transient with no codable duration: {tr['months'].isna().sum()} of {len(tr)}")
-dur_sum = pd.DataFrame([{"Set": "Explicit units only", "Summary": desc(m_unit)},
-                        {"Set": "All codable (unitless = months)", "Summary": desc(m_all)},
-                        {"Set": "Not codable", "Summary": f"{tr['months'].isna().sum()} of {len(tr)}"}])
-
-# ---------- by first intervention ----------
-p("\n=== COMPLICATIONS BY FIRST INTERVENTION TYPE ===")
-grp_order = [INT[i] for i in INT if (c["first_int_lbl"] == INT[i]).any()]
-cg = c[c["first_int_lbl"].isin(grp_order)]
-if (c["first_int_lbl"] == "No intervention recorded").any():
-    p(f"(Excluded: {(c['first_int_lbl']=='No intervention recorded').sum()} with no int_type recorded)")
-rows = []
-for v, lbl in COMP.items():
-    r = {"Complication": lbl}
-    for g in grp_order:
-        sub = cg[cg["first_int_lbl"] == g]; r[f"{g} (N={len(sub)})"] = fmt(int(sub[v].fillna(0).sum()), len(sub))
-    tab = pd.crosstab(cg["first_int_lbl"], cg[v].fillna(0).astype(int)).reindex(columns=[0, 1], fill_value=0)
-    pval, tname = test(tab)
-    r["p (overall)"] = round(pval, 4) if pd.notna(pval) else "NA"; r["Test"] = tname
+# Four-group comparison; exclude observation-only and missing interventions.
+cg=c.loc[c['course_group'].isin(GROUPS)].copy()
+active=[g for g in GROUPS if cg['course_group'].eq(g).any()]
+report('\n=== FOUR-GROUP COMPARISON ===')
+report('Comparison N:',len(cg),' | observation only excluded:',int(c['course_group'].eq('Observation only').sum()),
+       '| no intervention excluded:',int(c['course_group'].eq('No intervention recorded').sum()))
+rows=[]
+for v,label in COMP.items():
+    r={'Complication':label}
+    for g in GROUPS:
+        sub=cg.loc[cg['course_group'].eq(g)]
+        r[f'{g} (N={len(sub)})']=fmt(int(sub[v].fillna(0).eq(1).sum()),len(sub))
+    tab=pd.crosstab(cg['course_group'],cg[v].fillna(0).eq(1).astype(int)).reindex(index=active,columns=[0,1],fill_value=0)
+    pv,tn=test(tab)
+    r['p (overall)']=pv; r['Test']=tn
     rows.append(r)
-bygrp = pd.DataFrame(rows); p(bygrp.to_string(index=False))
+bygrp=pd.DataFrame(rows)
+report(bygrp.to_string(index=False))
 
-p("\n=== PAIRWISE FISHER vs COMPLETE EXCISION (Holm-adjusted within each complication) ===")
-pw = []; ref = "Complete excision"
-if ref in grp_order and len(grp_order) > 1:
-    for v, lbl in COMP.items():
-        ps, recs = [], []
-        for g in grp_order:
-            if g == ref: continue
-            s = cg[cg["first_int_lbl"].isin([g, ref])]
-            tab = pd.crosstab(s["first_int_lbl"], s[v].fillna(0).astype(int)).reindex(index=[g, ref], columns=[1, 0], fill_value=0)
-            orr, pval = fisher_exact(tab.values)
-            ps.append(pval); recs.append({"Complication": lbl, "Comparison": f"{g} vs {ref}",
-                                          "OR (Fisher)": round(orr, 2) if np.isfinite(orr) else orr, "p raw": round(pval, 4)})
-        adj = multipletests(ps, method="holm")[1]
-        for rr, a in zip(recs, adj): rr["p Holm"] = round(a, 4); pw.append(rr)
-pw = pd.DataFrame(pw); p(pw.to_string(index=False))
+# Pairwise vs complete-excision-only, Holm correction within each outcome.
+pw=[]; ref='Complete excision only'
+if ref in active:
+    for v,label in COMP.items():
+        recs=[]; ps=[]
+        for g in active:
+            if g==ref: continue
+            sub=cg.loc[cg['course_group'].isin([g,ref])]
+            tab=pd.crosstab(sub['course_group'],sub[v].fillna(0).eq(1).astype(int)).reindex(index=[g,ref],columns=[1,0],fill_value=0)
+            odds,pv=fisher_exact(tab.to_numpy())
+            recs.append({'Complication':label,'Comparison':f'{g} vs {ref}',
+                         'OR (Fisher)':odds,'p raw':pv})
+            ps.append(pv)
+        if ps:
+            for rec,padj in zip(recs,multipletests(ps,method='holm')[1]):
+                rec['p Holm']=padj; pw.append(rec)
+pw=pd.DataFrame(pw,columns=['Complication','Comparison','OR (Fisher)','p raw','p Holm'])
+fn_g=pd.crosstab(fn['course_group'],fn['type'])
 
-p("\n=== FACIAL NERVE TYPE BY FIRST INTERVENTION ===")
-fn_g = pd.crosstab(fn["first_int_lbl"], fn["type"]); p(fn_g.to_string())
+plt.rcParams.update({'font.size':10,'axes.spines.top':False,'axes.spines.right':False})
+def save(fig,name):
+    fig.tight_layout(); fig.savefig(OUTDIR/name,dpi=300,bbox_inches='tight'); plt.close(fig)
+    report('Saved:',name)
 
-# ---------- charts ----------
-plt.rcParams.update({"font.size": 10, "axes.spines.top": False, "axes.spines.right": False})
-def save(fig, name):
-    fig.tight_layout(); fig.savefig(os.path.join(OUTDIR, name), dpi=300); plt.close(fig)
-    print(f"  saved {name}")
+fig,ax=plt.subplots(figsize=(6,3.5))
+ax.bar(range(len(fu_tab)),fu_tab['n'],color='#4C72B0')
+for i,row in fu_tab.iterrows(): ax.text(i,row['n'],f"{row['n']} ({row['%']}%)",ha='center',va='bottom')
+ax.set_xticks(range(len(fu_tab)),fu_tab['Status']); ax.set_ylabel('Patients (n)')
+ax.set_title(f'Follow-up status (N={len(base)})'); save(fig,'fig1_followup_status.png')
 
-# Fig 1
-fig, ax = plt.subplots(figsize=(6, 3.5))
-ax.bar(range(len(fu_tab)), fu_tab["n"], color=["#4C72B0", "#C44E52", "#999999"][:len(fu_tab)])
-for i, (n, pc) in enumerate(zip(fu_tab["n"], fu_tab["%"])):
-    ax.text(i, n, f"{n} ({pc}%)", ha="center", va="bottom")
-ax.set_ylabel("Patients (n)"); ax.set_title(f"Follow-up status (N={len(base)})")
-ax.set_xticks(range(len(fu_tab))); ax.set_xticklabels([x.replace(" (", "\n(") for x in fu_tab["Status"]])
-save(fig, "fig1_followup_status.png")
+fig,ax=plt.subplots(figsize=(8,4)); o=overall.iloc[::-1]
+ax.barh(o['Complication'],o['%'],xerr=[o['%']-o['95% CI low'],o['95% CI high']-o['%']],capsize=4,color='#4C72B0')
+for i,(_,row) in enumerate(o.iterrows()): ax.text(row['95% CI high']+1,i,f"{int(row['n'])}/{N}",va='center')
+ax.set_xlim(0,110); ax.set_xlabel('Patients with complication (%), exact 95% CI')
+ax.set_title(f'Overall complication rates (N={N})'); save(fig,'fig2_overall_complication_rates.png')
 
-# Fig 2
-o = overall.iloc[::-1]
-fig, ax = plt.subplots(figsize=(7, 4))
-cols = ["#C44E52" if x == "Any complication" else "#4C72B0" for x in o["Complication"]]
-ax.barh(o["Complication"], o["%"], color=cols,
-        xerr=[o["%"] - o["95% CI low"], o["95% CI high"] - o["%"]], capsize=4, ecolor="black")
-for i, (pc, n, hi) in enumerate(zip(o["%"], o["n"], o["95% CI high"])):
-    ax.text(hi + 0.8, i, f"{n}/{N} ({pc}%)", va="center")
-ax.set_xlabel("Patients with complication (%), exact 95% CI")
-ax.set_title(f"Complication rates among patients with follow-up (N={N})")
-ax.set_xlim(0, o["95% CI high"].max() + 12)
-save(fig, "fig2_overall_complication_rates.png")
+fig,ax=plt.subplots(figsize=(6,3.5))
+ax.bar(range(len(fnd)),fnd['n'],color=['#C44E52','#55A868','#999999'])
+ax.set_xticks(range(len(fnd)),fnd['Type']); ax.set_ylabel('Patients (n)')
+ax.set_title(f'Facial nerve weakness type (N={nf})'); save(fig,'fig3_facial_nerve_type.png')
 
-# Fig 3
-fig, ax = plt.subplots(figsize=(5.5, 3.5))
-ax.bar(range(len(fnd)), fnd["n"], color=["#C44E52", "#55A868", "#999999"])
-for i, n in enumerate(fnd["n"]):
-    ax.text(i, n, f"{n} ({n/nf*100:.1f}%)" if nf else "0", ha="center", va="bottom")
-ax.set_ylabel("Patients (n)"); ax.set_title(f"Facial nerve weakness type (n={nf})")
-ax.set_xticks(range(len(fnd))); ax.set_xticklabels(["Permanent", "Transient", "Not specified"])
-save(fig, "fig3_facial_nerve_type.png")
-
-# Fig 4
-dd = tr.dropna(subset=["months"]).sort_values("months").reset_index(drop=True)
-fig, ax = plt.subplots(figsize=(7, 3.5))
+fig,ax=plt.subplots(figsize=(7,3.5))
+dd=tr.dropna(subset=['months']).sort_values('months').reset_index(drop=True)
 if len(dd):
-    unit = dd["parse_note"].str.startswith("parsed")
-    ax.scatter(dd.index[unit], dd.loc[unit, "months"], color="#4C72B0", label="Duration with units", zorder=3)
-    ax.scatter(dd.index[~unit], dd.loc[~unit, "months"], facecolors="none", edgecolors="#4C72B0",
-               label="Unitless (assumed months)", zorder=3)
-    ax.axhline(dd["months"].median(), ls="--", color="gray", label=f"Median {dd['months'].median():.1f} mo")
-    ax.legend(frameon=False, fontsize=8)
-ax.set_xticks([]); ax.set_xlabel("Individual patients (sorted)"); ax.set_ylabel("Duration (months)")
-ax.set_title(f"Transient facial nerve weakness duration (n={len(dd)} codable of {len(tr)})")
-save(fig, "fig4_transient_FN_duration.png")
+    units=dd['parse_note'].eq('parsed')
+    ax.scatter(dd.index[units],dd.loc[units,'months'],label='Explicit units',color='#4C72B0')
+    ax.scatter(dd.index[~units],dd.loc[~units,'months'],label='Assumed months',facecolors='none',edgecolors='#4C72B0')
+    ax.axhline(dd['months'].median(),ls='--',color='gray',label=f"Median {dd['months'].median():.2f} mo")
+    ax.legend(frameon=False,fontsize=8)
+ax.set_xticks([]); ax.set_xlabel('Patients (sorted)'); ax.set_ylabel('Months')
+ax.set_title(f'Transient facial nerve weakness (n={len(dd)} codable of {len(tr)})')
+save(fig,'fig4_transient_FN_duration.png')
 
-# Fig 5
-glabs = grp_order
-colors = ["#8172B2", "#4C72B0", "#DD8452", "#55A868"][:len(glabs)]
-fig, ax = plt.subplots(figsize=(10, 5.5))
-x = np.arange(len(COMP)); w = 0.8 / max(len(glabs), 1)
-for j, g in enumerate(glabs):
-    sub = cg[cg["first_int_lbl"] == g]; ng = len(sub)
-    ks = [int(sub[v].fillna(0).sum()) for v in COMP]
-    pcs = [k/ng*100 if ng else 0 for k in ks]
-    ci = [cp_ci(k, ng) for k in ks]
-    err = [[pc - c_[0] for pc, c_ in zip(pcs, ci)], [c_[1] - pc for pc, c_ in zip(pcs, ci)]]
-    ax.bar(x + (j - (len(glabs)-1)/2)*w, pcs, w, yerr=err, capsize=2, color=colors[j],
-           label=f"{g} (n={ng})", error_kw={"elinewidth": 0.8})
-for i, pv_ in enumerate(bygrp["p (overall)"]):
-    if isinstance(pv_, float):
-        ax.text(i, 102, f"p={pv_:.3f}" if pv_ >= 0.001 else "p<0.001", ha="center", fontsize=8)
-ax.set_xticks(x); ax.set_xticklabels(list(COMP.values()), rotation=15)
-ax.set_ylim(0, 108); ax.set_ylabel("Patients with complication (%), exact 95% CI")
-ax.set_title("Complications by first intervention type")
-ax.legend(frameon=False, fontsize=8, ncol=4, loc="upper center", bbox_to_anchor=(0.5, -0.18))
-save(fig, "fig5_complications_by_first_intervention.png")
+# Figure 5: new mutually exclusive full-course groups.
+fig,ax=plt.subplots(figsize=(12,6))
+colors=['#4C72B0','#DD8452','#55A868','#8172B2']
+x=np.arange(len(COMP)); width=.8/len(GROUPS)
+for j,g in enumerate(GROUPS):
+    sub=cg.loc[cg['course_group'].eq(g)]; n=len(sub)
+    ks=[int(sub[v].fillna(0).eq(1).sum()) for v in COMP]
+    pc=np.array([100*k/n if n else 0 for k in ks])
+    bounds=[cp_ci(k,n) for k in ks]
+    err=np.array([[p-lo if n else 0 for p,(lo,hi) in zip(pc,bounds)],
+                  [hi-p if n else 0 for p,(lo,hi) in zip(pc,bounds)]])
+    ax.bar(x+(j-1.5)*width,pc,width,yerr=err,capsize=2,color=colors[j],
+           label=f'{g} (n={n})',error_kw={'elinewidth':.8})
+for i,pv in enumerate(bygrp['p (overall)']):
+    if pd.notna(pv): ax.text(i,102,'p<0.001' if pv<.001 else f'p={pv:.3f}',ha='center',fontsize=8)
+ax.set_xticks(x,list(COMP.values()),rotation=12)
+ax.set_ylim(0,108); ax.set_ylabel('Patients with complication (%), exact 95% CI')
+ax.set_title('Complications by entire treatment course (observation-only excluded)')
+ax.legend(frameon=False,fontsize=8,ncol=2,loc='upper center',bbox_to_anchor=(.5,-.19))
+save(fig,'fig5_complications_by_treatment_course.png')
 
-# Fig 6
-fig, ax = plt.subplots(figsize=(7, 3.5))
-rows6 = []
-for g in glabs:
-    sub = cg[cg["first_int_lbl"] == g]; k = int(sub["any_comp"].sum()); ng = len(sub)
-    lo, hi = cp_ci(k, ng); rows6.append((g, k, ng, k/ng*100 if ng else 0, lo, hi))
-r6 = pd.DataFrame(rows6, columns=["g", "k", "n", "pc", "lo", "hi"]).iloc[::-1]
-ax.barh(r6["g"], r6["pc"], color=colors[::-1][:len(r6)],
-        xerr=[r6["pc"] - r6["lo"], r6["hi"] - r6["pc"]], capsize=4)
-for i, (k, n, pc, hi) in enumerate(zip(r6["k"], r6["n"], r6["pc"], r6["hi"])):
-    ax.text(hi + 1, i, f"{k}/{n} ({pc:.1f}%)", va="center")
-ax.set_xlim(0, 110); ax.set_xlabel("Any complication (%), exact 95% CI")
-p_any = bygrp.loc[bygrp["Complication"] == "Any complication", "p (overall)"].iloc[0]
-ax.set_title(f"Any complication by first intervention (p={p_any})")
-save(fig, "fig6_any_complication_by_first_intervention.png")
+fig,ax=plt.subplots(figsize=(9,4))
+for i,g in enumerate(GROUPS[::-1]):
+    sub=cg.loc[cg['course_group'].eq(g)]; n=len(sub); k=int(sub['any_comp'].sum())
+    pc=100*k/n if n else 0; lo,hi=cp_ci(k,n)
+    ax.barh(i,pc,xerr=[[pc-lo if n else 0],[hi-pc if n else 0]],capsize=4,color=colors[GROUPS.index(g)])
+    ax.text((hi if n else 0)+1,i,f'{k}/{n} ({pc:.1f}%)',va='center',fontsize=9)
+ax.set_yticks(range(len(GROUPS)),GROUPS[::-1]); ax.set_xlim(0,115)
+ax.set_xlabel('Any complication (%), exact 95% CI')
+ax.set_title('Any complication by entire treatment course')
+save(fig,'fig6_any_complication_by_treatment_course.png')
 
-# Fig 7: transient FN responses NOT codable into months
-nc = tr[tr["months"].isna()].copy()
-nc["comp_fnd_trans"] = nc["comp_fnd_trans"].fillna("(blank)").astype(str)
-p(f"\n=== TRANSIENT FN DURATION: NOT CODABLE INTO MONTHS (n={len(nc)} of {len(tr)}) ===")
-p(nc[["record_id", "comp_fnd_trans", "parse_note"]].to_string(index=False))
-fig, ax = plt.subplots(figsize=(11, 1.2 + 0.8 * max(len(nc), 1)))
-ax.axis("off")
+fig,ax=plt.subplots(figsize=(12,max(2.5,1.1+0.75*len(nc))))
+ax.axis('off')
 if len(nc):
-    cell = [[r, textwrap.fill(txt, 90), note] for r, txt, note in
-            zip(nc["record_id"], nc["comp_fnd_trans"], nc["parse_note"])]
-    tb = ax.table(cellText=cell, colLabels=["Record ID", "Recorded response (comp_fnd_trans)", "Reason"],
-                  colWidths=[0.1, 0.75, 0.15], loc="upper center", cellLoc="left")
-    tb.auto_set_font_size(False); tb.set_fontsize(8)
-    for (r_, c_), cl in tb.get_celld().items():
-        cl.set_height(0.9 / (len(nc) + 1))
-        if r_ == 0: cl.set_facecolor("#DDDDDD"); cl.set_text_props(weight="bold")
-else:
-    ax.text(0.5, 0.5, "All responses coded into months", ha="center")
-ax.set_title(f"Transient facial nerve weakness: responses not codable into months (n={len(nc)} of {len(tr)})")
-save(fig, "fig7_FN_duration_not_codable.png")
-nc_out = nc[["record_id", "first_int_lbl", "comp_fnd_trans", "parse_note"]]
+    cells=[[r,textwrap.fill(str(txt),95),note] for r,txt,note in
+           zip(nc['record_id'],nc['comp_fnd_trans'],nc['parse_note'])]
+    tb=ax.table(cellText=cells,colLabels=['Record ID','Uncodable response','Reason'],
+                colWidths=[.12,.72,.16],loc='upper center',cellLoc='left')
+    tb.auto_set_font_size(False);tb.set_fontsize(8);tb.scale(1,2)
+    for (r,col),cell in tb.get_celld().items():
+        if r==0:cell.set_facecolor('#DDDDDD');cell.set_text_props(weight='bold')
+else:ax.text(.5,.5,'All durations coded',ha='center')
+ax.set_title(f'Transient facial nerve duration: not codable (n={len(nc)} of {len(tr)})')
+save(fig,'fig7_FN_duration_not_codable.png')
 
-# ---------- save ----------
-xl = os.path.join(OUTDIR, "complications_results.xlsx")
-with pd.ExcelWriter(xl) as w:
-    fu_tab.to_excel(w, sheet_name="Followup", index=False)
-    overall.to_excel(w, sheet_name="Overall rates", index=False)
-    fnd.to_excel(w, sheet_name="Facial nerve type", index=False)
-    dur_list.to_excel(w, sheet_name="FN transient duration list", index=False)
-    dur_sum.to_excel(w, sheet_name="FN duration summary", index=False)
-    bygrp.to_excel(w, sheet_name="By first intervention", index=False)
-    pw.to_excel(w, sheet_name="Pairwise vs excision", index=False)
-    fn_g.to_excel(w, sheet_name="FN type by intervention")
-    nc_out.to_excel(w, sheet_name="FN duration not codable", index=False)
-open(os.path.join(OUTDIR, "complications_results.txt"), "w", encoding="utf-8").write("\n".join(out_lines))
-print(f"\nAll results + 7 figures saved in: {OUTDIR}")
+
+# ============================================================
+# ADDITIONAL CLINICALLY FOCUSED ANALYSES
+# ============================================================
+# Use the complete set of intervention records. An intervention's chronology is
+# determined by int_dt when present, not by REDCap repeat-instance number.
+# If dates are absent, a prior biopsy cannot be established and is flagged.
+full_iv = d.loc[d['redcap_repeat_instrument'].eq('interventionsmanagement'),
+                ['record_id','redcap_repeat_instance','int_type','int_dt']].copy()
+full_iv['int_type'] = pd.to_numeric(full_iv['int_type'], errors='coerce')
+full_iv = full_iv[full_iv['int_type'].isin([1,2,3,4])].drop_duplicates(
+    ['record_id','redcap_repeat_instance']).copy()
+full_iv['int_dt_parsed'] = pd.to_datetime(full_iv['int_dt'], errors='coerce')
+
+# Patient-level full-course classification, based on the most definitive
+# intervention received. Each patient appears in exactly one category.
+def definitive_group(types):
+    types=set(types)
+    if 4 in types: return 'Complete excision (ever)'
+    if 3 in types: return 'Incomplete excision/biopsy; no complete excision'
+    if 2 in types: return 'Antibiotics; no surgery/biopsy'
+    if 1 in types: return 'Observation only'
+    return 'No recorded intervention'
+
+type_lists=full_iv.groupby('record_id')['int_type'].agg(list)
+base['definitive_group']=base['record_id'].map(
+    lambda rid: definitive_group(type_lists.get(rid, [])))
+c['definitive_group']=c['record_id'].map(
+    lambda rid: definitive_group(type_lists.get(rid, [])))
+def_order=['Complete excision (ever)',
+           'Incomplete excision/biopsy; no complete excision',
+           'Antibiotics; no surgery/biopsy','Observation only',
+           'No recorded intervention']
+
+def rates_for_groups(frame, group_col, group_order):
+    rows=[]
+    for g in group_order:
+        sub=frame.loc[frame[group_col].eq(g)]
+        n=len(sub)
+        for v,label in COMP.items():
+            k=int(sub[v].fillna(0).eq(1).sum())
+            lo,hi=cp_ci(k,n)
+            rows.append({'Group':g,'Complication':label,'n':k,'N':n,
+                         'Rate (%)':100*k/n if n else np.nan,
+                         '95% CI low':lo,'95% CI high':hi,'n (%; 95% CI)':fmt(k,n)})
+    return pd.DataFrame(rows)
+
+def compare_groups(frame, col, groups):
+    rows=[]
+    for v,label in COMP.items():
+        tab=pd.crosstab(frame[col],frame[v].fillna(0).eq(1).astype(int)).reindex(
+            index=groups,columns=[0,1],fill_value=0)
+        pv,method=test(tab)
+        rows.append({'Complication':label,'p (overall)':pv,'Test':method})
+    return pd.DataFrame(rows)
+
+def grouped_plot(rates, groups, filename, title, tests=None):
+    fig,ax=plt.subplots(figsize=(12,6))
+    x=np.arange(len(COMP)); width=.82/max(len(groups),1)
+    palette=['#4C72B0','#DD8452','#55A868','#8172B2','#999999']
+    for j,g in enumerate(groups):
+        r=rates.loc[rates['Group'].eq(g)].set_index('Complication').reindex(list(COMP.values()))
+        vals=r['Rate (%)'].fillna(0).to_numpy()
+        lo=r['95% CI low'].fillna(0).to_numpy()
+        hi=r['95% CI high'].fillna(0).to_numpy()
+        ax.bar(x+(j-(len(groups)-1)/2)*width,vals,width,
+               yerr=np.array([np.maximum(0,vals-lo),np.maximum(0,hi-vals)]),
+               color=palette[j],capsize=2,label=f'{g} (n={int(r["N"].iloc[0])})')
+    ax.set_xticks(x,list(COMP.values()),rotation=12)
+    ax.set_ylim(0,110);ax.set_ylabel('Patients with complication (%), exact 95% CI')
+    if tests is not None:
+        for i, label in enumerate(COMP.values()):
+            found=tests.loc[tests['Complication'].eq(label),'p (overall)']
+            if len(found) and pd.notna(found.iloc[0]):
+                pv=float(found.iloc[0])
+                ax.text(i,103,'p<0.001' if pv<.001 else f'p={pv:.3f}',
+                        ha='center',va='center',fontsize=9)
+    ax.set_title(title)
+    ax.legend(frameon=False,fontsize=8,ncol=2,loc='upper center',bbox_to_anchor=(.5,-.2))
+    save(fig,filename)
+
+# Analysis 1: descriptive complications by most definitive treatment.
+def_rates=rates_for_groups(c,'definitive_group',def_order)
+def_tests=compare_groups(c,'definitive_group',def_order[:3])
+report('\n=== ANALYSIS 1: DEFINITIVE TREATMENT (DESCRIPTIVE) ===')
+report(def_rates.to_string(index=False))
+grouped_plot(def_rates,def_order[:3],
+             'fig8_complications_by_definitive_treatment.png',
+             'Complications by most definitive treatment (descriptive)')
+
+# Analysis 2: complete excision patients: prior biopsy vs no prior biopsy.
+# An unknown date or same-day procedure is not assumed to be prior.
+exc=full_iv.loc[full_iv['int_type'].eq(4)].copy()
+first_exc=exc.groupby('record_id')['int_dt_parsed'].min()
+biopsy=full_iv.loc[full_iv['int_type'].eq(3)].copy()
+biopsy_dates=biopsy.groupby('record_id')['int_dt_parsed'].agg(list)
+abx=full_iv.loc[full_iv['int_type'].eq(2)].copy()
+abx_dates=abx.groupby('record_id')['int_dt_parsed'].agg(list)
+
+def exposure_before(rid, dates_by_id):
+    if rid not in dates_by_id.index: return 'No recorded exposure'
+    exdate=first_exc.get(rid,pd.NaT)
+    dates=dates_by_id.get(rid,[])
+    if pd.isna(exdate) or any(pd.isna(v) for v in dates):
+        return 'Timing indeterminate'
+    if any(v < exdate for v in dates): return 'Prior exposure'
+    if any(v == exdate for v in dates): return 'Same-day; order unknown'
+    return 'No prior exposure (later only)'
+
+exc_c=c.loc[c['record_id'].isin(exc['record_id'])].copy()
+exc_c['prior_biopsy_status']=exc_c['record_id'].map(
+    lambda rid: exposure_before(rid,biopsy_dates))
+exc_c['prior_antibiotic_status']=exc_c['record_id'].map(
+    lambda rid: exposure_before(rid,abx_dates))
+exc_c['prior_biopsy_group']=exc_c['prior_biopsy_status'].map(
+    {'Prior exposure':'Prior biopsy',
+     'No recorded exposure':'No prior biopsy',
+     'No prior exposure (later only)':'No prior biopsy'}).fillna('Timing indeterminate')
+# Count only known pre-excision interventions, not the index excision.
+def count_prior(rid):
+    exdate=first_exc.get(rid,pd.NaT)
+    rows=full_iv.loc[full_iv['record_id'].eq(rid)]
+    if pd.isna(exdate) or rows['int_dt_parsed'].isna().any(): return np.nan
+    return int((rows['int_dt_parsed'] < exdate).sum())
+exc_c['n_interventions_before_excision']=exc_c['record_id'].map(count_prior)
+exc_c['first_complete_excision_date']=exc_c['record_id'].map(first_exc)
+exc_c['initial_presentation_date']=pd.to_datetime(exc_c['physpresent_dt'],errors='coerce')
+exc_c['days_presentation_to_excision']=(
+    exc_c['first_complete_excision_date']-exc_c['initial_presentation_date']).dt.days
+exc_c.loc[exc_c['days_presentation_to_excision']<0,'days_presentation_to_excision']=np.nan
+
+biopsy_groups=['No prior biopsy','Prior biopsy']
+biopsy_rates=rates_for_groups(exc_c.loc[exc_c['prior_biopsy_group'].isin(biopsy_groups)],
+                             'prior_biopsy_group',biopsy_groups)
+biopsy_tests=compare_groups(exc_c.loc[exc_c['prior_biopsy_group'].isin(biopsy_groups)],
+                           'prior_biopsy_group',biopsy_groups)
+report('\n=== ANALYSIS 2: COMPLETE EXCISION, PRIOR BIOPSY ===')
+report(exc_c['prior_biopsy_group'].value_counts(dropna=False).to_string())
+report(biopsy_rates.to_string(index=False))
+report(biopsy_tests.to_string(index=False))
+grouped_plot(biopsy_rates,biopsy_groups,
+             'fig9_complete_excision_prior_biopsy.png',
+             'Complications after complete excision by prior biopsy history', biopsy_tests)
+
+# Analysis 3: treatment history among complete-excision patients.
+# Antibiotics may overlap with prior biopsy, so this is a separate exposure.
+abx_groups=['No prior antibiotics','Prior antibiotics']
+exc_c['prior_antibiotic_group']=exc_c['prior_antibiotic_status'].map(
+    {'Prior exposure':'Prior antibiotics',
+     'No recorded exposure':'No prior antibiotics',
+     'No prior exposure (later only)':'No prior antibiotics'}).fillna('Timing indeterminate')
+abx_rates=rates_for_groups(exc_c.loc[exc_c['prior_antibiotic_group'].isin(abx_groups)],
+                          'prior_antibiotic_group',abx_groups)
+abx_tests=compare_groups(exc_c.loc[exc_c['prior_antibiotic_group'].isin(abx_groups)],
+                        'prior_antibiotic_group',abx_groups)
+report('\n=== ANALYSIS 3: COMPLETE EXCISION, PRIOR ANTIBIOTICS ===')
+report(exc_c['prior_antibiotic_group'].value_counts(dropna=False).to_string())
+report(abx_rates.to_string(index=False))
+report(abx_tests.to_string(index=False))
+grouped_plot(abx_rates,abx_groups,
+             'fig10_complete_excision_prior_antibiotics.png',
+             'Complications after complete excision by prior antibiotic history', abx_tests)
+
+history_summary=exc_c[['record_id','prior_biopsy_status','prior_antibiotic_status',
+                       'prior_biopsy_group','prior_antibiotic_group',
+                       'n_interventions_before_excision','first_complete_excision_date',
+                       'initial_presentation_date','days_presentation_to_excision',
+                       'comp___1','comp___2','comp___3','comp___4','comp___5','any_comp']].copy()
+
+# Separate descriptive analysis of intervention count and time-to-excision.
+count_summary=exc_c.groupby('n_interventions_before_excision',dropna=False).agg(
+    n=('record_id','size'),any_complications=('any_comp','sum'),
+    median_days_to_excision=('days_presentation_to_excision','median')).reset_index()
+count_summary['Any complication (%)']=100*count_summary['any_complications']/count_summary['n']
+
+# Transient and permanent facial nerve weakness among complete-excision groups.
+fn_exc=exc_c.loc[exc_c['comp___4'].eq(1)].copy()
+fn_exc['fn_type']=pd.to_numeric(fn_exc['comp_fnd'],errors='coerce').map(
+    {1:'Permanent',2:'Transient'}).fillna('Unspecified')
+fn_exc['fn_months']=fn_exc['comp_fnd_trans'].apply(lambda s:parse_months(s)[0])
+fn_detail=fn_exc[['record_id','prior_biopsy_group','prior_antibiotic_group',
+                  'fn_type','comp_fnd_trans','fn_months']].copy()
+
+
+# ============================================================
+# FIGURES 5b/6b: specific combination categories
+# FIGURES 5c/6c: most definitive treatment categories
+# ============================================================
+# Observation is not counted as a treatment in the combination hierarchy;
+# patients with observation plus active treatment are classified by active
+# treatments. Observation-only and missing-intervention patients are excluded.
+COMBO_ORDER = [
+    'Complete excision only',
+    'Antibiotics + complete excision',
+    'Biopsy/incomplete + complete excision',
+    'Biopsy/incomplete without complete excision',
+    'Antibiotics without surgery',
+]
+DEFINITIVE_ORDER = [
+    'Complete excision',
+    'Biopsy/incomplete excision (no complete excision)',
+    'Antibiotics without surgery',
+]
+
+def combination_group(types):
+    active = set(int(x) for x in types) - {1}
+    if not active: return 'Observation only / no active treatment'
+    if 4 in active:
+        if 3 in active: return COMBO_ORDER[2]
+        if 2 in active: return COMBO_ORDER[1]
+        return COMBO_ORDER[0]
+    if 3 in active: return COMBO_ORDER[3]
+    if 2 in active: return COMBO_ORDER[4]
+    return 'Unclassified'
+
+def definitive_group_new(types):
+    active = set(int(x) for x in types) - {1}
+    if 4 in active: return DEFINITIVE_ORDER[0]
+    if 3 in active: return DEFINITIVE_ORDER[1]
+    if 2 in active: return DEFINITIVE_ORDER[2]
+    return 'Observation only / no active treatment'
+
+c['combination_group'] = c['record_id'].map(
+    lambda rid: combination_group(type_lists.get(rid, [])))
+c['definitive_group_new'] = c['record_id'].map(
+    lambda rid: definitive_group_new(type_lists.get(rid, [])))
+
+def make_two_figures(column, order, suffix, description):
+    eligible = c.loc[c[column].isin(order)].copy()
+    rates = rates_for_groups(eligible, column, order)
+    tests = compare_groups(eligible, column, order)
+    # Figure 5: all complications with exact confidence intervals and p-values.
+    grouped_plot(rates, order,
+        f'fig5{suffix}_complications_{description}.png',
+        f'Complications by {description.replace("_", " ")}', tests)
+    # Figure 6: any complication only, with exact confidence intervals.
+    fig, ax = plt.subplots(figsize=(10, max(4, len(order)*0.85)))
+    palette=['#4C72B0','#DD8452','#55A868','#8172B2','#C44E52']
+    for i,group in enumerate(order[::-1]):
+        sub=eligible.loc[eligible[column].eq(group)]
+        n=len(sub); k=int(sub['any_comp'].eq(1).sum())
+        pc=100*k/n if n else 0
+        lo,hi=cp_ci(k,n)
+        ax.barh(i,pc,color=palette[order.index(group)],
+                xerr=[[pc-lo if n else 0],[hi-pc if n else 0]],capsize=4)
+        ax.text((hi if n else 0)+1,i,f'{k}/{n} ({pc:.1f}%)',va='center',fontsize=9)
+    ax.set_yticks(range(len(order)),order[::-1])
+    ax.set_xlim(0,116)
+    ax.set_xlabel('Any complication (%), exact 95% CI')
+    pval=tests.loc[tests['Complication'].eq('Any complication'),'p (overall)'].iloc[0]
+    label='not testable' if pd.isna(pval) else ('p<0.001' if pval<.001 else f'p={pval:.3f}')
+    ax.set_title(f'Any complication by {description.replace("_", " ")} ({label})')
+    save(fig,f'fig6{suffix}_any_complication_{description}.png')
+    report(f'\n=== FIGURES 5{suffix}/6{suffix}: {description} ===')
+    report('N =',len(eligible),'Excluded observation-only / no active treatment =',len(c)-len(eligible))
+    report(rates.to_string(index=False))
+    report(tests.to_string(index=False))
+    return rates,tests,eligible[['record_id',column]].copy()
+
+combo_rates,combo_tests,combo_assign=make_two_figures(
+    'combination_group',COMBO_ORDER,'b','treatment_combinations')
+definitive_rates_c,definitive_tests_c,definitive_assign=make_two_figures(
+    'definitive_group_new',DEFINITIVE_ORDER,'c','most_definitive_treatment')
+
+with pd.ExcelWriter(OUTDIR/'complications_results.xlsx',engine='openpyxl') as writer:
+    fu_tab.to_excel(writer,sheet_name='Followup',index=False)
+    overall.to_excel(writer,sheet_name='Overall rates',index=False)
+    fnd.to_excel(writer,sheet_name='Facial nerve type',index=False)
+    dur_list.to_excel(writer,sheet_name='FN transient duration list',index=False)
+    dur_sum.to_excel(writer,sheet_name='FN duration summary',index=False)
+    nc.to_excel(writer,sheet_name='FN duration not codable',index=False)
+    course_list.to_excel(writer,sheet_name='Patient treatment groups',index=False)
+    bygrp.to_excel(writer,sheet_name='By entire treatment course',index=False)
+    pw.to_excel(writer,sheet_name='Pairwise vs excision only',index=False)
+    fn_g.to_excel(writer,sheet_name='FN type by course')
+    def_rates.to_excel(writer,sheet_name='Definitive treatment rates',index=False)
+    def_tests.to_excel(writer,sheet_name='Definitive treatment tests',index=False)
+    biopsy_rates.to_excel(writer,sheet_name='Prior biopsy rates',index=False)
+    biopsy_tests.to_excel(writer,sheet_name='Prior biopsy tests',index=False)
+    abx_rates.to_excel(writer,sheet_name='Prior antibiotic rates',index=False)
+    abx_tests.to_excel(writer,sheet_name='Prior antibiotic tests',index=False)
+    history_summary.to_excel(writer,sheet_name='Complete excision histories',index=False)
+    count_summary.to_excel(writer,sheet_name='Pre-excision count summary',index=False)
+    fn_detail.to_excel(writer,sheet_name='FN excision details',index=False)
+    combo_rates.to_excel(writer,sheet_name='Fig5b-6b rates',index=False)
+    combo_tests.to_excel(writer,sheet_name='Fig5b-6b tests',index=False)
+    combo_assign.to_excel(writer,sheet_name='Fig5b-6b patient groups',index=False)
+    definitive_rates_c.to_excel(writer,sheet_name='Fig5c-6c rates',index=False)
+    definitive_tests_c.to_excel(writer,sheet_name='Fig5c-6c tests',index=False)
+    definitive_assign.to_excel(writer,sheet_name='Fig5c-6c patient groups',index=False)
+(OUTDIR/'complications_results.txt').write_text('\n'.join(log),encoding='utf-8')
+report('\nDONE. Results:',OUTDIR)

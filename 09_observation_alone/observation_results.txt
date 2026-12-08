@@ -1,0 +1,111 @@
+Records (non-repeating rows): 446
+Excluded 'None of the above' only: 4
+
+================================================================================
+PRIMARY: OBSERVATION AS THE ONLY INTERVENTION (spontaneous resolution)
+================================================================================
+                                                          Step   n
+                                             Eligible patients 442
+                       Patients with >=1 recorded intervention 432
+           Patients with >=1 observation instance (int_type=1)  18
+  Excluded: observation + antibiotics/surgery (int_type 2/3/4)  15
+                         Observation was the ONLY intervention   3
+                            ...without followup = 1 (excluded)   2
+                         ...with followup = 1 (PRIMARY COHORT)   1
+                                      Excluded: txfail missing   0
+                                        Analyzable for success   1
+
+                                             n
+Patients excluded for additional treatment  15
+  received antibiotics                      12
+  received incomplete excision/biopsy        8
+  received complete excision                 8
+
+Spontaneous resolution with observation alone (exact 95% CI):
+                                                           Group  Total  Evaluable  Success n  Success %  95% CI low  95% CI high                  n (%; 95% CI)  Not evaluable
+Observation only, followup=1 (txfail=0 AND persistent_disease=0)      1          1          1      100.0         2.5        100.0 1/1 (100.0%; 95% CI 2.5-100.0)              0
+*** WARNING: only 1 analyzable patient(s). The percentage is not a meaningful estimate; report as a case count. ***
+                                              Measure                                         Summary
+       Observation length (int_clinobs_length, weeks)                                             n=0
+time_res (months, presentation -> last known disease) n=1, median 7.0 mo (IQR 7.0-7.0), range 7.0-7.0
+                             time_res, successes only n=1, median 7.0 mo (IQR 7.0-7.0), range 7.0-7.0
+
+All observation-only patients (verbatim):
+record_id  redcap_repeat_instance  followup  txfail  persistent_disease  time_res  int_clinobs_length                                                               int_clinobs_rat failure_type txfail_done_lbl txfail_watch  in_primary_cohort  success
+   6224-5                     1.0       0.0     0.0                 NaN       NaN                12.0 Initially thought to be vascular malformation, then was improving on its own.                          NaN          NaN              False      NaN
+   6230-1                     1.0       NaN     NaN                 NaN       NaN                 NaN                                                                           NaN                          NaN          NaN              False      NaN
+  6233-14                     1.0       1.0     0.0                 0.0       7.0                 NaN                                                                           NaN                          NaN          NaN               True      1.0
+
+================================================================================
+S1: OBSERVATION AS FIRST INTERVENTION (later treatment allowed), followup = 1
+================================================================================
+                                        Group  Total  Evaluable  Success n  Success %  95% CI low  95% CI high                n (%; 95% CI)  Not evaluable
+      Observation instance success (txfail=0)      5          5          2       40.0         5.3         85.3 2/5 (40.0%; 95% CI 5.3-85.3)              0
+Composite (txfail=0 AND persistent_disease=0)      5          5          1       20.0         0.5         71.6 1/5 (20.0%; 95% CI 0.5-71.6)              0
+Observation length: n=4, median 7.5 wk (IQR 6.5-12.0), range 5.0-24.0
+record_id  txfail  persistent_disease  composite  int_clinobs_length                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             int_clinobs_rat                                              failure_type  txfail_done_lbl                         next_int                              went_on_to  time_res
+        3     1.0                 0.0        0.0                 7.0 The pulmonary and mediastinal findings are not dramatic enough for sarcoidosis, and I have reviewed these findings with our radiologists here.  Additionally, the pulmonary nodules are indistinct enough that a lung biopsy would probably not be helpful at this time.  In fact, it may be difficult to identify these nodules on thoracotomy.  The mediastinal lymph nodes could be biopsied but again they are not of a very dramatic size, and the yield from biopsy would probably be quite low.     I think the best approach would be to re-evaluate from a systemic point of view and have Dermatology again review the situation.  It appears at this point that her problem is more specific to the rash than to these pulmonary findings.  In addition, the findings on CT scan could be well-explained by her cold or flu one month ago, and I would think before going ahead with invasive procedures, a repeat CT scan in approximately four to six weeks would be advisable                               Overall lack of improvement New intervention       Incomplete excision/biopsy Antibiotics, Incomplete excision/biopsy     108.0
+ 6224-107     1.0                 0.0        0.0                 5.0                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         NaN Progression of discoloration; Overall lack of improvement New intervention                Complete excision                       Complete excision       2.0
+  6224-56     1.0                 0.0        0.0                 8.0                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         NaN                               Overall lack of improvement New intervention       Incomplete excision/biopsy              Incomplete excision/biopsy       2.0
+   6228-1     0.0                 1.0        0.0                24.0                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         proximity to facial nerve.  Spontaneous eruption with drainage.   Pus was cultured, positive for mycobacteria avium                                                                        NaN                      Antibiotics                             Antibiotics       NaN
+  6233-14     0.0                 0.0        1.0                 NaN                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         NaN                                                                        NaN No further intervention recorded              Nothing (observation only)       7.0
+
+================================================================================
+S2: EVERY OBSERVATION INSTANCE (instance level)
+================================================================================
+                    Group  Patients  Total  Evaluable  Success n  Success %  95% CI low  95% CI high                   n (%; 95% CI)  Not evaluable
+All observation instances        18     18         17         10       58.8        32.9         81.6 10/17 (58.8%; 95% CI 32.9-81.6)              1
+       First intervention         8      8          7          3       42.9         9.9         81.6    3/7 (42.9%; 95% CI 9.9-81.6)              1
+    After prior treatment        10     10         10          7       70.0        34.8         93.3  7/10 (70.0%; 95% CI 34.8-93.3)              0
+                Group                          Observation length (weeks)                     time_res (months, patient-level)
+                  All n=15, median 12.0 wk (IQR 7.5-27.0), range 2.7-76.5 n=13, median 11.5 mo (IQR 7.0-20.0), range 2.0-108.0
+   Success (txfail=0) n=8, median 18.0 wk (IQR 11.5-40.8), range 2.7-76.5   n=7, median 18.0 mo (IQR 9.8-27.5), range 7.0-60.0
+   Failure (txfail=1)   n=7, median 8.0 wk (IQR 6.5-20.5), range 5.0-46.0   n=6, median 6.6 mo (IQR 3.0-16.8), range 2.0-108.0
+   First intervention   n=6, median 7.5 wk (IQR 6.2-11.0), range 5.0-24.0   n=4, median 4.5 mo (IQR 2.0-32.2), range 2.0-108.0
+After prior treatment n=9, median 25.0 wk (IQR 12.0-46.0), range 2.7-76.5   n=9, median 18.0 mo (IQR 8.0-20.0), range 6.2-60.0
+
+Rationale for observation documented in 12 of 18 instances (verbatim list in Excel sheet 'Observation rationale').
+
+Failed observation instances - type of failure:
+Failure type (txfail_spec, check all)  n  N failed    %
+              Progression of LAD size  1         7 14.3
+               Progression of fistula  0         7  0.0
+         Progression of discoloration  3         7 42.9
+          Overall lack of improvement  6         7 85.7
+                              New LAD  0         7  0.0
+                                Other  0         7  0.0
+
+What was done with failure (txfail_done):
+     txfail_done  n
+New intervention  7
+
+Next recorded intervention after each observation instance:
+txfail                            Failure  Success  txfail missing  Total
+next_int                                                                 
+Antibiotics                             0        1               0      1
+Complete excision                       4        0               0      4
+Incomplete excision/biopsy              3        0               0      3
+No further intervention recorded        0        9               1     10
+Total                                   7       10               1     18
+
+Failed observation instances (detail):
+record_id  redcap_repeat_instance              position  int_clinobs_length                                              failure_type  txfail_done_lbl txfail_watch                   next_int  persistent_disease
+        3                     1.0    First intervention                 7.0                               Overall lack of improvement New intervention          NaN Incomplete excision/biopsy                 0.0
+  6224-10                     3.0 After prior treatment                16.0     Progression of LAD size; Progression of discoloration New intervention          NaN          Complete excision                 0.0
+ 6224-107                     1.0    First intervention                 5.0 Progression of discoloration; Overall lack of improvement New intervention          NaN          Complete excision                 0.0
+  6224-56                     1.0    First intervention                 8.0                               Overall lack of improvement New intervention          NaN Incomplete excision/biopsy                 0.0
+  6224-69                     2.0 After prior treatment                25.0 Progression of discoloration; Overall lack of improvement New intervention          NaN          Complete excision                 0.0
+   6230-2                     1.0    First intervention                 6.0                               Overall lack of improvement New intervention          NaN Incomplete excision/biopsy                 NaN
+  6591-26                     5.0 After prior treatment                46.0                               Overall lack of improvement New intervention          NaN          Complete excision                 0.0
+
+================================================================================
+S3: WATCHFUL WAITING AFTER A FAILED INTERVENTION (txfail_done = 1)
+================================================================================
+Instances where failure was managed with watchful waiting: 43 in 40 patients
+next_int                    Antibiotics  Complete excision  Incomplete excision/biopsy  No further intervention recorded  Observation  Total
+failed_intervention                                                                                                                         
+Antibiotics                           6                  4                           2                                10            6     28
+Complete excision                     2                  0                           1                                 5            2     10
+Incomplete excision/biopsy            1                  1                           0                                 3            0      5
+Total                                 9                  5                           3                                18            8     43
+Verbatim txfail_watch text in Excel sheet 'Watchful waiting after failure'.

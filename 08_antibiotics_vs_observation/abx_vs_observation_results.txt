@@ -1,0 +1,85 @@
+Records (non-repeating rows): 446
+Excluded 'None of the above' only: 4
+
+=== COHORT ===
+                                               Step   n
+                                  Eligible patients 442
+            Patients with >=1 recorded intervention 432
+                   First intervention = observation   8
+                   First intervention = antibiotics 208
+                     First obs/abx AND followup = 1 196
+                                        Observation   5
+                                        Antibiotics 191
+                           Excluded: txfail missing   4
+  Excluded: txfail=0 but persistent_disease missing   0
+                       Analyzable (primary outcome) 192
+                                        Observation   5
+                                        Antibiotics 187
+
+*** WARNING: only 5 observation patients are analyzable. All comparisons are underpowered; adjusted models are exploratory. ***
+
+=== BASELINE CHARACTERISTICS ===
+                                     Variable                                    Observation                                     Antibiotics  p (Mann-Whitney)  Observation missing  Antibiotics missing  p (Fisher)
+                                  Age (years)  n=5, median 3.0 (IQR 1.0-3.0), range 1.0-12.0 n=186, median 2.0 (IQR 1.0-3.0), range 0.0-11.0            0.4885                  NaN                  NaN         NaN
+Symptom duration before presentation (months)  n=5, median 0.5 (IQR 0.0-3.0), range 0.0-24.0 n=174, median 0.1 (IQR 0.0-0.6), range 0.0-21.0            0.3780                  NaN                  NaN         NaN
+      Fistula, baseline PE (lymph_appear___7)                                     0/5 (0.0%)                                   14/187 (7.5%)               NaN                  0.0                  0.0      1.0000
+                              Fistula, any PE                                    2/5 (40.0%)                                  45/187 (24.1%)               NaN                  0.0                  0.0      0.5975
+                   Observation length (weeks) n=4, median 7.5 (IQR 6.5-12.0), range 5.0-24.0                                                               NaN                  NaN                  NaN         NaN
+      First antibiotic course length (months)                                                n=161, median 0.3 (IQR 0.2-0.5), range 0.0-14.0               NaN                  NaN                  NaN         NaN
+
+=== SUCCESS BY FIRST INTERVENTION (unadjusted) ===
+                                   Outcome       Group  Success n   N  Success %  95% CI low  95% CI high                n (%; 95% CI)
+Primary: txfail=0 AND persistent_disease=0 Observation          1   5       20.0         0.5         71.6 1/5 (20.0%; 95% CI 0.5-71.6)
+Primary: txfail=0 AND persistent_disease=0 Antibiotics          7 187        3.7         1.5          7.6 7/187 (3.7%; 95% CI 1.5-7.6)
+    Secondary: first-intervention txfail=0 Observation          2   5       40.0         5.3         85.3 2/5 (40.0%; 95% CI 5.3-85.3)
+    Secondary: first-intervention txfail=0 Antibiotics          7 187        3.7         1.5          7.6 7/187 (3.7%; 95% CI 1.5-7.6)
+
+                                   Outcome  OR (antibiotics vs observation)  95% CI low  95% CI high  Haldane correction  Fisher exact p  Chi-square p  Min expected count Test to report
+Primary: txfail=0 AND persistent_disease=0                            0.156       0.015        1.579               False          0.1935        0.5083                0.21         Fisher
+    Secondary: first-intervention txfail=0                            0.058       0.008        0.407               False          0.0182        0.0067                0.23         Fisher
+
+Next intervention after the first observation/antibiotic intervention:
+group                       Antibiotics  Observation  Total
+second_int_type                                            
+Antibiotics                          81            1     82
+Complete excision                    64            1     65
+Incomplete excision/biopsy           39            2     41
+None recorded                         2            1      3
+Observation                           1            0      1
+Total                               187            5    192
+
+=== MULTIVARIABLE LOGISTIC REGRESSION: success ~ antibiotics + age + priorsymp + fistula ===
+
+Fistula from baseline PE: complete cases n=179 (observation 5, antibiotics 174, successes 8)
+
+Fistula from any PE (sensitivity): complete cases n=179 (observation 5, antibiotics 174, successes 8)
+  Fistula definition                              Method                         Term    OR  95% CI low  95% CI high      p   n
+         baseline PE Standard ML (UNSTABLE - separation) Antibiotics (vs observation) 0.138       0.012        1.561 0.1096 179
+         baseline PE Standard ML (UNSTABLE - separation)               Age (per year) 0.887       0.571        1.380 0.5960 179
+         baseline PE Standard ML (UNSTABLE - separation) Symptom duration (per month) 0.925       0.537        1.595 0.7798 179
+         baseline PE Standard ML (UNSTABLE - separation)                      Fistula 0.000       0.000          inf 0.9998 179
+         baseline PE                     Firth penalized Antibiotics (vs observation) 0.129       0.014        1.218 0.0738 179
+         baseline PE                     Firth penalized               Age (per year) 0.935       0.667        1.310 0.6961 179
+         baseline PE                     Firth penalized Symptom duration (per month) 1.021       0.829        1.256 0.8473 179
+         baseline PE                     Firth penalized                      Fistula 1.051       0.066       16.793 0.9718 179
+any PE (sensitivity)                         Standard ML Antibiotics (vs observation) 0.104       0.008        1.301 0.0792 179
+any PE (sensitivity)                         Standard ML               Age (per year) 0.900       0.578        1.403 0.6427 179
+any PE (sensitivity)                         Standard ML Symptom duration (per month) 0.911       0.556        1.495 0.7134 179
+any PE (sensitivity)                         Standard ML                      Fistula 0.392       0.043        3.575 0.4062 179
+any PE (sensitivity)                     Firth penalized Antibiotics (vs observation) 0.108       0.011        1.046 0.0547 179
+any PE (sensitivity)                     Firth penalized               Age (per year) 0.947       0.669        1.341 0.7591 179
+any PE (sensitivity)                     Firth penalized Symptom duration (per month) 1.005       0.806        1.255 0.9618 179
+any PE (sensitivity)                     Firth penalized                      Fistula 0.579       0.103        3.244 0.5345 179
+Note: age is REDCap-calculated (rounded down years); priorsymp missing reduces the complete-case sample.
+
+=== TIME_RES (presentation -> last known disease identification, months) ===
+           Group                                  All analyzable                                  Success only time_res missing
+     Observation n=4, median 4.5 (IQR 2.0-32.2), range 2.0-108.0  n=1, median 7.0 (IQR 7.0-7.0), range 7.0-7.0                1
+     Antibiotics n=179, median 3.0 (IQR 1.5-6.0), range 0.2-65.8 n=6, median 5.0 (IQR 0.8-9.8), range 0.2-11.5                8
+Mann-Whitney U p                                          0.4003                                           1.0                 
+
+=== KAPLAN-MEIER: time to resolution (event = persistent_disease = 0; censored = 1) ===
+      Group   N Resolved (events) Censored (persistent disease) KM median time to resolution (months)
+Observation   4                 4                             0                                   2.0
+Antibiotics 179               176                             3                                   3.0
+   Log-rank                                          chi2=2.801                              p=0.0942

@@ -1,0 +1,60 @@
+Records (non-repeating rows): 446
+Excluded 'None of the above' only: 4
+
+=== COHORT ===
+                                                                  Step   n
+                                   Patients with >=1 complete excision 344
+                                                      A: Surgery alone 114
+                ...of which preop/postop abx was blank (counted as no) 107
+                                              B: Surgery + antibiotics 230
+  Had other procedures too (incomplete excision/biopsy or observation)  85
+                                               Excluded: followup != 1  46
+                         Excluded: txfail missing on complete excision  73
+                     Excluded: txfail=0 but persistent_disease missing   0
+                             Analyzable for success - A: Surgery alone  12
+                     Analyzable for success - B: Surgery + antibiotics 213
+                    Complications: excluded, follow-up form not filled  59
+
+=== TREATMENT SUCCESS (Fisher's exact; OR = B vs A) ===
+                                    Outcome                A: Surgery alone          B: Surgery + antibiotics  A %  B %  OR (B vs A)  95% CI low  95% CI high  Haldane correction  Fisher p
+Success (txfail=0 AND persistent_disease=0) 11/12 (91.7%; 95% CI 61.5-99.8) 174/213 (81.7%; 95% CI 75.8-86.6) 91.7 81.7        0.406       0.051        3.235               False    0.6978
+
+Reasons for non-success:
+                     Reason  A: Surgery alone  B: Surgery + antibiotics
+            txfail = 1 only                 0                        24
+persistent_disease = 1 only                 0                         9
+                       Both                 1                         6
+
+=== COMPLICATIONS (followup=1, follow-up form filled; any time during treatment) ===
+                        Outcome              A: Surgery alone         B: Surgery + antibiotics  A %  B %  OR (B vs A)  95% CI low  95% CI high  Haldane correction  Fisher p
+        Medication side effects  0/25 (0.0%; 95% CI 0.0-13.7)     9/214 (4.2%; 95% CI 1.9-7.8)  0.0  4.2        2.358       0.133       41.727                True    0.6032
+                        Fistula  1/25 (4.0%; 95% CI 0.1-20.4) 33/214 (15.4%; 95% CI 10.9-21.0)  4.0 15.4        4.376       0.572       33.468               False    0.2204
+        Unsatisfactory scarring  2/25 (8.0%; 95% CI 1.0-26.0)    11/214 (5.1%; 95% CI 2.6-9.0)  8.0  5.1        0.623       0.130        2.987               False    0.6323
+          Facial nerve weakness  2/25 (8.0%; 95% CI 1.0-26.0) 51/214 (23.8%; 95% CI 18.3-30.1)  8.0 23.8        3.598       0.820       15.787               False    0.0787
+                Frey's syndrome  0/25 (0.0%; 95% CI 0.0-13.7)     7/214 (3.3%; 95% CI 1.3-6.6)  0.0  3.3        1.843       0.102       33.240                True    1.0000
+               Any complication 4/25 (16.0%; 95% CI 4.5-36.1) 98/214 (45.8%; 95% CI 39.0-52.7) 16.0 45.8        4.435       1.473       13.359               False    0.0048
+Any surgical complication (2-5) 4/25 (16.0%; 95% CI 4.5-36.1) 93/214 (43.5%; 95% CI 36.7-50.4) 16.0 43.5        4.035       1.339       12.157               False    0.0090
+
+Facial nerve weakness type:
+group          A: Surgery alone  B: Surgery + antibiotics
+comp_fnd                                                 
+Not specified                 0                         2
+Permanent                     2                        13
+Transient                     0                        36
+
+=== TIME_RES (presentation -> last known disease identification) ===
+    Population                                  A: Surgery alone                            B: Surgery + antibiotics  Mann-Whitney p
+All followup=1 n=25, median 3.0 mo (IQR 2.0-6.0), range 1.0-12.0 n=204, median 3.0 mo (IQR 1.8-6.8), range 0.2-111.0          0.9515
+Successes only n=11, median 4.0 mo (IQR 2.0-6.4), range 1.0-12.0  n=173, median 2.8 mo (IQR 1.5-5.0), range 0.2-59.0          0.3645
+
+=== GROUP B: HOW ANTIBIOTICS WERE GIVEN (followup=1, txfail present) ===
+   Group B antibiotic exposure   N  Evaluable  Success             Success n (%; 95% CI)
+     Peri-op + separate course 161        161      130 130/161 (80.7%; 95% CI 73.8-86.5)
+Peri-op only (pre/postop flag)  15         15       12   12/15 (80.0%; 95% CI 51.9-95.7)
+          Separate course only  37         37       32   32/37 (86.5%; 95% CI 71.2-95.5)
+  Separate antibiotic course timing   n
+                    before excision 128
+before excision + on/after excision  42
+                  on/after excision  21
+                 No separate course  15
+                       date unknown   7

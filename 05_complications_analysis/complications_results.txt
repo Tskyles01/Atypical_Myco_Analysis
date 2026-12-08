@@ -1,124 +1,220 @@
-Records (non-repeating rows): 446
-Excluded 'None of the above' only: 4
+Non-repeating patient records: 446
+Excluded: only None of the above inclusion criterion: 4
 
-=== FOLLOW-UP STATUS ===
-                        Status   n    %
-    followup=1 (had follow-up) 375 84.8
-followup=0 (lost to follow-up)  35  7.9
-                followup blank  32  7.2
+=== ENTIRE TREATMENT COURSE GROUPS (all eligible patients) ===
+course_group
+Multiple interventions             290
+Complete excision only             125
+No intervention recorded            10
+Incomplete excision/biopsy only     10
+Antibiotics only                     4
+Observation only                     3
 
-Complication denominator (followup=1): N = 375
-Note: comp___* are recorded at last follow-up; not attributable to a specific intervention.
+Follow-up patients (complication denominator): 375
+Note: complications recorded at last follow-up, any time during treatment; not attributable to individual interventions.
 
-=== OVERALL COMPLICATION RATES (exact Clopper-Pearson 95% CI) ===
+=== OVERALL COMPLICATION RATES ===
            Complication   n   N    %  95% CI low  95% CI high                     n (%; 95% CI)
-Medication side effects  14 375  3.7         2.1          6.2     14/375 (3.7%; 95% CI 2.1-6.2)
-                Fistula  40 375 10.7         7.7         14.2   40/375 (10.7%; 95% CI 7.7-14.2)
-Unsatisfactory scarring  20 375  5.3         3.3          8.1     20/375 (5.3%; 95% CI 3.3-8.1)
-  Facial nerve weakness  59 375 15.7        12.2         19.8  59/375 (15.7%; 95% CI 12.2-19.8)
-        Frey's syndrome   7 375  1.9         0.8          3.8      7/375 (1.9%; 95% CI 0.8-3.8)
-       Any complication 124 375 33.1        28.3         38.1 124/375 (33.1%; 95% CI 28.3-38.1)
+Medication side effects  14 375  3.7    2.055812     6.184618     14/375 (3.7%; 95% CI 2.1-6.2)
+                Fistula  40 375 10.7    7.730472    14.240986   40/375 (10.7%; 95% CI 7.7-14.2)
+Unsatisfactory scarring  20 375  5.3    3.287808     8.116958     20/375 (5.3%; 95% CI 3.3-8.1)
+  Facial nerve weakness  59 375 15.7   12.197824    19.820478  59/375 (15.7%; 95% CI 12.2-19.8)
+        Frey's syndrome   7 375  1.9    0.753709     3.808072      7/375 (1.9%; 95% CI 0.8-3.8)
+       Any complication 124 375 33.1   28.322026    38.081203 124/375 (33.1%; 95% CI 28.3-38.1)
 
-=== FACIAL NERVE WEAKNESS: PERMANENT vs TRANSIENT ===
-                 Type  n  of facial nerve weakness (N)                   n (%; 95% CI)  % of whole cohort (N=375)
-            Permanent 16                            59 16/59 (27.1%; 95% CI 16.4-40.3)                        4.3
-            Transient 41                            59 41/59 (69.5%; 95% CI 56.1-80.8)                       10.9
-Not specified (blank)  2                            59    2/59 (3.4%; 95% CI 0.4-11.7)                        0.5
+=== TRANSIENT FACIAL NERVE DURATION ===
+           Set                                                  Summary
+Explicit units n=25, median 2.25, IQR 1.00-4.00, range 0.03-8.00 months
+   All codable n=32, median 2.12, IQR 1.28-4.00, range 0.03-8.00 months
+   Not codable                                                  9 of 41
 
-Transient weakness - recorded duration (free text) and months:
-record_id              first_int_lbl                                                                                                                                                                                                 comp_fnd_trans  months                parse_note
-        5                Antibiotics                                                                                                                                                                                                            NaN     NaN                     blank
-        8                Antibiotics                                                                                                                                                                                                           2.33    2.33 unitless (assumed months)
-       13                Antibiotics                                                                                                                                                                                                          1 day    0.03                    parsed
-       18                Antibiotics                                                                                                                                                                                                            NaN     NaN                     blank
-       19                Antibiotics                                                                                                                                                                                                        3 weeks    0.69                    parsed
-   6224-3                Antibiotics                                                                                                                                                                                                        13 days    0.43                    parsed
-   6224-6                Antibiotics Undetermined if completely resolved, no future f/u appts; note says "she has some mild right marginal branch weakness, but does have some motion so I think the chances of recovery of function are excellent"     NaN               not codable
-  6224-16 Incomplete excision/biopsy                                                                                                                                                                                                            NaN     NaN                     blank
-  6224-20 Incomplete excision/biopsy                                                                                                                                                                            <5 months until complete resolution    5.00                    parsed
-  6224-29          Complete excision                                                                                                                                                                                                       2 months    2.00                    parsed
-  6224-30                Antibiotics                                                                                                                                                                                                        6 weeks    1.38                    parsed
-  6224-33          Complete excision                                                                                                                                                                                                       4 months    4.00                    parsed
-  6224-37                Antibiotics                                                                                                                                                                                                     2.5 months    2.50                    parsed
-  6224-39          Complete excision                                                                                                                                                                                                       5 months    5.00                    parsed
-  6224-42                Antibiotics                                                                                                                                                                                                            .75    0.75 unitless (assumed months)
-  6224-60                Antibiotics                                                                                                                                                                                                       3 months    3.00                    parsed
-  6224-72                Antibiotics                                                                                                                                                                                                            NaN     NaN                     blank
-  6224-81 Incomplete excision/biopsy                                                                                                                                                                                                       <1 month    1.00                    parsed
-  6224-82          Complete excision                                                                                                                                                                                                              6    6.00 unitless (assumed months)
-  6224-83 Incomplete excision/biopsy                                                                                                                                                                                                    2.25 months    2.25                    parsed
-  6224-87                Antibiotics                                                                                                                                                                                                              2    2.00 unitless (assumed months)
-  6224-92                Antibiotics                                                                                                                                                                                                              2    2.00 unitless (assumed months)
-  6224-96                Antibiotics                                                                                                                                                                                                              4    4.00 unitless (assumed months)
-  6224-99                Antibiotics                                                                                                                                                                                                              2    2.00 unitless (assumed months)
- 6224-108                Antibiotics                                                                                             end date not documented, but has been improving since surgery. In 4/22 peds visit facial weakness is not mentioned     NaN               not codable
- 6224-114                Antibiotics                                                                                                                                                                                                       4 months    4.00                    parsed
- 6224-117                Antibiotics                                                                                                                                                                                                        3 weeks    0.69                    parsed
-   6229-2          Complete excision                                                                                                                                                                                                   Not reported     NaN               not codable
-  6229-51                Antibiotics                                                                                                                                                                                                       8 months    8.00                    parsed
-  6229-53                Antibiotics                                                                                                                                                                                                       7 months    7.00                    parsed
-   6591-1                Antibiotics                                                                                                                                                                                                       4 months    4.00                    parsed
-   6591-2                Antibiotics                                                                                                                                                                                                        3 weeks    0.69                    parsed
-   6591-3                Antibiotics                                                                                                                                                                                                        2 weeks    0.46                    parsed
-   6591-5                Antibiotics                                                                                                                                                                                                        6 weeks    1.38                    parsed
-  6591-12                Antibiotics                                                                                                                                                                                                        unknown     NaN               not codable
-  6591-16 Incomplete excision/biopsy                                                                                                                                                                                                     5.5 months    5.50                    parsed
-  6591-17                Antibiotics                                                                                                                                                                                                       3 months    3.00                    parsed
-  6591-27                Antibiotics                                                                                                                                                                                                         unsure     NaN               not codable
-  6591-30          Complete excision                                                                                                                                                                                                       2 months    2.00                    parsed
-  6591-31 Incomplete excision/biopsy                                                                                                                                                                                                       2 months    2.00                    parsed
-  6591-33                Antibiotics                                                                                                                                                                                                       6 months    6.00                    parsed
+=== UNCODABLE RESPONSES ===
+record_id           course_group                                                                                                                                                                                                 comp_fnd_trans  parse_note
+        5 Multiple interventions                                                                                                                                                                                                        (blank)       blank
+       18 Multiple interventions                                                                                                                                                                                                        (blank)       blank
+   6224-6 Multiple interventions Undetermined if completely resolved, no future f/u appts; note says "she has some mild right marginal branch weakness, but does have some motion so I think the chances of recovery of function are excellent" not codable
+  6224-16 Multiple interventions                                                                                                                                                                                                        (blank)       blank
+  6224-72 Multiple interventions                                                                                                                                                                                                        (blank)       blank
+ 6224-108 Multiple interventions                                                                                             end date not documented, but has been improving since surgery. In 4/22 peds visit facial weakness is not mentioned not codable
+   6229-2 Multiple interventions                                                                                                                                                                                                   Not reported not codable
+  6591-12 Multiple interventions                                                                                                                                                                                                        unknown not codable
+  6591-27 Multiple interventions                                                                                                                                                                                                         unsure not codable
 
-Duration, explicit units only: n=25, median 2.2 mo (IQR 1.0-4.0), range 0.0-8.0
-Duration, all codable (unitless = months): n=32, median 2.1 mo (IQR 1.3-4.0), range 0.0-8.0
-Transient with no codable duration: 9 of 41
+=== FOUR-GROUP COMPARISON ===
+Comparison N: 371  | observation only excluded: 1 | no intervention excluded: 3
+           Complication      Antibiotics only (N=2) Incomplete excision/biopsy only (N=10) Complete excision only (N=90)    Multiple interventions (N=269)  p (overall)                                                      Test
+Medication side effects 0/2 (0.0%; 95% CI 0.0-84.2)           0/10 (0.0%; 95% CI 0.0-30.8)   0/90 (0.0%; 95% CI 0.0-4.0)     14/269 (5.2%; 95% CI 2.9-8.6) 1.376415e-01 Chi-square (sparse expected counts; interpret cautiously)
+                Fistula 0/2 (0.0%; 95% CI 0.0-84.2)           0/10 (0.0%; 95% CI 0.0-30.8)   1/90 (1.1%; 95% CI 0.0-6.0)  39/269 (14.5%; 95% CI 10.5-19.3) 2.821110e-03 Chi-square (sparse expected counts; interpret cautiously)
+Unsatisfactory scarring 0/2 (0.0%; 95% CI 0.0-84.2)           0/10 (0.0%; 95% CI 0.0-30.8)   1/90 (1.1%; 95% CI 0.0-6.0)    19/269 (7.1%; 95% CI 4.3-10.8) 1.453074e-01 Chi-square (sparse expected counts; interpret cautiously)
+  Facial nerve weakness 0/2 (0.0%; 95% CI 0.0-84.2)          1/10 (10.0%; 95% CI 0.3-44.5)   2/90 (2.2%; 95% CI 0.3-7.8)  56/269 (20.8%; 95% CI 16.1-26.2) 4.209280e-04 Chi-square (sparse expected counts; interpret cautiously)
+        Frey's syndrome 0/2 (0.0%; 95% CI 0.0-84.2)           0/10 (0.0%; 95% CI 0.0-30.8)   0/90 (0.0%; 95% CI 0.0-4.0)      7/269 (2.6%; 95% CI 1.1-5.3) 4.393242e-01 Chi-square (sparse expected counts; interpret cautiously)
+       Any complication 0/2 (0.0%; 95% CI 0.0-84.2)          1/10 (10.0%; 95% CI 0.3-44.5)  4/90 (4.4%; 95% CI 1.2-11.0) 119/269 (44.2%; 95% CI 38.2-50.4) 3.692522e-11 Chi-square (sparse expected counts; interpret cautiously)
+Saved: fig1_followup_status.png
+Saved: fig2_overall_complication_rates.png
+Saved: fig3_facial_nerve_type.png
+Saved: fig4_transient_FN_duration.png
+Saved: fig5_complications_by_treatment_course.png
+Saved: fig6_any_complication_by_treatment_course.png
+Saved: fig7_FN_duration_not_codable.png
 
-=== COMPLICATIONS BY FIRST INTERVENTION TYPE ===
-(Excluded: 3 with no int_type recorded)
-           Complication   Clinical observation (N=5)              Antibiotics (N=191) Incomplete excision/biopsy (N=60)        Complete excision (N=116)  p (overall)                                                Test
-Medication side effects 1/5 (20.0%; 95% CI 0.5-71.6)     9/191 (4.7%; 95% CI 2.2-8.8)      3/60 (5.0%; 95% CI 1.0-13.9)     1/116 (0.9%; 95% CI 0.0-4.7)       0.0699 Chi-square (>20% expected <5; interpret cautiously)
-                Fistula  0/5 (0.0%; 95% CI 0.0-52.2)  27/191 (14.1%; 95% CI 9.5-19.9)      5/60 (8.3%; 95% CI 2.8-18.4)    8/116 (6.9%; 95% CI 3.0-13.1)       0.1686 Chi-square (>20% expected <5; interpret cautiously)
-Unsatisfactory scarring  0/5 (0.0%; 95% CI 0.0-52.2)   11/191 (5.8%; 95% CI 2.9-10.1)     8/60 (13.3%; 95% CI 5.9-24.6)     1/116 (0.9%; 95% CI 0.0-4.7)       0.0060 Chi-square (>20% expected <5; interpret cautiously)
-  Facial nerve weakness  0/5 (0.0%; 95% CI 0.0-52.2) 40/191 (20.9%; 95% CI 15.4-27.4)     9/60 (15.0%; 95% CI 7.1-26.6)   10/116 (8.6%; 95% CI 4.2-15.3)       0.0264 Chi-square (>20% expected <5; interpret cautiously)
-        Frey's syndrome  0/5 (0.0%; 95% CI 0.0-52.2)     4/191 (2.1%; 95% CI 0.6-5.3)      3/60 (5.0%; 95% CI 1.0-13.9)     0/116 (0.0%; 95% CI 0.0-3.1)       0.1370 Chi-square (>20% expected <5; interpret cautiously)
-       Any complication 1/5 (20.0%; 95% CI 0.5-71.6) 81/191 (42.4%; 95% CI 35.3-49.8)   23/60 (38.3%; 95% CI 26.1-51.8) 19/116 (16.4%; 95% CI 10.2-24.4)       0.0000 Chi-square (>20% expected <5; interpret cautiously)
+=== ANALYSIS 1: DEFINITIVE TREATMENT (DESCRIPTIVE) ===
+                                           Group            Complication   n   N  Rate (%)  95% CI low  95% CI high                     n (%; 95% CI)
+                        Complete excision (ever) Medication side effects   9 298  3.020134    1.390110     5.655546      9/298 (3.0%; 95% CI 1.4-5.7)
+                        Complete excision (ever)                 Fistula  34 298 11.409396    8.032033    15.577344   34/298 (11.4%; 95% CI 8.0-15.6)
+                        Complete excision (ever) Unsatisfactory scarring  13 298  4.362416    2.342939     7.344344     13/298 (4.4%; 95% CI 2.3-7.3)
+                        Complete excision (ever)   Facial nerve weakness  53 298 17.785235   13.615403    22.608953  53/298 (17.8%; 95% CI 13.6-22.6)
+                        Complete excision (ever)         Frey's syndrome   7 298  2.348993    0.949514     4.779724      7/298 (2.3%; 95% CI 0.9-4.8)
+                        Complete excision (ever)        Any complication 102 298 34.228188   28.854123    39.919497 102/298 (34.2%; 95% CI 28.9-39.9)
+Incomplete excision/biopsy; no complete excision Medication side effects   4  68  5.882353    1.625816    14.381783      4/68 (5.9%; 95% CI 1.6-14.4)
+Incomplete excision/biopsy; no complete excision                 Fistula   6  68  8.823529    3.307248    18.222320      6/68 (8.8%; 95% CI 3.3-18.2)
+Incomplete excision/biopsy; no complete excision Unsatisfactory scarring   6  68  8.823529    3.307248    18.222320      6/68 (8.8%; 95% CI 3.3-18.2)
+Incomplete excision/biopsy; no complete excision   Facial nerve weakness   6  68  8.823529    3.307248    18.222320      6/68 (8.8%; 95% CI 3.3-18.2)
+Incomplete excision/biopsy; no complete excision         Frey's syndrome   0  68  0.000000    0.000000     5.280304       0/68 (0.0%; 95% CI 0.0-5.3)
+Incomplete excision/biopsy; no complete excision        Any complication  21  68 30.882353   20.236348    43.256084   21/68 (30.9%; 95% CI 20.2-43.3)
+                  Antibiotics; no surgery/biopsy Medication side effects   1   5 20.000000    0.505076    71.641794      1/5 (20.0%; 95% CI 0.5-71.6)
+                  Antibiotics; no surgery/biopsy                 Fistula   0   5  0.000000    0.000000    52.182375       0/5 (0.0%; 95% CI 0.0-52.2)
+                  Antibiotics; no surgery/biopsy Unsatisfactory scarring   1   5 20.000000    0.505076    71.641794      1/5 (20.0%; 95% CI 0.5-71.6)
+                  Antibiotics; no surgery/biopsy   Facial nerve weakness   0   5  0.000000    0.000000    52.182375       0/5 (0.0%; 95% CI 0.0-52.2)
+                  Antibiotics; no surgery/biopsy         Frey's syndrome   0   5  0.000000    0.000000    52.182375       0/5 (0.0%; 95% CI 0.0-52.2)
+                  Antibiotics; no surgery/biopsy        Any complication   1   5 20.000000    0.505076    71.641794      1/5 (20.0%; 95% CI 0.5-71.6)
+                                Observation only Medication side effects   0   1  0.000000    0.000000    97.500000       0/1 (0.0%; 95% CI 0.0-97.5)
+                                Observation only                 Fistula   0   1  0.000000    0.000000    97.500000       0/1 (0.0%; 95% CI 0.0-97.5)
+                                Observation only Unsatisfactory scarring   0   1  0.000000    0.000000    97.500000       0/1 (0.0%; 95% CI 0.0-97.5)
+                                Observation only   Facial nerve weakness   0   1  0.000000    0.000000    97.500000       0/1 (0.0%; 95% CI 0.0-97.5)
+                                Observation only         Frey's syndrome   0   1  0.000000    0.000000    97.500000       0/1 (0.0%; 95% CI 0.0-97.5)
+                                Observation only        Any complication   0   1  0.000000    0.000000    97.500000       0/1 (0.0%; 95% CI 0.0-97.5)
+                        No recorded intervention Medication side effects   0   3  0.000000    0.000000    70.759823       0/3 (0.0%; 95% CI 0.0-70.8)
+                        No recorded intervention                 Fistula   0   3  0.000000    0.000000    70.759823       0/3 (0.0%; 95% CI 0.0-70.8)
+                        No recorded intervention Unsatisfactory scarring   0   3  0.000000    0.000000    70.759823       0/3 (0.0%; 95% CI 0.0-70.8)
+                        No recorded intervention   Facial nerve weakness   0   3  0.000000    0.000000    70.759823       0/3 (0.0%; 95% CI 0.0-70.8)
+                        No recorded intervention         Frey's syndrome   0   3  0.000000    0.000000    70.759823       0/3 (0.0%; 95% CI 0.0-70.8)
+                        No recorded intervention        Any complication   0   3  0.000000    0.000000    70.759823       0/3 (0.0%; 95% CI 0.0-70.8)
+Saved: fig8_complications_by_definitive_treatment.png
 
-=== PAIRWISE FISHER vs COMPLETE EXCISION (Holm-adjusted within each complication) ===
-           Complication                                      Comparison  OR (Fisher)  p raw  p Holm
-Medication side effects       Clinical observation vs Complete excision        28.75 0.0813  0.2438
-Medication side effects                Antibiotics vs Complete excision         5.69 0.0960  0.2438
-Medication side effects Incomplete excision/biopsy vs Complete excision         6.05 0.1154  0.2438
-                Fistula       Clinical observation vs Complete excision         0.00 1.0000  1.0000
-                Fistula                Antibiotics vs Complete excision         2.22 0.0639  0.1916
-                Fistula Incomplete excision/biopsy vs Complete excision         1.23 0.7655  1.0000
-Unsatisfactory scarring       Clinical observation vs Complete excision         0.00 1.0000  1.0000
-Unsatisfactory scarring                Antibiotics vs Complete excision         7.03 0.0345  0.0689
-Unsatisfactory scarring Incomplete excision/biopsy vs Complete excision        17.69 0.0009  0.0026
-  Facial nerve weakness       Clinical observation vs Complete excision         0.00 1.0000  1.0000
-  Facial nerve weakness                Antibiotics vs Complete excision         2.81 0.0042  0.0125
-  Facial nerve weakness Incomplete excision/biopsy vs Complete excision         1.87 0.2087  0.4174
-        Frey's syndrome       Clinical observation vs Complete excision          NaN 1.0000  1.0000
-        Frey's syndrome                Antibiotics vs Complete excision          inf 0.3012  0.6023
-        Frey's syndrome Incomplete excision/biopsy vs Complete excision          inf 0.0383  0.1149
-       Any complication       Clinical observation vs Complete excision         1.28 1.0000  1.0000
-       Any complication                Antibiotics vs Complete excision         3.76 0.0000  0.0000
-       Any complication Incomplete excision/biopsy vs Complete excision         3.17 0.0025  0.0050
+=== ANALYSIS 2: COMPLETE EXCISION, PRIOR BIOPSY ===
+prior_biopsy_group
+No prior biopsy         225
+Prior biopsy             69
+Timing indeterminate      4
+          Group            Complication  n   N  Rate (%)  95% CI low  95% CI high                    n (%; 95% CI)
+No prior biopsy Medication side effects  4 225  1.777778    0.486456     4.489014     4/225 (1.8%; 95% CI 0.5-4.5)
+No prior biopsy                 Fistula 20 225  8.888889    5.514265    13.394259   20/225 (8.9%; 95% CI 5.5-13.4)
+No prior biopsy Unsatisfactory scarring  5 225  2.222222    0.725396     5.109450     5/225 (2.2%; 95% CI 0.7-5.1)
+No prior biopsy   Facial nerve weakness 35 225 15.555556   11.080460    20.964245 35/225 (15.6%; 95% CI 11.1-21.0)
+No prior biopsy         Frey's syndrome  3 225  1.333333    0.275814     3.846905     3/225 (1.3%; 95% CI 0.3-3.8)
+No prior biopsy        Any complication 63 225 28.000000   22.236217    34.353740 63/225 (28.0%; 95% CI 22.2-34.4)
+   Prior biopsy Medication side effects  4  69  5.797101    1.601916    14.182891     4/69 (5.8%; 95% CI 1.6-14.2)
+   Prior biopsy                 Fistula 13  69 18.840580   10.431217    30.060423  13/69 (18.8%; 95% CI 10.4-30.1)
+   Prior biopsy Unsatisfactory scarring  8  69 11.594203    5.140656    21.573252    8/69 (11.6%; 95% CI 5.1-21.6)
+   Prior biopsy   Facial nerve weakness 18  69 26.086957   16.251608    38.059621  18/69 (26.1%; 95% CI 16.3-38.1)
+   Prior biopsy         Frey's syndrome  4  69  5.797101    1.601916    14.182891     4/69 (5.8%; 95% CI 1.6-14.2)
+   Prior biopsy        Any complication 38  69 55.072464   42.618579    67.077015  38/69 (55.1%; 95% CI 42.6-67.1)
+           Complication  p (overall)           Test
+Medication side effects     0.090808 Fisher's exact
+                Fistula     0.029055 Fisher's exact
+Unsatisfactory scarring     0.002991 Fisher's exact
+  Facial nerve weakness     0.050982 Fisher's exact
+        Frey's syndrome     0.055075 Fisher's exact
+       Any complication     0.000073 Fisher's exact
+Saved: fig9_complete_excision_prior_biopsy.png
 
-=== FACIAL NERVE TYPE BY FIRST INTERVENTION ===
-type                        Not specified (blank)  Permanent  Transient
-first_int_lbl                                                          
-Antibiotics                                     1         10         29
-Complete excision                               1          3          6
-Incomplete excision/biopsy                      0          3          6
+=== ANALYSIS 3: COMPLETE EXCISION, PRIOR ANTIBIOTICS ===
+prior_antibiotic_group
+Prior antibiotics       164
+No prior antibiotics    110
+Timing indeterminate     24
+               Group            Complication  n   N  Rate (%)  95% CI low  95% CI high                    n (%; 95% CI)
+No prior antibiotics Medication side effects  0 110  0.000000    0.000000     3.297919     0/110 (0.0%; 95% CI 0.0-3.3)
+No prior antibiotics                 Fistula  3 110  2.727273    0.566000     7.763677     3/110 (2.7%; 95% CI 0.6-7.8)
+No prior antibiotics Unsatisfactory scarring  2 110  1.818182    0.220954     6.413754     2/110 (1.8%; 95% CI 0.2-6.4)
+No prior antibiotics   Facial nerve weakness  9 110  8.181818    3.809592    14.963936    9/110 (8.2%; 95% CI 3.8-15.0)
+No prior antibiotics         Frey's syndrome  2 110  1.818182    0.220954     6.413754     2/110 (1.8%; 95% CI 0.2-6.4)
+No prior antibiotics        Any complication 15 110 13.636364    7.837625    21.492013  15/110 (13.6%; 95% CI 7.8-21.5)
+   Prior antibiotics Medication side effects  9 164  5.487805    2.539772    10.161730    9/164 (5.5%; 95% CI 2.5-10.2)
+   Prior antibiotics                 Fistula 19 164 11.585366    7.121140    17.499680  19/164 (11.6%; 95% CI 7.1-17.5)
+   Prior antibiotics Unsatisfactory scarring 11 164  6.707317    3.395568    11.684187   11/164 (6.7%; 95% CI 3.4-11.7)
+   Prior antibiotics   Facial nerve weakness 43 164 26.219512   19.670529    33.648996 43/164 (26.2%; 95% CI 19.7-33.6)
+   Prior antibiotics         Frey's syndrome  5 164  3.048780    0.997195     6.971149     5/164 (3.0%; 95% CI 1.0-7.0)
+   Prior antibiotics        Any complication 74 164 45.121951   37.351938    53.071463 74/164 (45.1%; 95% CI 37.4-53.1)
+           Complication  p (overall)           Test
+Medication side effects 1.242466e-02 Fisher's exact
+                Fistula 1.100139e-02 Fisher's exact
+Unsatisfactory scarring 8.215609e-02 Fisher's exact
+  Facial nerve weakness 1.413671e-04 Fisher's exact
+        Frey's syndrome 7.055707e-01 Fisher's exact
+       Any complication 2.306034e-08 Fisher's exact
+Saved: fig10_complete_excision_prior_antibiotics.png
+Saved: fig5b_complications_treatment_combinations.png
+Saved: fig6b_any_complication_treatment_combinations.png
 
-=== TRANSIENT FN DURATION: NOT CODABLE INTO MONTHS (n=9 of 41) ===
-record_id                                                                                                                                                                                                 comp_fnd_trans  parse_note
-        5                                                                                                                                                                                                        (blank)       blank
-       18                                                                                                                                                                                                        (blank)       blank
-   6224-6 Undetermined if completely resolved, no future f/u appts; note says "she has some mild right marginal branch weakness, but does have some motion so I think the chances of recovery of function are excellent" not codable
-  6224-16                                                                                                                                                                                                        (blank)       blank
-  6224-72                                                                                                                                                                                                        (blank)       blank
- 6224-108                                                                                             end date not documented, but has been improving since surgery. In 4/22 peds visit facial weakness is not mentioned not codable
-   6229-2                                                                                                                                                                                                   Not reported not codable
-  6591-12                                                                                                                                                                                                        unknown not codable
-  6591-27                                                                                                                                                                                                         unsure not codable
+=== FIGURES 5b/6b: treatment_combinations ===
+N = 371 Excluded observation-only / no active treatment = 4
+                                      Group            Complication  n   N  Rate (%)  95% CI low  95% CI high                    n (%; 95% CI)
+                     Complete excision only Medication side effects  0  95  0.000000    0.000000     3.808608      0/95 (0.0%; 95% CI 0.0-3.8)
+                     Complete excision only                 Fistula  1  95  1.052632    0.026647     5.725698      1/95 (1.1%; 95% CI 0.0-5.7)
+                     Complete excision only Unsatisfactory scarring  1  95  1.052632    0.026647     5.725698      1/95 (1.1%; 95% CI 0.0-5.7)
+                     Complete excision only   Facial nerve weakness  2  95  2.105263    0.255982     7.398655      2/95 (2.1%; 95% CI 0.3-7.4)
+                     Complete excision only         Frey's syndrome  0  95  0.000000    0.000000     3.808608      0/95 (0.0%; 95% CI 0.0-3.8)
+                     Complete excision only        Any complication  4  95  4.210526    1.158965    10.430837     4/95 (4.2%; 95% CI 1.2-10.4)
+            Antibiotics + complete excision Medication side effects  4 128  3.125000    0.857894     7.807953     4/128 (3.1%; 95% CI 0.9-7.8)
+            Antibiotics + complete excision                 Fistula 18 128 14.062500    8.552323    21.311477  18/128 (14.1%; 95% CI 8.6-21.3)
+            Antibiotics + complete excision Unsatisfactory scarring  4 128  3.125000    0.857894     7.807953     4/128 (3.1%; 95% CI 0.9-7.8)
+            Antibiotics + complete excision   Facial nerve weakness 32 128 25.000000   17.770930    33.421443 32/128 (25.0%; 95% CI 17.8-33.4)
+            Antibiotics + complete excision         Frey's syndrome  3 128  2.343750    0.485970     6.696630     3/128 (2.3%; 95% CI 0.5-6.7)
+            Antibiotics + complete excision        Any complication 57 128 44.531250   35.749226    53.572091 57/128 (44.5%; 95% CI 35.7-53.6)
+      Biopsy/incomplete + complete excision Medication side effects  5  75  6.666667    2.199925    14.876048     5/75 (6.7%; 95% CI 2.2-14.9)
+      Biopsy/incomplete + complete excision                 Fistula 15  75 20.000000   11.648215    30.832609  15/75 (20.0%; 95% CI 11.6-30.8)
+      Biopsy/incomplete + complete excision Unsatisfactory scarring  8  75 10.666667    4.718995    19.940174    8/75 (10.7%; 95% CI 4.7-19.9)
+      Biopsy/incomplete + complete excision   Facial nerve weakness 19  75 25.333333   15.992982    36.700565  19/75 (25.3%; 95% CI 16.0-36.7)
+      Biopsy/incomplete + complete excision         Frey's syndrome  4  75  5.333333    1.472076    13.096081     4/75 (5.3%; 95% CI 1.5-13.1)
+      Biopsy/incomplete + complete excision        Any complication 41  75 54.666667   42.747891    66.205572  41/75 (54.7%; 95% CI 42.7-66.2)
+Biopsy/incomplete without complete excision Medication side effects  4  68  5.882353    1.625816    14.381783     4/68 (5.9%; 95% CI 1.6-14.4)
+Biopsy/incomplete without complete excision                 Fistula  6  68  8.823529    3.307248    18.222320     6/68 (8.8%; 95% CI 3.3-18.2)
+Biopsy/incomplete without complete excision Unsatisfactory scarring  6  68  8.823529    3.307248    18.222320     6/68 (8.8%; 95% CI 3.3-18.2)
+Biopsy/incomplete without complete excision   Facial nerve weakness  6  68  8.823529    3.307248    18.222320     6/68 (8.8%; 95% CI 3.3-18.2)
+Biopsy/incomplete without complete excision         Frey's syndrome  0  68  0.000000    0.000000     5.280304      0/68 (0.0%; 95% CI 0.0-5.3)
+Biopsy/incomplete without complete excision        Any complication 21  68 30.882353   20.236348    43.256084  21/68 (30.9%; 95% CI 20.2-43.3)
+                Antibiotics without surgery Medication side effects  1   5 20.000000    0.505076    71.641794     1/5 (20.0%; 95% CI 0.5-71.6)
+                Antibiotics without surgery                 Fistula  0   5  0.000000    0.000000    52.182375      0/5 (0.0%; 95% CI 0.0-52.2)
+                Antibiotics without surgery Unsatisfactory scarring  1   5 20.000000    0.505076    71.641794     1/5 (20.0%; 95% CI 0.5-71.6)
+                Antibiotics without surgery   Facial nerve weakness  0   5  0.000000    0.000000    52.182375      0/5 (0.0%; 95% CI 0.0-52.2)
+                Antibiotics without surgery         Frey's syndrome  0   5  0.000000    0.000000    52.182375      0/5 (0.0%; 95% CI 0.0-52.2)
+                Antibiotics without surgery        Any complication  1   5 20.000000    0.505076    71.641794     1/5 (20.0%; 95% CI 0.5-71.6)
+           Complication  p (overall)                                                      Test
+Medication side effects 3.941621e-02 Chi-square (sparse expected counts; interpret cautiously)
+                Fistula 1.087257e-03                                                Chi-square
+Unsatisfactory scarring 1.369428e-02 Chi-square (sparse expected counts; interpret cautiously)
+  Facial nerve weakness 5.070355e-06                                                Chi-square
+        Frey's syndrome 8.493901e-02 Chi-square (sparse expected counts; interpret cautiously)
+       Any complication 3.985755e-12                                                Chi-square
+Saved: fig5c_complications_most_definitive_treatment.png
+Saved: fig6c_any_complication_most_definitive_treatment.png
+
+=== FIGURES 5c/6c: most_definitive_treatment ===
+N = 371 Excluded observation-only / no active treatment = 4
+                                            Group            Complication   n   N  Rate (%)  95% CI low  95% CI high                     n (%; 95% CI)
+                                Complete excision Medication side effects   9 298  3.020134    1.390110     5.655546      9/298 (3.0%; 95% CI 1.4-5.7)
+                                Complete excision                 Fistula  34 298 11.409396    8.032033    15.577344   34/298 (11.4%; 95% CI 8.0-15.6)
+                                Complete excision Unsatisfactory scarring  13 298  4.362416    2.342939     7.344344     13/298 (4.4%; 95% CI 2.3-7.3)
+                                Complete excision   Facial nerve weakness  53 298 17.785235   13.615403    22.608953  53/298 (17.8%; 95% CI 13.6-22.6)
+                                Complete excision         Frey's syndrome   7 298  2.348993    0.949514     4.779724      7/298 (2.3%; 95% CI 0.9-4.8)
+                                Complete excision        Any complication 102 298 34.228188   28.854123    39.919497 102/298 (34.2%; 95% CI 28.9-39.9)
+Biopsy/incomplete excision (no complete excision) Medication side effects   4  68  5.882353    1.625816    14.381783      4/68 (5.9%; 95% CI 1.6-14.4)
+Biopsy/incomplete excision (no complete excision)                 Fistula   6  68  8.823529    3.307248    18.222320      6/68 (8.8%; 95% CI 3.3-18.2)
+Biopsy/incomplete excision (no complete excision) Unsatisfactory scarring   6  68  8.823529    3.307248    18.222320      6/68 (8.8%; 95% CI 3.3-18.2)
+Biopsy/incomplete excision (no complete excision)   Facial nerve weakness   6  68  8.823529    3.307248    18.222320      6/68 (8.8%; 95% CI 3.3-18.2)
+Biopsy/incomplete excision (no complete excision)         Frey's syndrome   0  68  0.000000    0.000000     5.280304       0/68 (0.0%; 95% CI 0.0-5.3)
+Biopsy/incomplete excision (no complete excision)        Any complication  21  68 30.882353   20.236348    43.256084   21/68 (30.9%; 95% CI 20.2-43.3)
+                      Antibiotics without surgery Medication side effects   1   5 20.000000    0.505076    71.641794      1/5 (20.0%; 95% CI 0.5-71.6)
+                      Antibiotics without surgery                 Fistula   0   5  0.000000    0.000000    52.182375       0/5 (0.0%; 95% CI 0.0-52.2)
+                      Antibiotics without surgery Unsatisfactory scarring   1   5 20.000000    0.505076    71.641794      1/5 (20.0%; 95% CI 0.5-71.6)
+                      Antibiotics without surgery   Facial nerve weakness   0   5  0.000000    0.000000    52.182375       0/5 (0.0%; 95% CI 0.0-52.2)
+                      Antibiotics without surgery         Frey's syndrome   0   5  0.000000    0.000000    52.182375       0/5 (0.0%; 95% CI 0.0-52.2)
+                      Antibiotics without surgery        Any complication   1   5 20.000000    0.505076    71.641794      1/5 (20.0%; 95% CI 0.5-71.6)
+           Complication  p (overall)                                                      Test
+Medication side effects     0.085259 Chi-square (sparse expected counts; interpret cautiously)
+                Fistula     0.607333 Chi-square (sparse expected counts; interpret cautiously)
+Unsatisfactory scarring     0.117575 Chi-square (sparse expected counts; interpret cautiously)
+  Facial nerve weakness     0.117465 Chi-square (sparse expected counts; interpret cautiously)
+        Frey's syndrome     0.417333 Chi-square (sparse expected counts; interpret cautiously)
+       Any complication     0.708599 Chi-square (sparse expected counts; interpret cautiously)

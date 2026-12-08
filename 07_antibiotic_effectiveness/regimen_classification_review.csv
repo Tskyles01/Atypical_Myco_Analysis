@@ -1,0 +1,591 @@
+record_id,redcap_repeat_instance,seq,abx_course_no,int_dt,int_abx_regimen,ntm_drugs_found,empiric_drugs_found,regimen_class,regimen_class_sens,class_source,int_abx_length,int_abx_complete,int_abx_stop,stop_category,txfail,inst_success,prior_surgery,later_surgery,next_int
+10,1.0,1,1.0,2010-10-06,Augmentin 500mg po bid,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Antibiotics
+10,2.0,2,2.0,2010-10-25,"Keflex 250mg / 5mL, 1 tsp po bid",,cephalosporin,Empiric,Empiric,keyword,0.25,1.0,,,1.0,0.0,False,True,Complete excision
+11,1.0,1,1.0,2013-05-28,"Augmentin ES 600, 3.75mL po bid",,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,0.0,"Side effects (diarrhea), stopped after 5 days (half of prescribed course)",Adverse effect / intolerance,1.0,0.0,False,True,Complete excision
+12,1.0,1,1.0,2015-11-17,Augmentin 400 mg - 57mg/5mL ; 262mg po bid,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Complete excision
+13,1.0,1,1.0,2016-04-09,Clindamycin,,clindamycin,Empiric,Empiric,keyword,1.5,1.0,,,1.0,0.0,False,True,Antibiotics
+13,2.0,2,2.0,2016-06-09,Bactrim,,TMP-SMX,Empiric,Empiric,keyword,,0.0,"Lymph nodes had no response, rehospitalized and put on IV unasyn",Lack of response,1.0,0.0,False,True,Antibiotics
+13,3.0,3,3.0,2016-06-13,IV unasyn in hospital then take home course of levofloxacin,fluoroquinolone,ampicillin/unasyn,Mixed,Mixed,keyword,0.5,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+13,5.0,5,4.0,2016-07-10,"Azithromycin and rifampin, dosage unk, duration ""prolonged"" but exact not known",azithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,,0.0,"Added on amoxicillin after MRI showed fluid in middle ear spaces and sinuses    Later, developed diarrhea and vomiting, and mother chose to stop all abx because she did not feel the adenopathy was improving",Adverse effect / intolerance,1.0,0.0,True,True,Complete excision
+14,1.0,1,1.0,2016-08-20,"Unknown, just denoted as ""oral abx"" in history and further documentation unavailable",,,Unclassifiable,Unclassifiable,keyword,,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+14,3.0,3,2.0,2016-09-25,Clarithromycin,clarithromycin,,NTM-directed,NTM-directed,keyword,1.5,1.0,,,1.0,0.0,True,False,Antibiotics
+14,4.0,4,3.0,2016-10-01,"Clindamycin, unknown dosage and length of regimen (administered at the same time as the separately logged Clarithromycin)",clarithromycin,clindamycin,Mixed,Mixed,keyword,,1.0,,,1.0,0.0,True,False,No further intervention recorded
+16,1.0,1,1.0,2017-03-27,"Augmentin ES 600, 5 mL 2 times",,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,False,Observation
+17,1.0,1,1.0,2014-11-29,Amoxicillin 480mg (6mL) po bid,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Antibiotics
+17,2.0,2,2.0,2015-01-13,"Augmentin 250mg-62.5mg/5mL, 7.75mL po bid",,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Antibiotics
+17,3.0,3,3.0,2015-01-29,Clarithromycin 150mg po bid,clarithromycin,,NTM-directed,NTM-directed,keyword,1.0,1.0,,,1.0,0.0,False,True,Complete excision
+17,5.0,5,4.0,2015-02-26,Clarithromycin 150mg po bid,clarithromycin,,NTM-directed,NTM-directed,keyword,1.5,1.0,,,0.0,1.0,True,False,No further intervention recorded
+18,1.0,1,1.0,2019-11-11,Amoxicillin 720mg po bid,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.25,1.0,,,1.0,0.0,False,True,Antibiotics
+18,2.0,2,2.0,2019-11-25,"Augmentin ES 600-42.9 mg/5mL, 7.29mL po bid",,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Antibiotics
+18,3.0,3,3.0,2019-12-17,"Azithromycin 300mg po on day 1, followed by 150mg po for 4 more days.",azithromycin,,NTM-directed,Empiric,keyword,0.16,1.0,,,1.0,0.0,False,True,Complete excision
+19,1.0,1,1.0,2017-01-23,"Amoxicillin and then Clindamycin, dosage and length unknown    Note states that he only was able to take a couple of doses of amoxicillin",,amoxicillin/augmentin; clindamycin,Empiric,Empiric,keyword,,0.0,Patient would not take medication; could not give consistently,Adherence / administration,1.0,0.0,False,True,Complete excision
+2,1.0,1,1.0,2024-01-16, cefdinir,,cephalosporin,Empiric,Empiric,keyword,0.25,1.0,,,1.0,0.0,False,True,Antibiotics
+2,2.0,2,2.0,2024-01-24,Azithromycin ,azithromycin,,NTM-directed,Empiric,keyword,0.2,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+20,1.0,1,1.0,2017-11-03,"IV unasyn 1 dose in hospital; then augmentin 600-42.9 mg/5 mL, 3.75 mL po bid",,amoxicillin/augmentin; ampicillin/unasyn,Empiric,Empiric,keyword,0.6,1.0,,,1.0,0.0,False,True,Complete excision
+3,4.0,4,1.0,2002-01-22,Cipro 500 mg bid  Doxycycline 100 mg bid,fluoroquinolone,doxycycline,Mixed,Mixed,keyword,1.0,1.0,,,0.0,1.0,True,False,Antibiotics
+3,5.0,5,2.0,2002-03-07,Bactrim DS one bid  Biaxin 500 mg bid,clarithromycin,TMP-SMX,Mixed,Mixed,keyword,1.0,1.0,,,0.0,1.0,True,False,Antibiotics
+3,6.0,6,3.0,2002-05-14,Bactrim DS one bid  Biaxin 500 mg bid  Rifampin 500 mg bid,clarithromycin; rifamycin,TMP-SMX,Mixed,Mixed,keyword,1.5,1.0,,,0.0,1.0,True,False,No further intervention recorded
+5,1.0,1,1.0,2021-08-30,Bactrim 200-40 mg po bid,,TMP-SMX,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Antibiotics
+5,2.0,2,2.0,2021-09-09,"Augmentin 400-57 mg/5mL, 10mL po bid",,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6,1.0,1,1.0,2017-07-13,"Bactrim 200-40 mg / 5 mL, 3.5 mL oral bid",,TMP-SMX,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,False,Antibiotics
+6,2.0,2,2.0,2017-07-28,Bactrim,,TMP-SMX,Empiric,Empiric,keyword,0.5,1.0,,,1.0,0.0,False,False,No further intervention recorded
+6224-1,1.0,1,1.0,2018-10-19,Augmentin 540mg daily,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Complete excision
+6224-10,1.0,1,1.0,2018-01-20,"Ceftriaxone for 3 days, dosage unknown  Cefdinir for unknown period, unknown dosage",,cephalosporin,Empiric,Empiric,keyword,,0.0,Switched to Omnicef at some point,Regimen change (other/unspecified reason),1.0,0.0,False,True,Antibiotics
+6224-10,2.0,2,2.0,2018-02-21,Azithromycin 200mg/5 mL,azithromycin,,NTM-directed,Empiric,keyword,0.25,1.0,,,1.0,0.0,False,True,Observation
+6224-100,1.0,1,1.0,,Clindamycin  TMP-SMX  Unknown doses,,clindamycin; TMP-SMX,Empiric,Empiric,keyword,,,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6224-101,1.0,1,1.0,2012-09-24,Augmentin  Azithromycin,azithromycin,amoxicillin/augmentin,Mixed,Mixed,keyword,,,,,1.0,0.0,False,True,Complete excision
+6224-102,1.0,1,1.0,2008-11-01,Augmentin,,amoxicillin/augmentin,Empiric,Empiric,keyword,1.0,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-102,2.0,2,2.0,2008-12-01,"Cefalexin, dose and time unknown  Was switched to Biaxin ",clarithromycin,cephalosporin,Mixed,Mixed,keyword,,,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6224-102,5.0,5,3.0,2009-03-11,Clarithromycin 250mg bid  Ciprofloxacin 250 bid (pt did not take until 3-16-2009)  Rifampin 300mg qd (pt did not take until 3-16-2009 and stopped on 3/22/2009)  Unknown if regimen completed,clarithromycin; rifamycin; fluoroquinolone,,NTM-directed,NTM-directed,keyword,1.3,1.0,,,1.0,0.0,True,True,Complete excision
+6224-102,7.0,7,4.0,2009-01-16,Biaxin 200 mg BID,clarithromycin,,NTM-directed,NTM-directed,keyword,2.0,1.0,,,1.0,0.0,True,True,No further intervention recorded
+6224-103,1.0,1,1.0,2009-01-01,"Augmentin 5d unknown dosage   Clarithromycin and Prednisolone for 5d  Additional Abx  Unknown IV abx given acutely at time of presentation, unknown PO abx given outpatient.",clarithromycin,amoxicillin/augmentin,Mixed,Mixed,keyword,,,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6224-104,2.0,2,1.0,2008-10-01,"Clarithrymocyin  Ethambutol  Rifabutin  Unknown dosing, timing, length..",clarithromycin; rifamycin; ethambutol,,NTM-directed,NTM-directed,keyword,,,,,,,True,False,No further intervention recorded
+6224-106,1.0,1,1.0,2018-07-08,unasyn ( 200 mg/kg/day of ampicillin × 16 kg (Dosing Weight)),,ampicillin/unasyn,Empiric,Empiric,keyword,0.1,1.0,,,1.0,0.0,False,True,Complete excision
+6224-106,3.0,3,2.0,2018-07-20,"300 mg ethambutol, 125 mg clarithromycin",clarithromycin; ethambutol,,NTM-directed,NTM-directed,keyword,0.7,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6224-108,1.0,1,1.0,2021-11-03,Augmentin 400-57mg/5mL   320mg BID for 10 days,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-108,2.0,2,2.0,2021-12-16,clarithromycin 105mg BID for 4 days,clarithromycin,,NTM-directed,NTM-directed,keyword,0.1,1.0,,,1.0,0.0,False,True,Complete excision
+6224-109,2.0,2,1.0,2020-07-21,one dexamethasone 7mg injection  augmentin (dose unspecified),,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Complete excision
+6224-109,4.0,4,2.0,2020-07-28,clindamycin (dose unspecified),,clindamycin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-109,5.0,5,3.0,2020-08-20,azithromycin 60mg,azithromycin,,NTM-directed,Empiric,keyword,0.2,1.0,,,1.0,0.0,False,True,No further intervention recorded
+6224-11,1.0,1,1.0,2010-09-30,Augmentin ,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6224-110,1.0,1,1.0,2020-07-17,augmentin 37mg BID (10 days)  prednisolone 11.5mg QD (5 days),,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-110,2.0,2,2.0,2020-07-24,augmentin 37mg BID (10 days)  prednisolone 11.5mg QD (5 days),,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,1.0,,,0.0,1.0,False,True,Incomplete excision/biopsy
+6224-110,4.0,4,3.0,2020-09-01,"azithromycin (Zithromax) 200 MG/5ML suspension. Take 2.88 mL by mouth one time a day for 1 day, THEN 1.44 mL one time a day for 9 days.    amoxicillin-clavulanate (Augmentin) 600-42.9 MG/5ML suspension. Take 4.3 mL by mouth two times a day for 28 days. ",azithromycin,amoxicillin/augmentin,Mixed,Mixed,keyword,1.0,1.0,,,1.0,0.0,True,True,Complete excision
+6224-110,6.0,6,4.0,2020-11-11,"IV vancomycin - 60 hours    sulfamethoxazole-trimethoprim 200-40 MG/5ML oral suspension  Commonly known as: Bactrim, Septra   Dose: 8 mg/kg/day  8 mg/kg/day (6.1 mL), Oral, EVERY 12 HOURS (21 days), Shake well before taking.  For: Infection   ",,TMP-SMX; vancomycin,Empiric,Empiric,keyword,0.7,1.0,,,1.0,0.0,True,False,No further intervention recorded
+6224-111,1.0,1,1.0,2009-07-16,amoxicillin 30mg BID,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.25,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6224-112,1.0,1,1.0,2009-10-02,augmentin,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.5,1.0,,,1.0,0.0,False,True,Complete excision
+6224-113,1.0,1,1.0,2010-10-19,augmentin BID (1 week),,amoxicillin/augmentin,Empiric,Empiric,keyword,0.2,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6224-114,1.0,1,1.0,2009-09-24,"amoxicillin 400/5, 6 mL twice daily for 10 days",,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-114,2.0,2,2.0,2009-10-16, Zithromax 100 mg/5 mL 1 teaspoon today and then one-half  teaspoon on days 2 through 5,azithromycin,,NTM-directed,Empiric,keyword,0.2,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-114,3.0,3,3.0,2010-01-20,"Keflex 250 mg per 5 mL, 5 mL p.o. twice daily.",,cephalosporin,Empiric,Empiric,keyword,0.2,1.0,,,1.0,0.0,False,True,Complete excision
+6224-115,2.0,2,1.0,2009-12-25,augmentin (unspecified),,amoxicillin/augmentin,Empiric,Empiric,keyword,,,,,1.0,0.0,False,True,Complete excision
+6224-116,1.0,1,1.0,2010-04-06,Augmentin liquid 45 mg/kg  divided twice a day for 10 days,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Complete excision
+6224-117,1.0,1,1.0,2012-12-17,Augmentin 400-57 mg/5 mL suspension 4 mL by mouth every 12 hours.  Take medication for 10 days for lymphadenitis  ,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Complete excision
+6224-118,1.0,1,1.0,2009-10-28,amoxicillin 200 mg BID (length of time not specified),,amoxicillin/augmentin,Empiric,Empiric,keyword,,,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6224-118,3.0,3,2.0,2010-01-15,clarithromycin (further details unspecified),clarithromycin,,NTM-directed,NTM-directed,keyword,,,,,1.0,0.0,True,False,No further intervention recorded
+6224-119,1.0,1,1.0,2002-02-04,augmentin BID,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.2,1.0,,,1.0,0.0,False,False,Antibiotics
+6224-119,2.0,2,2.0,2002-03-12,clarithromycin 250 mg p.o. b.i.d. for the next ten days,clarithromycin,,NTM-directed,NTM-directed,keyword,0.3,1.0,,,0.0,1.0,False,False,No further intervention recorded
+6224-12,1.0,1,1.0,2010-11-06,cephalexin,,cephalosporin,Empiric,Empiric,keyword,,0.0,switched to Augmentin due to lack of response,Lack of response,1.0,0.0,False,True,Antibiotics
+6224-12,2.0,2,2.0,2010-11-08,Augmentin ,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,0.0,9/10 days  Patient refused last dose,Adherence / administration,1.0,0.0,False,True,Incomplete excision/biopsy
+6224-120,2.0,2,1.0,2005-07-11,moxifloxacin 400mg qd,fluoroquinolone,,NTM-directed,NTM-directed,keyword,1.0,1.0,,,1.0,0.0,True,True,Incomplete excision/biopsy
+6224-120,5.0,5,2.0,2005-05-30,Clindamycin IV 3 days  Azithromycin IV 4 days  3rd Gen Cephalosporin IV  d/c PO Azithromycin,azithromycin,cephalosporin; clindamycin,Mixed,Mixed,keyword,,,,,1.0,0.0,False,True,No further intervention recorded
+6224-121,1.0,1,1.0,2001-11-10,cephalosporin and Augmentin,,amoxicillin/augmentin; cephalosporin,Empiric,Empiric,keyword,,,,,1.0,0.0,True,True,Incomplete excision/biopsy
+6224-121,4.0,4,2.0,2004-01-05,zithromax,azithromycin,,NTM-directed,Empiric,keyword,1.5,1.0,,,,,True,True,Incomplete excision/biopsy
+6224-121,6.0,6,3.0,2005-04-14,"CLARITHROMYCIN E-R TABLET (BIAXIN XL): TABLET CR, 500 MG / 1 TAB, take 2 tab by mouth, EVERY  DAY, for 30 days  FOR: Antibiotic  SOURCE: Informm Rx START DATE: 04/14/05 STOP DATE: 08/12/05 FIRST RX DATE: 04/14/05    RIFAMPIN (RIFADIN): CAPSULE, 300 MG / 1 CAP, take 2 cap by mouth, EVERY DAY, for 30 doses  FOR: Antibiotic  SOURCE: Informm Rx START DATE: 04/14/05 STOP DATE: 08/12/05 FIRST RX DATE: 04/14/05    Electronically signed by UNKNOWN, PROVIDER at 05/04/2009 12:00 AM CDT   ",clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,1.0,1.0,,,1.0,0.0,True,False,Incomplete excision/biopsy
+6224-121,8.0,8,4.0,2005-05-09,Biaxin and rifampin,clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,6.0,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6224-122,1.0,1,1.0,2008-07-16,"augmentin 125 mg/5 mL, 7 mL every 8 hours for 10 days.",,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,0.0,Increased dose,Regimen change (other/unspecified reason),1.0,0.0,False,True,Antibiotics
+6224-122,2.0,2,2.0,2008-07-18, Augmentin to 250 mg per 5 mL three times a day for ten days,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-122,3.0,3,3.0,2008-07-23,IV clindamycin and bactrim,,clindamycin; TMP-SMX,Empiric,Empiric,keyword,0.0,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6224-122,5.0,5,4.0,2008-07-28,Trimethoprim/Sulfamethoxazole (Bactrim) 50mg by mouth twice daily for 14 days,,TMP-SMX,Empiric,Empiric,keyword,0.5,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6224-123,2.0,2,1.0,2008-05-07,bactrim,,TMP-SMX,Empiric,Empiric,keyword,0.5,1.0,,,0.0,1.0,True,False,Antibiotics
+6224-123,3.0,3,2.0,2008-05-28,"continue bactrim for at least a month, unclear when the pt. stopped antibiotic",,TMP-SMX,Empiric,Empiric,keyword,1.0,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6224-13,2.0,2,1.0,2021-10-08,"Augmentin 400-57/5mL, take 4mL po bid",,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,No further intervention recorded
+6224-14,1.0,1,1.0,2010-12-26,Augmentin,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,0.0,no improvement switched to Clindamycin,Lack of response,1.0,0.0,False,False,Antibiotics
+6224-14,2.0,2,2.0,2010-12-31,"Clindamycin 75mg/5ml, 5ml dose 3xdaily",,clindamycin,Empiric,Empiric,keyword,0.2,1.0,,,1.0,0.0,False,False,No further intervention recorded
+6224-15,1.0,1,1.0,2012-05-31,Augmentin 250 mg bid,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Complete excision
+6224-16,2.0,2,1.0,2011-02-25,Clarithromycin,clarithromycin,,NTM-directed,NTM-directed,keyword,,0.0,patient did not tolerate medication due to emesis,Other,1.0,0.0,True,False,Antibiotics
+6224-16,3.0,3,2.0,2010-11-16,Zithromax,azithromycin,,NTM-directed,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,No further intervention recorded
+6224-17,5.0,5,1.0,2019-06-05,"Imipenem 1g IV bid --> decreased to 750mg after 1 month  Amikacin 700mg Mon, Wed, and Fri --> upped to 1000mg after 1 month  Added tigecycline 50mg qd 3 weeks after the above two  ",amikacin; tigecycline; imipenem,,NTM-directed,NTM-directed,keyword,3.0,1.0,,,0.0,1.0,True,False,Antibiotics
+6224-17,6.0,6,2.0,2019-02-01,Penicillin  Metronidazole,,penicillin; metronidazole,Empiric,Empiric,keyword,,,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6224-18,1.0,1,1.0,2019-02-01,Augmentin ,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,0.0,Switch to IM Rocephin 500mg 1 dose,Regimen change (other/unspecified reason),1.0,0.0,False,True,Incomplete excision/biopsy
+6224-2,1.0,1,1.0,2012-04-19,Augmentin 200-28.5 mg/5 mL suspension 5 mL by mouth every 12 hours,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-2,2.0,2,2.0,2012-05-18,Biaxin 250 mg/5 mL suspension 2 mL by mouth two times a day.      ,clarithromycin,,NTM-directed,NTM-directed,keyword,0.5,1.0,,,1.0,0.0,False,True,Complete excision
+6224-2,4.0,4,3.0,2012-06-01,rifampin [RIFADIN] 50 mg/mL suspension 4 mL by mouth one time daily.,rifamycin,,NTM-directed,NTM-directed,keyword,0.5,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6224-20,2.0,2,1.0,2020-02-17,"Amoxicillin, dosage unknown, length of regimen unknown",,amoxicillin/augmentin,Empiric,Empiric,keyword,,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-20,3.0,3,2.0,2020-03-13,Augmentin 400-57mg/ml take 2.5ml BID,,amoxicillin/augmentin,Empiric,Empiric,keyword,1.5,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-20,4.0,4,3.0,2020-05-21,"Augmentin 400-57 mg/5mL, 2.5 mLs po bid",,amoxicillin/augmentin,Empiric,Empiric,keyword,0.5,0.0,"Switched to NTM specific antibiotics (rifampin, azithromycin)",Regimen change (other/unspecified reason),1.0,0.0,True,True,Antibiotics
+6224-20,5.0,5,4.0,2020-06-09,Azithromycin 118mg daily (10mg/kg/dose)  Rifampin 118mg daily (10mg/kg/dose),azithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,2.75,1.0,,,1.0,0.0,True,True,Complete excision
+6224-21,2.0,2,1.0,2014-12-01,Cefzil 150 mg po bid,,cephalosporin,Empiric,Empiric,keyword,0.25,1.0,,,1.0,0.0,True,True,Antibiotics
+6224-21,3.0,3,2.0,2015-01-09,"Omnicef 250mg/5mL, 3mL po qd",,cephalosporin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,True,True,Incomplete excision/biopsy
+6224-22,2.0,2,1.0,2011-03-16,Clarithromycin 250 mg per  5 cc to take 1.5 cc orally twice a day for 30 days with five refills  ,clarithromycin,,NTM-directed,NTM-directed,keyword,1.0,0.0,Mother stopped the antibiotics due to a lack of improvement.,Lack of response,1.0,0.0,True,True,Complete excision
+6224-22,4.0,4,2.0,2011-07-19,Bactrim 10 mg/kg/day divided q 12 hours of TMP,,TMP-SMX,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,True,True,No further intervention recorded
+6224-23,5.0,5,1.0,2011-04-20,IV Ceftriaxone  IV clindamycin,,cephalosporin; clindamycin,Empiric,Empiric,keyword,0.1,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-23,6.0,6,2.0,2011-04-22,Clindamycin,,clindamycin,Empiric,Empiric,keyword,0.75,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-23,7.0,7,3.0,2011-04-22,Azithromycin,azithromycin,,NTM-directed,Empiric,keyword,0.25,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-23,8.0,8,4.0,2011-05-06,Cefprozil,,cephalosporin,Empiric,Empiric,keyword,0.25,1.0,,,1.0,0.0,False,True,No further intervention recorded
+6224-24,2.0,2,1.0,2011-04-13,Cephalexin ,,cephalosporin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-24,3.0,3,2.0,2011-06-04,cephalexin 500 mg BID,,cephalosporin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-24,4.0,4,3.0,2011-03-31,Bactroban topical ointment tid,,,Unclassifiable,Unclassifiable,keyword,0.3,1.0,,,1.0,0.0,False,True,No further intervention recorded
+6224-25,1.0,1,1.0,2015-03-27, ampicillin-sulbactam inj (ampicillin sodium/sulbactam sodium)    Augmentin ES-600 600-42.9 mg/5 mL suspension 5.5 mL by mouth two times a day      ,,amoxicillin/augmentin; ampicillin/unasyn,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-25,2.0,2,2.0,2015-03-13,Augmentin,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Complete excision
+6224-26,2.0,2,1.0,2013-12-30,Amoxicillin,,amoxicillin/augmentin,Empiric,Empiric,keyword,,0.0,Patient discontinued due to diarrhea,Adverse effect / intolerance,1.0,0.0,False,True,No further intervention recorded
+6224-27,1.0,1,1.0,2018-11-01,amoxicillin-pot clavulanate (AUGMENTIN) 400-57 mg/5 mL suspension  BID,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Complete excision
+6224-28,1.0,1,1.0,2011-12-17,Azithromycin,azithromycin,,NTM-directed,Empiric,keyword,0.17,0.0,Lack of improvement  Changed to IM Ceftriaxone,Lack of response,1.0,0.0,False,True,Antibiotics
+6224-28,2.0,2,2.0,2011-12-19,Ceftriaxone Injection  Additional injection the following day.,,cephalosporin,Empiric,Empiric,keyword,0.07,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-28,3.0,3,3.0,2011-12-23,Cefdinir 250mg BID PO,,cephalosporin,Empiric,Empiric,keyword,,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-28,4.0,4,4.0,2011-12-28,Clindamycin 120 mg IV QID (12-28-2011 thru 1-3-2012)    ,,clindamycin,Empiric,Empiric,keyword,0.25,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6224-28,6.0,6,5.0,2012-01-07,Azithromycin  150 mg p.o. q. day,azithromycin,,NTM-directed,Empiric,keyword,0.25,1.0,,,1.0,0.0,True,True,Complete excision
+6224-28,8.0,8,6.0,2012-01-03,clindamycin [CLEOCIN] 75 mg/5 mL solution 6 mL by mouth every 6 hours  ,,clindamycin,Empiric,Empiric,keyword,0.5,0.0,Switched regimen to Azithromycin due to positive Mycobacterium Avium Complex cultures from FNA,Regimen change (other/unspecified reason),1.0,0.0,True,True,No further intervention recorded
+6224-3,1.0,1,1.0,2016-10-02,Augmentin,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.2,1.0,,,1.0,0.0,False,True,Complete excision
+6224-30,1.0,1,1.0,2015-02-25,Cephalexin BID,,cephalosporin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Complete excision
+6224-31,1.0,1,1.0,2012-03-08,"Initially on Clarithromycin for 2 days - stopped due to adverse rash reaction, exchanged with Azithromycin    azithromycin [ZITHROMAX] 200 mg/5 mL suspension 1.5 mL by mouth one time daily      ethambutol [MYAMBUTOL] 100 mg tablet 2 tablets by mouth every 24 hours    rifampin [RIFADIN] 150 mg capsule 1 capsule by mouth one time daily ",clarithromycin; azithromycin; rifamycin; ethambutol,,NTM-directed,NTM-directed,keyword,9.0,1.0,,,0.0,1.0,True,False,Incomplete excision/biopsy
+6224-32,1.0,1,1.0,2017-01-03,Amoxicillin,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-32,2.0,2,2.0,2017-01-12,augmentin,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-32,3.0,3,3.0,2017-01-29,azithromycin,azithromycin,,NTM-directed,Empiric,keyword,0.5,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6224-33,2.0,2,1.0,2020-03-06,amoxicillin-pot clavulanate  amoxicillin-pot clavulanate (AUGMENTIN) 125-31.25 mg/5 mL suspension  PO q8h,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,No further intervention recorded
+6224-34,3.0,3,1.0,2014-08-05,Azithromycin  Amoxicillin,azithromycin,amoxicillin/augmentin,Mixed,Mixed,keyword,,1.0,,,1.0,0.0,False,True,No further intervention recorded
+6224-36,1.0,1,1.0,2000-02-01,Amoxicillin (unknown regimen/dosing),,amoxicillin/augmentin,Empiric,Empiric,keyword,0.0,0.0,Stopped within a few days to swap to augmentin due to lack of improvement,Lack of response,1.0,0.0,False,True,Antibiotics
+6224-36,2.0,2,2.0,2000-02-10,"Augmentin (unknown regimen, dosing)",,amoxicillin/augmentin,Empiric,Empiric,keyword,0.0,0.0,Worsening of symptoms,Lack of response,1.0,0.0,False,True,Incomplete excision/biopsy
+6224-36,5.0,5,3.0,2000-04-04,azithromycin 10 mg/kg/daily and rifabutin 10 mg/kg/daily,azithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,6.0,0.0,Rifabutin was stopped because the microbe was not sensitive to it. ,Other,0.0,1.0,True,False,No further intervention recorded
+6224-37,1.0,1,1.0,2000-05-30,"Cefadroxil 250/teaspoon, one teaspoon b.i.d.",,cephalosporin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Complete excision
+6224-37,3.0,3,2.0,2000-10-03,Biaxin 125 mg BID  Ciprofloxacin liquid 150 mg BID,clarithromycin; fluoroquinolone,,NTM-directed,NTM-directed,keyword,0.5,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6224-38,1.0,1,1.0,2006-05-22,Cefadroxil,,cephalosporin,Empiric,Empiric,keyword,0.75,1.0,,,1.0,0.0,False,True,Complete excision
+6224-39,2.0,2,1.0,2003-02-21,Rifampin (unsure of date added)  Biaxin   Ethambutol,clarithromycin; rifamycin; ethambutol,,NTM-directed,NTM-directed,keyword,6.0,1.0,,,1.0,0.0,True,True,Complete excision
+6224-4,1.0,1,1.0,2017-02-03,"Augmentin, 3.9mL po bid",,amoxicillin/augmentin,Empiric,Empiric,keyword,0.5,1.0,,,1.0,0.0,False,True,Complete excision
+6224-4,3.0,3,2.0,2017-03-12,Augmentin 2.9mL po bid,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.25,1.0,,,1.0,0.0,True,True,Complete excision
+6224-40,2.0,2,1.0,2008-10-15,Azythromycin,azithromycin,,NTM-directed,Empiric,keyword,0.5,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-40,3.0,3,2.0,2008-11-04,Augmentin  6ml PO BID  400mg/5mL,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6224-41,1.0,1,1.0,2010-02-10,amoxicillin-clavulanate (AUGMENTIN) 400-57 mg/5 mL suspension   Milliliter(s) by mouth twice a day 5 ml,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.5,1.0,,,1.0,0.0,True,True,Incomplete excision/biopsy
+6224-41,3.0,3,2.0,2010-02-23,clarithromycin (BIAXIN) 250 mg/5 mL suspension Take by mouth twice a day 3 ml ,clarithromycin,,NTM-directed,NTM-directed,keyword,0.3,1.0,,,1.0,0.0,True,True,Complete excision
+6224-41,5.0,5,3.0,2009-11-11,Cephalexin (KEFLEX) 250 mg/5 mL suspension 	Take 5 Milliliter(s) (250 milligram(s)) by mouth twice a day    ,,cephalosporin,Empiric,Empiric,keyword,0.25,1.0,,,1.0,0.0,False,True,Complete excision
+6224-42,1.0,1,1.0,2010-04-10,Amoxicillin,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Complete excision
+6224-43,1.0,1,1.0,2016-11-05,azithromycin,azithromycin,,NTM-directed,Empiric,keyword,0.167,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-43,2.0,2,2.0,2016-11-10,Augmentin,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Complete excision
+6224-44,1.0,1,1.0,2008-12-05,Cefzil 250 mg b.i.d.    2wk prednisone taper,,cephalosporin,Empiric,Empiric,keyword,0.5,1.0,,,1.0,0.0,False,True,Complete excision
+6224-45,1.0,1,1.0,2002-09-11,Amoxicillin 250mg PO TID,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-45,2.0,2,2.0,2002-11-08,Keflex 500mg PO TID,,cephalosporin,Empiric,Empiric,keyword,0.5,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6224-45,4.0,4,3.0,2003-05-06,Zithromax,azithromycin,,NTM-directed,Empiric,keyword,,1.0,,,1.0,0.0,True,True,Incomplete excision/biopsy
+6224-46,1.0,1,1.0,2011-12-14,No information,,,Unclassifiable,Unclassifiable,keyword,,,,,1.0,0.0,False,True,Antibiotics
+6224-46,2.0,2,2.0,2011-12-22,No information,,,Unclassifiable,Unclassifiable,keyword,,,,,1.0,0.0,False,True,Complete excision
+6224-47,3.0,3,1.0,2015-11-20,Augmentin 600mg BID,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,No further intervention recorded
+6224-51,1.0,1,1.0,2012-10-26,IV clindamycin,,clindamycin,Empiric,Empiric,keyword,0.13,1.0,,,1.0,0.0,False,True,Complete excision
+6224-53,2.0,2,1.0,,Cephalexin,,cephalosporin,Empiric,Empiric,keyword,0.5,1.0,,,1.0,0.0,True,True,Antibiotics
+6224-53,3.0,3,2.0,,Augmentin,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,True,True,Antibiotics
+6224-53,4.0,4,3.0,2001-04-05,Azithromycin 100mg  Rifampin 150mg  Ciprofloxacin 125mg,azithromycin; rifamycin; fluoroquinolone,,NTM-directed,NTM-directed,keyword,2.0,1.0,,,0.0,1.0,True,False,Complete excision
+6224-54,1.0,1,1.0,2016-12-04,Augmentin 600-42.9 mg/5 mL oral suspension,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.73,1.0,,,1.0,0.0,False,True,Complete excision
+6224-55,1.0,1,1.0,2016-04-29,Augmentin 250-62.5 mg/5 mL suspension 5 mL by mouth every 8 hours.  ,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6224-58,1.0,1,1.0,2018-08-22,clindamycin,,clindamycin,Empiric,Empiric,keyword,0.3,1.0,,,0.0,1.0,False,True,Antibiotics
+6224-58,2.0,2,2.0,2018-08-24,,,,Unclassifiable,Unclassifiable,keyword,0.1,1.0,,,0.0,1.0,False,True,Complete excision
+6224-6,1.0,1,1.0,2017-03-01,Unknown,,,Unclassifiable,Unclassifiable,keyword,,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6224-6,3.0,3,2.0,2017-04-21,"Bactrim 200 per 5 mL, 10 cc bid",,TMP-SMX,Empiric,Empiric,keyword,0.33,0.0,"Nausea, vomiting, and stomach pain",Adverse effect / intolerance,1.0,0.0,True,True,Complete excision
+6224-60,1.0,1,1.0,2014-09-30,"clindamycin 75 mg/5 mL oral liquid) 5 Milliliter, Oral, three times a day x 10 day(s)",,clindamycin,Empiric,Empiric,keyword,0.3,1.0,,,0.0,1.0,False,True,Complete excision
+6224-61,1.0,1,1.0,2016-01-12,cephalexin 250mg TID,,cephalosporin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-61,2.0,2,2.0,2016-01-22,clindamycin,,clindamycin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-61,3.0,3,3.0,2016-01-22,clarithromycin 100mg BID,clarithromycin,,NTM-directed,NTM-directed,keyword,1.0,0.0,switched to new regimen because of surgery,Surgery / hospital admission,1.0,0.0,False,True,Complete excision
+6224-62,1.0,1,1.0,2019-03-25,Augmentin,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-62,2.0,2,2.0,2019-04-05,single-dose IV clindamycin,,clindamycin,Empiric,Empiric,keyword,0.1,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-62,3.0,3,3.0,2019-04-06,clindamycin,,clindamycin,Empiric,Empiric,keyword,0.3,0.0,surgery,Surgery / hospital admission,1.0,0.0,False,True,Complete excision
+6224-63,1.0,1,1.0,2018-08-06,amoxicillin/potassium clavulanate,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-63,2.0,2,2.0,2018-08-20,omnicef,,cephalosporin,Empiric,Empiric,keyword,0.1,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-63,3.0,3,3.0,2018-08-22,"IV unasyn, IV dexamethasone 0.5mg/kg",,ampicillin/unasyn,Empiric,Empiric,keyword,0.2,1.0,,,1.0,0.0,False,True,Complete excision
+6224-64,1.0,1,1.0,2015-05-18,amoxicillin (AMOXIL) 250 MG/5ML suspension PO 2 (two) times daily.,,amoxicillin/augmentin,Empiric,Empiric,keyword,,1.0,,,1.0,0.0,True,True,Incomplete excision/biopsy
+6224-64,3.0,3,2.0,2015-05-27, azithromycin 5 mg/kg per day and rifampin 10 mg/kg per day,azithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,,1.0,,,1.0,0.0,True,True,Complete excision
+6224-65,1.0,1,1.0,2001-01-31,Cefalexin,,cephalosporin,Empiric,Empiric,keyword,0.25,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-65,2.0,2,2.0,2001-02-08,Ceftriaxone 1gram Injection,,cephalosporin,Empiric,Empiric,keyword,0.03,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-65,3.0,3,3.0,2001-02-08,Ciprofloxacin 250 mg PO BID,fluoroquinolone,,NTM-directed,NTM-directed,keyword,0.25,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6224-66,1.0,1,1.0,2003-02-14,0.5 tsp 250mg/5mL suspension clarithromycin BID   ,clarithromycin,,NTM-directed,NTM-directed,keyword,3.0,1.0,,,0.0,1.0,False,False,No further intervention recorded
+6224-68,1.0,1,1.0,2009-11-24,Augmentin 250 mg twice a day for 10 days,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-68,2.0,2,2.0,2009-12-07,Augmentin for 400 mg 1 teaspoon twice daily for 10 days,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-68,3.0,3,3.0,2009-12-26,Zithromax 10 milligrams per kilogram on day 1 and 5 milligram per kilogram days 2 through 5,azithromycin,,NTM-directed,Empiric,keyword,0.17,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6224-68,7.0,7,4.0,2011-05-23,Cephalexin,,cephalosporin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,True,True,No further intervention recorded
+6224-69,1.0,1,1.0,2013-09-20,Augmentin ES 600/800 mg by mouth 2 times a day for 10 days.,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Observation
+6224-7,1.0,1,1.0,2017-08-11,"Rocephin IM, cefdinir 250 mg/5mL (take 2.5 mL po qd)",,cephalosporin,Empiric,Empiric,keyword,0.33,0.0,"Changed to a different antibiotic 1 day later (augmentin 600-42.9 mg/5mL, take 2mL po bid, 10 days)",Regimen change (other/unspecified reason),1.0,0.0,False,True,Incomplete excision/biopsy
+6224-7,3.0,3,2.0,2017-09-11,Clarithromycin 100mg po bid  Rifampin 150 mg po bid,clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,3.0,0.0,"Pt could not tolerate oral antibiotics, presented to ED febrile with vomiting",Adverse effect / intolerance,1.0,0.0,True,True,Antibiotics
+6224-7,4.0,4,3.0,2017-09-14,Empiric IV linezolid and meropenem,linezolid,carbapenem (non-imipenem),Mixed,Mixed,keyword,0.25,1.0,,,1.0,0.0,True,True,Antibiotics
+6224-7,5.0,5,4.0,2017-09-22,Oral linezolid 110mg tid (3 weeks)  Oral clarithromycin 100mg (3 months),clarithromycin; linezolid,,NTM-directed,NTM-directed,keyword,3.0,0.0,Stopped early to obtain accurate cultures at Mayo,Regimen change (other/unspecified reason),1.0,0.0,True,True,Complete excision
+6224-70,1.0,1,1.0,2010-12-01,"Amoxicillin/Clavulanate 4 mL, PO, 2xDay",,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-70,2.0,2,2.0,2010-12-15,Augmentin 400 mg/5 ml oral liquid,,amoxicillin/augmentin,Empiric,Empiric,keyword,,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6224-72,1.0,1,1.0,2014-07-09,"Augmentin ES-600 oral liquid 2.5 mL, PO, 2xDay, 10 days",,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Complete excision
+6224-73,2.0,2,1.0,2015-09-08,"clindamycin 75 mg/5 mL   112.5 mg = 7.5 mL, PO, 3xDay x 10 day(s)",,clindamycin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,No further intervention recorded
+6224-74,2.0,2,1.0,2016-10-13,Azithromycin + Bactrim,azithromycin,TMP-SMX,Mixed,Mixed,keyword,1.0,1.0,,,1.0,0.0,True,True,Antibiotics
+6224-74,3.0,3,2.0,2015-11-23,Amoxicillin,,amoxicillin/augmentin,Empiric,Empiric,keyword,,0.0,Patient presented to ED for lack of improvement and was transitioned to Augmentin,Lack of response,1.0,0.0,False,True,Antibiotics
+6224-74,4.0,4,3.0,2015-11-25,Augmentin 125-31.25mg/5mL take 6mL BID,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,0.0,Patient presented to ED for lack of improvement. ED consulted ID who recommended watchful waiting with tissue sample. ,Lack of response,1.0,0.0,False,True,Antibiotics
+6224-74,5.0,5,4.0,2016-01-21,Clarithromycin,clarithromycin,,NTM-directed,NTM-directed,keyword,0.933,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-74,6.0,6,5.0,2016-05-11,Cefdinir 250mg/5ml take 4ml PO daily,,cephalosporin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Complete excision
+6224-75,1.0,1,1.0,2015-11-30,"Omnicef 250 mg/5 mL oral liquid  175 mg = 3.5 mL, PO, Daily, x 10 day(s)",,cephalosporin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Complete excision
+6224-76,1.0,1,1.0,2015-02-24,cephalexin 250 mg/5 mL Susp 5 MLS PO Q12H #200 MLS,,cephalosporin,Empiric,Empiric,keyword,0.0,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6224-8,1.0,1,1.0,2020-02-19,"Augmentin 600-42.9 mg/ 5mL, 5.6 mL po bid",,amoxicillin/augmentin,Empiric,Empiric,keyword,0.66,1.0,,,1.0,0.0,False,True,Complete excision
+6224-80,2.0,2,1.0,2015-11-10,"1.  Azithromycin 60 mg (4.8 mg/kg per day) started November 10, 2015.  2.  Rifampin 125 mg daily (10 mg/kg per day) started November 10, 2015.  3.  Ethambutol 200 mg daily (16 mg/kg per day) started December 18, 2015.    ",azithromycin; rifamycin; ethambutol,,NTM-directed,NTM-directed,keyword,,,,,0.0,1.0,True,False,No further intervention recorded
+6224-82,2.0,2,1.0,2005-10-04,Azithromycin 200 mg/5 mL x 5 days,azithromycin,,NTM-directed,Empiric,keyword,1.0,1.0,,,1.0,0.0,False,True,No further intervention recorded
+6224-83,4.0,4,1.0,2015-12-11,sulfamethoxazole-trimethoprim 200mg-40mg/5ml PO BID,,TMP-SMX,Empiric,Empiric,keyword,,1.0,,,1.0,0.0,True,True,Antibiotics
+6224-83,5.0,5,2.0,2015-12-19,Clarithromycin and Rifampin,clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,3.0,0.0,Discontinued on 12/31 due to poor tolerance,Other,1.0,0.0,True,True,Complete excision
+6224-84,2.0,2,1.0,2016-11-11,Azithromycin 10 mg/kg/day (11/11/16-~week of 3/13/17)  Rifampin 10 mg/kg/day (11/11/16-week of 3/13/17),azithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,4.0,1.0,,,0.0,1.0,True,True,Incomplete excision/biopsy
+6224-84,4.0,4,2.0,2016-09-14,Clindamycin,,clindamycin,Empiric,Empiric,keyword,0.25,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-84,5.0,5,3.0,2016-10-04,Cefdinir 10d,,cephalosporin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,No further intervention recorded
+6224-85,2.0,2,1.0,2006-02-28,Clarithromycin  ,clarithromycin,,NTM-directed,NTM-directed,keyword,6.5,1.0,,,0.0,1.0,False,True,Antibiotics
+6224-85,3.0,3,2.0,2006-02-15,Augmentin,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.25,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-85,4.0,4,3.0,2006-02-22,Cephalexin,,cephalosporin,Empiric,Empiric,keyword,0.25,1.0,,,1.0,0.0,False,True,No further intervention recorded
+6224-87,1.0,1,1.0,2007-12-01,Azithromycin 200mg/5ml 3/4 tsp once daily x 5 d  Continued after lack of improvement for about 1 mo,azithromycin,,NTM-directed,Empiric,keyword,1.0,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-87,2.0,2,2.0,2007-12-24,Augmentin 400mg/5mL 3/4 tsp bid x 10d,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6224-88,1.0,1,1.0,2015-02-03,"Augmentin ES-600 oral liquid 702 mg, PO, 2xDay",,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6224-9,1.0,1,1.0,2018-05-29,"Augmentin 400-57mg/5mL, 7mL po bid",,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,0.0,Lack of response,Lack of response,1.0,0.0,False,True,Antibiotics
+6224-9,2.0,2,2.0,2018-06-06,"IV unasyn 200mg/kg/day divide q6hrs  IV dexamethason 10mg, single dose",,ampicillin/unasyn,Empiric,Empiric,keyword,0.07,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6224-9,4.0,4,3.0,2018-06-15,Azithromycin 200mg po qd  Rifampin 150mg po qd,azithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,1.25,1.0,,,1.0,0.0,True,True,Complete excision
+6224-90,3.0,3,1.0,2005-07-19,Clarithromycin 250 mg per 5 cc PO bid x 6 mo  ,clarithromycin,,NTM-directed,NTM-directed,keyword,6.6,1.0,,,1.0,0.0,True,True,Antibiotics
+6224-90,4.0,4,2.0,2005-09-27,Ethambutol 400 mg or 5 ml once daily,ethambutol,,NTM-directed,NTM-directed,keyword,4.3,1.0,,,1.0,0.0,True,True,Incomplete excision/biopsy
+6224-90,6.0,6,3.0,2005-05-16,"Zithromax 100mg/5ml 1/2 tsp day 1, then 1/4tsp for 4d",azithromycin,,NTM-directed,Empiric,keyword,0.167,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-90,7.0,7,4.0,2005-05-26,Augmentin 400mg/5mL take 3.5 mL BID (560mg/day),,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,No further intervention recorded
+6224-91,1.0,1,1.0,2002-12-01,Not available,,,Unclassifiable,Unclassifiable,keyword,,,,,,,False,True,Incomplete excision/biopsy
+6224-91,4.0,4,2.0,2003-09-26,"Clarithromycin, unknown regimen",clarithromycin,,NTM-directed,NTM-directed,keyword,6.0,1.0,,,0.0,1.0,True,True,No further intervention recorded
+6224-92,1.0,1,1.0,2007-11-27,Augmentin ES 600 mg bid 5w+,,amoxicillin/augmentin,Empiric,Empiric,keyword,1.25,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6224-93,1.0,1,1.0,2009-02-28,Augmentin 200-28.5 mg/5 mL suspension 5 mL PO bid x 10d,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6224-94,1.0,1,1.0,2011-01-10,Augmentin 400-57 mg/5 mL suspension 5 mL by mouth every 12 hours x10d,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Complete excision
+6224-95,1.0,1,1.0,2006-03-01,"Amoxicillin and cephalexin, dosing scheme not available",,amoxicillin/augmentin; cephalosporin,Empiric,Empiric,keyword,,,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6224-95,4.0,4,2.0,2007-05-09,"ciprofloxacin oral suspension 250 mg/5 ml, 250 mg orally twice a day for 28 days with four refills  clarithromycin oral suspension 125 mg/5 ml, 5 ml twice a day for 28 days with four refills and rifampin 300 mg capsules, one capsule once daily for 28 days with four refills",clarithromycin; rifamycin; fluoroquinolone,,NTM-directed,NTM-directed,keyword,6.0,1.0,,,0.0,1.0,True,True,Incomplete excision/biopsy
+6224-96,1.0,1,1.0,2009-11-09,Augmentin x10 d  No other info available,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6224-97,1.0,1,1.0,2007-12-01,"""Multiple trials of antibiotics""  Augmentin and Cefzil discontinued after 2 weeks.  No info on dosage or time for all the antibiotics tried, no documentation.",,amoxicillin/augmentin; cephalosporin,Empiric,Empiric,keyword,,,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6224-97,3.0,3,2.0,2008-10-31,"Zithromax 200 mg per 5 mL, 7 mL p.o. on day No. 1, take 3.5 mL p.o. daily on days No. 2 through 30  Ciprofloxacin, unknown regimen for 4 weeks",azithromycin; fluoroquinolone,,NTM-directed,NTM-directed,keyword,1.0,1.0,,,1.0,0.0,True,True,Antibiotics
+6224-97,4.0,4,3.0,2008-11-14,"Keflex 250 mg per 5 mL, 6 mL by mouth three times daily for the next two weeks",,cephalosporin,Empiric,Empiric,keyword,0.5,1.0,,,1.0,0.0,True,True,Complete excision
+6224-98,1.0,1,1.0,2013-08-12,clindamycin [CLEOCIN] 75 mg/5 mL solution 10 mL by mouth every 8 hours x 10d,,clindamycin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Complete excision
+6224-99,1.0,1,1.0,2016-09-16,Penicillin V 250 mg PO ONCE,,penicillin,Empiric,Empiric,keyword,0.0,1.0,,,1.0,0.0,False,True,Antibiotics
+6224-99,2.0,2,2.0,2016-09-19,Augmentin 125-31.25 mg/5 mL suspension 5 mL by mouth every 12 hours x 10d,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Complete excision
+6228-1,2.0,2,1.0,2023-01-13,"oral antibiotics 7 days, 3 times a day, dosage not known",,,Unclassifiable,Unclassifiable,keyword,7.0,1.0,,,1.0,0.0,False,False,No further intervention recorded
+6228-10,2.0,2,1.0,2023-07-04,"Aumoxicalv 250/62.5mg, 4dd, ",,,Unclassifiable,Unclassifiable,keyword,0.3,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6228-7,3.0,3,1.0,2018-12-21,rifampicine 10mg/kg 2   x/dag en claythromycine 125mg 2x/dag t,rifamycin,,NTM-directed,NTM-directed,keyword,6.0,1.0,,,,,True,False,No further intervention recorded
+6228-9,2.0,2,1.0,2022-12-23," - isoniazide per os in 1 gift: 10 mg/kg   - rifampicine per os in 1 gift: 15 mg/kg   - pyrazinamide per os in 1 gift: 35 mg/kg   - ethionamide (ter vervanging van ethambutaol) per os in 1 gift: 20 mg/kg   - dexamethasone 0.6 mg/kg IV in 1 gift: aacidexam 9 mg, ie 7,2 mg dexamethasone",rifamycin; isoniazid; pyrazinamide,,NTM-directed,NTM-directed,keyword,2.0,,,,0.0,1.0,True,False,Antibiotics
+6228-9,3.0,3,2.0,2023-02-09,amoxicillin (oral) for 10 days,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-1,3.0,3,1.0,2024-02-15,"Cefuroxime PO, dose not reported",,cephalosporin,Empiric,Empiric,keyword,0.33,1.0,,,0.0,1.0,True,True,Incomplete excision/biopsy
+6229-10,2.0,2,1.0,2022-11-10,PO Clarithromycin 71.25mg q12h ,clarithromycin,,NTM-directed,NTM-directed,keyword,0.23,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-100,1.0,1,1.0,2003-11-24,PO Clarithromycin 150mg qqwh ,clarithromycin,,NTM-directed,NTM-directed,keyword,1.0,1.0,,,1.0,0.0,False,True,Complete excision
+6229-100,3.0,3,2.0,2004-01-05,PO Clarithromycin 150mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.33,1.0,,,0.0,1.0,False,True,No further intervention recorded
+6229-101,1.0,1,1.0,2003-12-15,IV Cloxacillin 900mg q6h,,penicillin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6229-101,3.0,3,2.0,2003-12-24,PO Cephalexin 250mg q24h,,cephalosporin,Empiric,Empiric,keyword,0.47,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-102,1.0,1,1.0,2003-01-30,IV Cefazolin 600mg q8h,,cephalosporin,Empiric,Empiric,keyword,0.17,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6229-102,3.0,3,2.0,2003-02-11,PO Clarithromycin 200mg q12h ,clarithromycin,,NTM-directed,NTM-directed,keyword,0.33,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-103,2.0,2,1.0,2002-06-20,PO Clarithromycin,clarithromycin,,NTM-directed,NTM-directed,keyword,5.0,1.0,,,1.0,0.0,True,True,Complete excision
+6229-103,4.0,4,2.0,2002-12-13,PO Clarithromycin 125mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.17,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-104,1.0,1,1.0,2002-11-18,PO Clarithromycin 250mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.7,1.0,,,1.0,0.0,False,True,Complete excision
+6229-104,3.0,3,2.0,2002-12-10,PO Clarithromycin 250mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.33,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-105,2.0,2,1.0,2002-11-15,PO Clarithromycin 125mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,1.0,0.0,True,True,Complete excision
+6229-105,4.0,4,2.0,2002-11-26,PO Clarithromycin 125mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.33,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-106,1.0,1,1.0,2002-07-19,PO Cephalexin 150mg q6h,,cephalosporin,Empiric,Empiric,keyword,0.23,0.0,Was prescribed 2 weeks (0.47 month) but stopped at 1 week because patient was admitted to hospital,Surgery / hospital admission,1.0,0.0,False,True,Antibiotics
+6229-106,2.0,2,2.0,2002-07-27,IV Cefuroxime 300mg q8h,,cephalosporin,Empiric,Empiric,keyword,0.27,1.0,,,0.0,1.0,False,True,Complete excision
+6229-106,4.0,4,3.0,2002-07-26,PO Rifampin 240mg q24h  PO Pyrazinamide 250mg q24h  PO Isoniazid 240mg q24h,rifamycin; isoniazid; pyrazinamide,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,0.0,1.0,False,True,No further intervention recorded
+6229-107,1.0,1,1.0,2002-06-18,PO Clindamycin,,clindamycin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Complete excision
+6229-107,3.0,3,2.0,2002-07-13,PO Clarithromycin 125mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-108,2.0,2,1.0,2002-07-06,PO Clarithromycin 200mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-109,1.0,1,1.0,2001-12-10,PO Cephalexin,,cephalosporin,Empiric,Empiric,keyword,,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6229-11,1.0,1,1.0,,"Aug 20 - given Rx topic antibiotics and hydrocortisone  Aug 23 - given PO Keflex x7 days  Aug 29 - given PO amoxicillin, taken x1 day and then presented to ED",,amoxicillin/augmentin; cephalosporin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Complete excision
+6229-110,1.0,1,1.0,2002-04-23,PO Clarithromycin ,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,1.0,0.0,False,True,Complete excision
+6229-111,1.0,1,1.0,2002-04-17,PO Cephalexin,,cephalosporin,Empiric,Empiric,keyword,0.1,1.0,,,1.0,0.0,False,True,Complete excision
+6229-111,3.0,3,2.0,2002-04-21,PO Clarithromycin 125mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-12,2.0,2,1.0,2021-10-08,PO azithromycin 128mg q24h  PO rifampin 125mg q24h,azithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,6.0,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-13,1.0,1,1.0,,,,,Unclassifiable,Unclassifiable,keyword,,,,,,,False,True,Antibiotics
+6229-13,2.0,2,2.0,,,,,Unclassifiable,Unclassifiable,keyword,,,,,,,False,True,Complete excision
+6229-14,1.0,1,1.0,2021-02-01,,,,Unclassifiable,Unclassifiable,keyword,,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-14,2.0,2,2.0,2020-12-23,Clarithromycin 50 mg/kg PO BID,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,0.0,"Switched to new regimen because of lack of response. Patient had significant improvement of cervical lymphadenopathy, but facial lesion persisted. ",Lack of response,1.0,0.0,False,True,Complete excision
+6229-14,4.0,4,3.0,2021-08-12,PO rifampin 200mg q24h  PO azithromycin 200mg q24h,azithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,0.93,1.0,,,1.0,0.0,True,False,Antibiotics
+6229-14,5.0,5,4.0,2021-09-16,PO rifampin 200mg q24h,rifamycin,,NTM-directed,NTM-directed,keyword,1.0,1.0,,,1.0,0.0,True,False,Observation
+6229-15,1.0,1,1.0,2021-10-08,amoxicillin,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.133,0.0,switched to new regimen because of lack of response,Lack of response,1.0,0.0,False,True,Antibiotics
+6229-15,2.0,2,2.0,2021-10-12,"IV Cefazolin, clindamycin",,cephalosporin; clindamycin,Empiric,Empiric,keyword,0.23,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-15,3.0,3,3.0,2021-10-19,PO Amoxicillin-clavulanate,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.47,1.0,,,1.0,0.0,False,True,Complete excision
+6229-15,5.0,5,4.0,2021-11-19,PO Clarithromycin 462.5mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-16,1.0,1,1.0,2020-06-15,"Clavulin, cefuroxime",,amoxicillin/augmentin; cephalosporin,Empiric,Empiric,keyword,,,,,1.0,0.0,False,True,Antibiotics
+6229-16,2.0,2,2.0,,Clarithromycin,clarithromycin,,NTM-directed,NTM-directed,keyword,,,,,1.0,0.0,False,True,Complete excision
+6229-18,1.0,1,1.0,2019-02-19,PO Amoxicillin,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-18,2.0,2,2.0,,PO Cephalexin,,cephalosporin,Empiric,Empiric,keyword,0.23,,,,1.0,0.0,False,True,Antibiotics
+6229-18,3.0,3,3.0,,PO Azithromycin,azithromycin,,NTM-directed,Empiric,keyword,0.1,,,,1.0,0.0,False,True,Complete excision
+6229-19,1.0,1,1.0,2018-10-18,PO Amoxicillin TID,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.23,0.0,Stopped after 7 days (0.23) because no improvement,Lack of response,1.0,0.0,False,False,Antibiotics
+6229-19,2.0,2,2.0,2018-10-29,PO Cephalexin 50mg/mL,,cephalosporin,Empiric,Empiric,keyword,0.23,1.0,,,1.0,0.0,False,False,Antibiotics
+6229-19,3.0,3,3.0,2018-11-05,IV Clindamycin,,clindamycin,Empiric,Empiric,keyword,0.2,1.0,,,1.0,0.0,False,False,Antibiotics
+6229-19,4.0,4,4.0,2018-11-10,PO Clindamycin 247.5mg q8h,,clindamycin,Empiric,Empiric,keyword,0.13,1.0,,,1.0,0.0,False,False,Antibiotics
+6229-19,5.0,5,5.0,2018-11-14,PO Clarithromycin 185mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,1.8,1.0,,,0.0,1.0,False,False,No further intervention recorded
+6229-2,2.0,2,1.0,2023-12-11,Amoxicillin PO,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,0.0,stopped after 4 days (0.13 month) because of emesis and diarrhea,Adverse effect / intolerance,1.0,0.0,False,True,Antibiotics
+6229-2,3.0,3,2.0,2024-01-25,Clindamycin 5mg/kg IV q6h,,clindamycin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,No further intervention recorded
+6229-20,1.0,1,1.0,2018-10-01,IV Clindamycin 90mg q8h  IV Cefazolin 500mg q8h,,cephalosporin; clindamycin,Empiric,Empiric,keyword,0.067,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-20,2.0,2,2.0,2018-10-02,IV Clindamycin,,clindamycin,Empiric,Empiric,keyword,0.067,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-20,3.0,3,3.0,2018-10-03,IV Cefazolin,,cephalosporin,Empiric,Empiric,keyword,0.067,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-20,4.0,4,4.0,2018-10-04,Amoxicillin 200mg PO 3 times daily,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.47,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6229-20,6.0,6,5.0,2018-11-01,"25mg/mL suspension, 7.4mg/kg/dose, PO, q12h",,,Unclassifiable,Unclassifiable,keyword,0.47,1.0,,,1.0,0.0,True,True,Complete excision
+6229-20,8.0,8,6.0,2018-11-23,"clarithromycin 25 mg/mL suspension, 7.5 mg/kg/dose (Dosing Weight), Oral, Q12H",clarithromycin,,NTM-directed,NTM-directed,keyword,0.33,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-21,1.0,1,1.0,2018-04-01,Amoxicillin,,amoxicillin/augmentin,Empiric,Empiric,keyword,,,,,1.0,0.0,False,True,Antibiotics
+6229-21,2.0,2,2.0,,Clarithromycin,clarithromycin,,NTM-directed,NTM-directed,keyword,,,,,1.0,0.0,False,True,Complete excision
+6229-22,1.0,1,1.0,2018-03-01,Cefalexin,,cephalosporin,Empiric,Empiric,keyword,0.23,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-22,2.0,2,2.0,2018-07-04,Clarithromycin PO,clarithromycin,,NTM-directed,NTM-directed,keyword,0.46,1.0,,,1.0,0.0,False,True,Complete excision
+6229-23,1.0,1,1.0,2018-10-01,cefotixin 330mg q6h IV  azithromycin 100mg OD  rifampicin 120mg OD,azithromycin; rifamycin,cephalosporin,Mixed,Mixed,keyword,14.0,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6229-23,3.0,3,2.0,2022-07-22,IV Clindamycin 132mg  switched to PO Clindamycin 172.5mg PO 3 times daily on 7-24-2022,,clindamycin,Empiric,Empiric,keyword,0.23,1.0,,,1.0,0.0,True,False,Observation
+6229-24,1.0,1,1.0,2018-02-21,Amoxicillin 375mg orally b.i.d,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.1,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-24,2.0,2,2.0,2018-02-23,Clarithromycin 100mg orally twice daily,clarithromycin,,NTM-directed,NTM-directed,keyword,2.1,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-24,3.0,3,3.0,2018-03-08,Rifampin 200mg orally once daily,rifamycin,,NTM-directed,NTM-directed,keyword,0.9,1.0,,,1.0,0.0,True,True,Antibiotics
+6229-24,4.0,4,4.0,2018-04-10,Penicillin 400mg PO twice daily,,penicillin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,True,True,Antibiotics
+6229-24,5.0,5,5.0,2018-04-20,IV Cefazolin 490 mg q8h,,cephalosporin,Empiric,Empiric,keyword,1.0,1.0,,,0.0,1.0,True,True,Antibiotics
+6229-24,6.0,6,6.0,2018-04-27,PO Cefazolin 250mg q8h,,cephalosporin,Empiric,Empiric,keyword,0.7,1.0,,,0.0,1.0,True,True,Complete excision
+6229-25,1.0,1,1.0,,PO Clarithromycin,clarithromycin,,NTM-directed,NTM-directed,keyword,,,,,1.0,0.0,False,True,Complete excision
+6229-26,1.0,1,1.0,2017-10-19,PO Clarithromycin 112mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,2.0,,,,1.0,0.0,False,True,Complete excision
+6229-28,1.0,1,1.0,2016-05-26,Clarithromycin,clarithromycin,,NTM-directed,NTM-directed,keyword,0.7,1.0,,,1.0,0.0,False,True,Complete excision
+6229-29,1.0,1,1.0,2016-08-25,PO Clindamycin 85mg twice daily,,clindamycin,Empiric,Empiric,keyword,0.47,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6229-3,1.0,1,1.0,2023-08-26,"Ceftriaxone IM, 1 dose 50mg/kg",,cephalosporin,Empiric,Empiric,keyword,0.03,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6229-3,8.0,8,2.0,2023-08-27,Cefazolin IV,,cephalosporin,Empiric,Empiric,keyword,0.13,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-3,9.0,9,3.0,2023-08-29,IV Clindamycin,,clindamycin,Empiric,Empiric,keyword,0.23,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-3,10.0,10,4.0,2023-09-05,IV Cefazolin,,cephalosporin,Empiric,Empiric,keyword,0.57,1.0,,,1.0,0.0,True,True,Antibiotics
+6229-3,11.0,11,5.0,2023-09-26,PO Azithromycin,azithromycin,,NTM-directed,Empiric,keyword,0.17,1.0,,,1.0,0.0,True,True,Antibiotics
+6229-3,12.0,12,6.0,2023-09-28,PO Cephalexin 160mg q8h,,cephalosporin,Empiric,Empiric,keyword,0.7,0.0,"Discontinued at 0.7 month (lack of improvement in neck mass) - decided that the persistence of nodes is atypical for a bacterial lymphadenitis, and patient's persistent neutropenia is suggested to be drug induced. ",Lack of response,1.0,0.0,True,True,Antibiotics
+6229-3,13.0,13,7.0,2023-10-27,Cefazolin,,cephalosporin,Empiric,Empiric,keyword,0.067,1.0,,,1.0,0.0,True,True,Antibiotics
+6229-3,14.0,14,8.0,2023-10-28,PO cephalexin 200mg q8h,,cephalosporin,Empiric,Empiric,keyword,2.53,1.0,,,1.0,0.0,True,True,Antibiotics
+6229-3,15.0,15,9.0,2023-11-16,PO Levofloxacin,fluoroquinolone,,NTM-directed,NTM-directed,keyword,1.9,1.0,,,1.0,0.0,True,True,No further intervention recorded
+6229-30,2.0,2,1.0,2016-06-30,"Clavulin, cephalosporin",,amoxicillin/augmentin; cephalosporin,Empiric,Empiric,keyword,,,,,,,True,True,Incomplete excision/biopsy
+6229-30,4.0,4,2.0,2016-07-06,Clarithromycin 90mg PO bid,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,1.0,0.0,True,False,Observation
+6229-31,1.0,1,1.0,2016-06-05,Cephalexin PO,,cephalosporin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-31,2.0,2,2.0,2016-06-16,Ceftriaxone PO,,cephalosporin,Empiric,Empiric,keyword,0.23,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-31,3.0,3,3.0,2016-06-30,Clarithromycin,clarithromycin,,NTM-directed,NTM-directed,keyword,0.23,1.0,,,1.0,0.0,True,True,Incomplete excision/biopsy
+6229-32,1.0,1,1.0,2015-03-21,PO Azithromycin,azithromycin,,NTM-directed,Empiric,keyword,0.17,1.0,,,1.0,0.0,False,True,Complete excision
+6229-33,1.0,1,1.0,2015-11-05,Cephalexin PO,,cephalosporin,Empiric,Empiric,keyword,0.23,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-33,2.0,2,2.0,2015-11-23,Clavulin PO,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6229-33,4.0,4,3.0,2015-12-03,Clarithromycin 7.5mg per kg PO bid,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,1.0,0.0,False,True,Complete excision
+6229-33,6.0,6,4.0,2016-02-09,Cephalexin 120mg PO Q6H  Clarithromycin 95mg PO Q12H,clarithromycin,cephalosporin,Mixed,Mixed,keyword,0.7,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-34,1.0,1,1.0,2014-11-26,Cephalexin PO,,cephalosporin,Empiric,Empiric,keyword,0.47,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6229-35,1.0,1,1.0,2014-10-27,,,,Unclassifiable,Unclassifiable,keyword,0.23,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-35,2.0,2,2.0,2014-11-04,PO amoxicillin-clavulanate 145mg q8h,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.23,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-35,3.0,3,3.0,2015-05-01,"PO Amoxicillin-clavulanic acid 280mg q12h,  PO Amoxicillin suspension 170mg q24h",,amoxicillin/augmentin,Empiric,Empiric,keyword,0.23,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-35,4.0,4,4.0,2015-05-04,IV cefazolin 275mg q8h  IV clindamycin 85mg q8h,,cephalosporin; clindamycin,Empiric,Empiric,keyword,0.17,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-35,5.0,5,5.0,2015-05-09,PO Clarithromycin 65mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.13,1.0,,,1.0,0.0,True,False,Antibiotics
+6229-35,6.0,6,6.0,2015-05-13,PO Clarithromycin 120mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.33,0.0,No positive cultures from biopsy,Regimen change (other/unspecified reason),0.0,1.0,True,False,Complete excision
+6229-36,1.0,1,1.0,2015-02-21,PO Cephalexin 225mg q8h ,,cephalosporin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-36,2.0,2,2.0,2015-05-06,PO Clarithromycin 205mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,1.0,0.0,True,True,Incomplete excision/biopsy
+6229-36,5.0,5,3.0,2015-05-26,PO Clarithromycin 7.5mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,1.0,0.0,True,True,Complete excision
+6229-37,1.0,1,1.0,2015-08-31,PO Clarithromycin 200mg bid,clarithromycin,,NTM-directed,NTM-directed,keyword,0.93,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-37,2.0,2,2.0,2015-01-19,PO Cefuroxime,,cephalosporin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-37,3.0,3,3.0,2015-02-16,PO Cephalexin,,cephalosporin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-37,4.0,4,4.0,2015-02-06,PO Cefprozil,,cephalosporin,Empiric,Empiric,keyword,0.33,0.0,"significant diarrhea, vomiting",Adverse effect / intolerance,1.0,0.0,False,True,Incomplete excision/biopsy
+6229-38,1.0,1,1.0,2014-05-01,PO Cefprozil,,cephalosporin,Empiric,Empiric,keyword,0.13,0.0,Switched to PO clarithromycin because of lack of response,Lack of response,1.0,0.0,False,True,Antibiotics
+6229-38,2.0,2,2.0,2014-05-05,PO Clarithromycin,clarithromycin,,NTM-directed,NTM-directed,keyword,0.033,0.0,Lack of response - presented to ER,Lack of response,1.0,0.0,False,True,Antibiotics
+6229-38,3.0,3,3.0,2014-05-16,PO Amoxicillin-clavulanic acid 150mg q8h ,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.23,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-38,4.0,4,4.0,2014-05-31,IV clindamycin 100mg q8h  IV ceftriaxone 950mg q24h  IV cefazolin 320mg q8h,,cephalosporin; clindamycin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-38,5.0,5,5.0,2014-08-21,PO Rifampin 15mg/kg/day q24h  PO Clarithromycin 25mg/kg/day q12h,clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,2.0,1.0,,,1.0,0.0,True,True,Complete excision
+6229-39,1.0,1,1.0,,Cefpraz,,cephalosporin,Empiric,Empiric,keyword,0.33,,,,1.0,0.0,False,True,Antibiotics
+6229-39,2.0,2,2.0,,PO Cephalexin,,cephalosporin,Empiric,Empiric,keyword,0.33,,,,1.0,0.0,False,True,Antibiotics
+6229-39,3.0,3,3.0,,PO Cefprozil,,cephalosporin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6229-39,5.0,5,4.0,,PO Amoxicillin,,amoxicillin/augmentin,Empiric,Empiric,keyword,,,,,1.0,0.0,True,True,Antibiotics
+6229-39,6.0,6,5.0,,PO Clarithromycin,clarithromycin,,NTM-directed,NTM-directed,keyword,0.7,1.0,,,1.0,0.0,True,True,Complete excision
+6229-39,8.0,8,6.0,2014-10-06,PO Clarithromycin 280mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-40,2.0,2,1.0,2014-09-05,PO Clarithromycin 250mg q6h ,clarithromycin,,NTM-directed,NTM-directed,keyword,0.7,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-41,1.0,1,1.0,2015-01-07,PO Clindamycin,,clindamycin,Empiric,Empiric,keyword,0.23,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-41,2.0,2,2.0,2015-01-23,PO Clarithromycin 125mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.23,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6229-41,4.0,4,3.0,2015-02-19,PO Clarithromycin 125mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,1.23,1.0,,,1.0,0.0,True,False,Observation
+6229-42,1.0,1,1.0,2015-02-09,PO Clindamycin,,clindamycin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-42,2.0,2,2.0,2015-02-26,PO Septra,,TMP-SMX,Empiric,Empiric,keyword,0.17,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6229-43,1.0,1,1.0,2014-11-14,PO Amoxicillin,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-43,2.0,2,2.0,2014-12-05,PO Clarithromycin,clarithromycin,,NTM-directed,NTM-directed,keyword,0.33,1.0,,,1.0,0.0,False,True,Complete excision
+6229-43,4.0,4,3.0,2014-12-16,PO Clarithromycin 140mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.8,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-44,2.0,2,1.0,2014-03-24,PO Cephalexin 500mg QID,,cephalosporin,Empiric,Empiric,keyword,0.33,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-45,1.0,1,1.0,2013-02-04,PO Amoxicillin 250mg q8h,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.23,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6229-45,4.0,4,2.0,2013-03-10,PO Clarithromycin 280mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,4.67,1.0,,,1.0,0.0,True,True,Antibiotics
+6229-45,5.0,5,3.0,2013-04-01,PO Rifampin 380mg q24h,rifamycin,,NTM-directed,NTM-directed,keyword,4.0,1.0,,,1.0,0.0,True,True,Complete excision
+6229-45,7.0,7,4.0,2013-07-30,PO Rifampin 380mg q24h  PO Clarithromycin 280mg q12h,clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,1.83,1.0,,,0.0,1.0,True,False,Antibiotics
+6229-45,8.0,8,5.0,2013-02-11,PO Clavulin 250mg q8h ,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-45,9.0,9,6.0,2013-03-03,IV Cefuroxime 1500mg q8h  IV Clarithromcyin 250mg q12h,clarithromycin,cephalosporin,Mixed,Mixed,keyword,0.27,1.0,,,1.0,0.0,False,True,No further intervention recorded
+6229-46,1.0,1,1.0,2013-09-01,,,,Unclassifiable,Unclassifiable,keyword,,,,,1.0,0.0,False,True,Antibiotics
+6229-46,2.0,2,2.0,2013-11-02,PO Clarithromycin 280mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,1.0,0.0,False,True,Complete excision
+6229-47,1.0,1,1.0,2012-03-03,PO amoxicillin,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-47,2.0,2,2.0,2021-03-22,PO Clavulin 300mg q12h,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.1,0.0,Diarrhea,Adverse effect / intolerance,1.0,0.0,True,False,Antibiotics
+6229-47,3.0,3,3.0,2012-03-25,PO amoxicillin,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.63,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-47,4.0,4,4.0,2012-04-30,PO Clarithromycin 250mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.93,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6229-47,6.0,6,5.0,2012-08-23,PO Isoniazid 120mg ,isoniazid,,NTM-directed,NTM-directed,keyword,1.0,0.0,Patient not tolerating (spitting it out),Other,1.0,0.0,True,False,No further intervention recorded
+6229-48,1.0,1,1.0,2012-06-20,PO Clavulin,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.066,0.0,reaction to abx,Adverse effect / intolerance,1.0,0.0,False,True,Incomplete excision/biopsy
+6229-5,1.0,1,1.0,2023-08-27,Ampicillin 220mg IV q6h  Cefotaxime 220mg IV q6h,,ampicillin/unasyn; cephalosporin,Empiric,Empiric,keyword,0.067,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-5,2.0,2,2.0,2023-08-29,IV Cefazolin 160mg,,cephalosporin,Empiric,Empiric,keyword,0.37,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6229-50,1.0,1,1.0,2011-10-24,PO Amoxicillin,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.23,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-50,2.0,2,2.0,2011-11-17,PO Clarithromycin ,clarithromycin,,NTM-directed,NTM-directed,keyword,1.47,1.0,,,1.0,0.0,False,True,Complete excision
+6229-50,4.0,4,3.0,2012-03-20,PO Clarithromycin 300mg q12h ,clarithromycin,,NTM-directed,NTM-directed,keyword,0.93,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-51,1.0,1,1.0,,,,,Unclassifiable,Unclassifiable,keyword,,,,,1.0,0.0,False,True,Antibiotics
+6229-51,2.0,2,2.0,2011-06-22,PO Clarithromycin 180mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.93,1.0,,,1.0,0.0,False,True,Complete excision
+6229-52,1.0,1,1.0,2011-06-13,PO Cephalexin,,cephalosporin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-52,2.0,2,2.0,2011-06-24,PO Clarithromycin 125mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,1.0,0.0,False,True,Complete excision
+6229-53,1.0,1,1.0,2011-04-28,PO Cephalexin 350mg q8h,,cephalosporin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-53,2.0,2,2.0,2011-05-13,PO Clarithromycin 125mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.6,1.0,,,1.0,0.0,False,True,Complete excision
+6229-54,1.0,1,1.0,2011-11-08,,,,Unclassifiable,Unclassifiable,keyword,0.33,,,,1.0,0.0,False,True,Antibiotics
+6229-54,2.0,2,2.0,2012-01-16,PO Clarithromycin 80mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.33,1.0,,,1.0,0.0,False,True,Complete excision
+6229-55,1.0,1,1.0,2011-08-04,PO azithromycin,azithromycin,,NTM-directed,Empiric,keyword,0.13,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-55,2.0,2,2.0,2011-08-08,PO amoxicillin,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-55,3.0,3,3.0,2011-08-18,PO Cephalexin 225mg q8h,,cephalosporin,Empiric,Empiric,keyword,0.47,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-55,4.0,4,4.0,2011-09-01,PO Clarithromycin 120mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,1.0,0.0,False,True,Complete excision
+6229-55,6.0,6,5.0,2011-10-06,PO Clarithromycin 120mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,0.0,1.0,True,False,Antibiotics
+6229-55,7.0,7,6.0,2011-09-15,PO Clarithromycin 125mg q12h ,clarithromycin,,NTM-directed,NTM-directed,keyword,0.7,1.0,,,1.0,0.0,False,True,No further intervention recorded
+6229-56,1.0,1,1.0,,PO Cephalexin,,cephalosporin,Empiric,Empiric,keyword,,,,,1.0,0.0,False,True,Antibiotics
+6229-56,2.0,2,2.0,2011-03-15,PO Clarithromycin,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,1.0,0.0,False,True,Complete excision
+6229-56,4.0,4,3.0,2011-08-12,PO Azithromycin 125mg,azithromycin,,NTM-directed,Empiric,keyword,0.47,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-57,1.0,1,1.0,2010-10-03,PO amoxicillin,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.47,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-57,2.0,2,2.0,2010-10-17,PO cephalexin,,cephalosporin,Empiric,Empiric,keyword,0.47,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-57,3.0,3,3.0,2010-11-20,PO Cefixime 120mg q24h,,cephalosporin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6229-58,1.0,1,1.0,2010-10-20,,,,Unclassifiable,Unclassifiable,keyword,,,,,1.0,0.0,False,True,Complete excision
+6229-58,3.0,3,2.0,2010-12-20,PO Clarithromycin 125mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-59,1.0,1,1.0,2010-03-18,PO Clarithromycin,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6229-60,2.0,2,1.0,2010-12-23,PO Clarithromycin 160mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.93,1.0,,,1.0,0.0,True,False,No further intervention recorded
+6229-61,1.0,1,1.0,2010-02-26,PO Cefprozil,,cephalosporin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-61,2.0,2,2.0,2010-03-17,PO Clarithromycin 5mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,1.0,0.0,False,True,Complete excision
+6229-62,1.0,1,1.0,2009-12-21,PO amoxicillin,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.1,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-62,2.0,2,2.0,2009-12-24,PO Clarithromycin,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-62,3.0,3,3.0,2010-01-24,PO Cephalexin,,cephalosporin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-62,4.0,4,4.0,,IV Clindamycin 130mg q6h,,clindamycin,Empiric,Empiric,keyword,0.1,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-62,5.0,5,5.0,2010-02-09,PO Clarithromycin 200mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,1.5,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-62,6.0,6,6.0,2010-03-25,PO amoxicillin  PO clavulanic acid,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.17,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6229-62,9.0,9,7.0,2010-05-12,IV Clindamycin phosphate 90mg 16h,,clindamycin,Empiric,Empiric,keyword,0.1,1.0,,,0.0,1.0,True,False,Antibiotics
+6229-62,10.0,10,8.0,2010-05-14,PO Clindamycin palmitate oral liquid 90mg q8h,,clindamycin,Empiric,Empiric,keyword,0.17,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-63,1.0,1,1.0,2009-07-30,PO Cephalexin 300mg q8h,,cephalosporin,Empiric,Empiric,keyword,1.5,1.0,,,1.0,0.0,False,True,Complete excision
+6229-64,1.0,1,1.0,2010-01-25,PO Cephalexin,,cephalosporin,Empiric,Empiric,keyword,0.47,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-64,2.0,2,2.0,2010-02-05,IV Clindamycin 165mg q6h  PO Clarithromycin 120mg q12h,clarithromycin,clindamycin,Mixed,Mixed,keyword,0.13,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-64,3.0,3,3.0,2010-02-09,PO Azithromycin 80mg q24h,azithromycin,,NTM-directed,Empiric,keyword,0.1,1.0,,,1.0,0.0,False,True,Complete excision
+6229-65,1.0,1,1.0,2009-12-26,PO Cefprozil,,cephalosporin,Empiric,Empiric,keyword,0.17,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-65,2.0,2,2.0,2009-12-31,PO Cephalexin 250mg q8h,,cephalosporin,Empiric,Empiric,keyword,0.23,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6229-65,4.0,4,3.0,2010-01-06,IV Cefazolin 470mg q8h,,cephalosporin,Empiric,Empiric,keyword,0.17,1.0,,,0.0,1.0,False,True,Antibiotics
+6229-65,5.0,5,4.0,2010-01-09,PO Cephalexin 225mg q8h,,cephalosporin,Empiric,Empiric,keyword,0.23,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-66,1.0,1,1.0,2009-03-26,PO Cefprozil,,cephalosporin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-66,2.0,2,2.0,,PO Clarithromycin,clarithromycin,,NTM-directed,NTM-directed,keyword,0.33,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6229-66,4.0,4,3.0,2009-06-29,PO Clarithromycin 100mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-67,1.0,1,1.0,2009-12-03,PO Cefaclor,,cephalosporin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-67,2.0,2,2.0,2009-12-13,PO Cephalexin,,cephalosporin,Empiric,Empiric,keyword,0.1,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-67,3.0,3,3.0,2009-12-17,IV Cefazolin 1000mg q8h  IV Clindamycin phosphate 250mg q8h,,cephalosporin; clindamycin,Empiric,Empiric,keyword,0.17,1.0,,,1.0,0.0,False,True,Complete excision
+6229-68,1.0,1,1.0,2009-10-30,PO Cephalexin,,cephalosporin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-68,2.0,2,2.0,2009-11-14,PO Clavulin q8h,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-68,3.0,3,3.0,2009-11-28,PO Clarithromycin 130mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.33,1.0,,,1.0,0.0,False,True,Complete excision
+6229-68,5.0,5,4.0,2010-09-05,PO Cephalexin 350mg q8h,,cephalosporin,Empiric,Empiric,keyword,0.23,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-69,1.0,1,1.0,2008-08-05,PO Azithromycin 75mg q24h,azithromycin,,NTM-directed,Empiric,keyword,0.23,0.0,"Throat swab grew beta hemolytic strep group A, so patient was switched to clarithromycin",Regimen change (other/unspecified reason),1.0,0.0,False,True,Antibiotics
+6229-69,2.0,2,2.0,2008-08-11,PO Clarithromycin 225mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.23,0.0,Developed generalized rash,Adverse effect / intolerance,1.0,0.0,False,True,Complete excision
+6229-7,1.0,1,1.0,2021-09-24,PO Clarithromycin,clarithromycin,,NTM-directed,NTM-directed,keyword,1.87,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6229-7,4.0,4,2.0,2023-03-29,PO azithromycin 187.5mg daily  PO ethambutol 225mg daily  PO rifampin 300mg daily,azithromycin; rifamycin; ethambutol,,NTM-directed,NTM-directed,keyword,3.0,1.0,,,1.0,0.0,True,True,Complete excision
+6229-70,1.0,1,1.0,2007-09-01,,,,Unclassifiable,Unclassifiable,keyword,,,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6229-70,3.0,3,2.0,2007-12-13,"PO Clarithromycin, PO Rifampin",clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,5.0,1.0,,,1.0,0.0,True,True,Complete excision
+6229-70,5.0,5,3.0,2008-06-02,PO Clarithromycin 100mg q12h ,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-71,1.0,1,1.0,2009-03-04,IV Cloxacilin 275mg q6h  IV Cefotaxime 275mgq6h,,penicillin; cephalosporin,Empiric,Empiric,keyword,0.067,0.0,switched to new regimen because of lack of response,Lack of response,1.0,0.0,False,True,Antibiotics
+6229-71,2.0,2,2.0,2009-03-06,IV Cloxacilin 275mg q6h  IV Cefotaxime 275mg q6h,,penicillin; cephalosporin,Empiric,Empiric,keyword,0.1,0.0,switched to new regimen because of lack of response,Lack of response,1.0,0.0,True,True,Antibiotics
+6229-71,3.0,3,3.0,2009-03-07,IV Metronidazole 40mg q6h  IV Clindamycin 90mg q8h  IV Cefotaxime 275mg q6h,,cephalosporin; clindamycin; metronidazole,Empiric,Empiric,keyword,0.1,1.0,,,1.0,0.0,True,True,Antibiotics
+6229-71,4.0,4,4.0,2009-03-09,PO Clavulin 115mg q12h,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.23,1.0,,,1.0,0.0,True,True,Incomplete excision/biopsy
+6229-71,6.0,6,5.0,2009-05-21,IV Clindamycin 70mg q8h,,clindamycin,Empiric,Empiric,keyword,0.17,1.0,,,1.0,0.0,True,True,Incomplete excision/biopsy
+6229-71,8.0,8,6.0,2009-05-25,PO Cotrimoxazole 35mg q24h  PO Clindamycin 70mg q8h,,clindamycin; TMP-SMX,Empiric,Empiric,keyword,0.47,1.0,,,1.0,0.0,True,True,Antibiotics
+6229-71,9.0,9,7.0,2009-05-22,PO Itraconazole 30mg q24h,,,Unclassifiable,Unclassifiable,keyword,0.1,1.0,,,1.0,0.0,True,True,Antibiotics
+6229-71,10.0,10,8.0,2009-06-08,PO Septra 5mg/kg/day q12h,,TMP-SMX,Empiric,Empiric,keyword,11.0,1.0,,,0.0,1.0,True,True,Antibiotics
+6229-71,11.0,11,9.0,2009-07-15,IV Cefazolin 240mg q8h,,cephalosporin,Empiric,Empiric,keyword,0.1,0.0,switched to new regimen because of lack of response,Lack of response,1.0,0.0,True,True,Antibiotics
+6229-71,12.0,12,10.0,2009-07-13,PO Itraconazole 36mg q24h,,,Unclassifiable,Unclassifiable,keyword,2.1,0.0,switched to new regimen because of lack of response,Lack of response,1.0,0.0,True,True,Antibiotics
+6229-71,13.0,13,11.0,2009-07-18,PO Cephalexin 125mg q8h,,cephalosporin,Empiric,Empiric,keyword,0.1,0.0,switched to new regimen because of lack of response,Lack of response,1.0,0.0,True,True,Antibiotics
+6229-71,14.0,14,12.0,2009-07-21,IV Ciprofloxacin 75mg q12h,fluoroquinolone,,NTM-directed,NTM-directed,keyword,0.7,1.0,,,1.0,0.0,True,True,Antibiotics
+6229-71,15.0,15,13.0,2009-07-21,IV Clindamycin 50mg q8h,,clindamycin,Empiric,Empiric,keyword,0.13,0.0,switched to new regimen because of lack of response,Lack of response,1.0,0.0,True,True,Antibiotics
+6229-71,16.0,16,14.0,2009-07-25,IV Piperacillin/tazobactam 600mg q8h,,,Unclassifiable,Unclassifiable,keyword,0.63,0.0,switched to new regimen because of lack of response,Lack of response,1.0,0.0,True,True,Antibiotics
+6229-71,17.0,17,15.0,2009-07-25,IV Vancomycin 100mg q6h,,vancomycin,Empiric,Empiric,keyword,0.1,0.0,Switched to higher dose 120mg,Regimen change (other/unspecified reason),1.0,0.0,True,True,Antibiotics
+6229-71,18.0,18,16.0,2009-07-28,IV Vancomycin 120mg q6h,,vancomycin,Empiric,Empiric,keyword,0.23,0.0,switched to new regimen because of lack of response,Lack of response,1.0,0.0,True,False,Antibiotics
+6229-71,19.0,19,17.0,2009-08-22,IV Meropenem 300mg q12h,,carbapenem (non-imipenem),Empiric,Empiric,keyword,0.23,0.0,Switched to lower dose 160mg,Regimen change (other/unspecified reason),1.0,0.0,True,False,Antibiotics
+6229-71,20.0,20,18.0,2009-09-15,IV Cotrimoxazole 40mg q6h,,TMP-SMX,Empiric,Empiric,keyword,0.33,0.0,switched to new regimen because of lack of response,Lack of response,1.0,0.0,True,False,Antibiotics
+6229-71,21.0,21,19.0,2009-08-31,IV Meropenem 160mg q8h,,carbapenem (non-imipenem),Empiric,Empiric,keyword,1.77,1.0,,,0.0,1.0,True,False,Incomplete excision/biopsy
+6229-72,1.0,1,1.0,2008-02-17,PO Clindamycin,,clindamycin,Empiric,Empiric,keyword,1.47,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-72,2.0,2,2.0,2008-03-20,IV Clindamycin 100mg q6h,,clindamycin,Empiric,Empiric,keyword,0.067,1.0,,,1.0,0.0,True,True,Incomplete excision/biopsy
+6229-72,4.0,4,3.0,2008-03-21,PO Clarithromycin 70mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,1.0,0.0,True,True,Antibiotics
+6229-72,5.0,5,4.0,2008-06-13,PO Clarithromycin 150mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.77,1.0,,,1.0,0.0,True,True,Complete excision
+6229-72,7.0,7,5.0,2008-08-14,PO Clarithromycin 75mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.23,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-73,1.0,1,1.0,,,,,Unclassifiable,Unclassifiable,keyword,,,,,1.0,0.0,False,True,Antibiotics
+6229-73,2.0,2,2.0,2007-04-17,PO Clarithromycin 200mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.7,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6229-74,1.0,1,1.0,2006-09-25,PO Clarithromycin,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,1.0,0.0,False,True,Complete excision
+6229-74,3.0,3,2.0,2006-10-11,PO Clarithromycin 150mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.93,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-75,1.0,1,1.0,2006-07-06,PO Rifampin,rifamycin,,NTM-directed,NTM-directed,keyword,0.4,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-75,2.0,2,2.0,2006-07-17,PO Clarithromycin 125mg q8h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,0.0,1.0,True,False,Complete excision
+6229-76,1.0,1,1.0,2006-08-17,PO Clarithromycin,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,1.0,0.0,False,True,Complete excision
+6229-76,3.0,3,2.0,2006-10-23,PO Clarithromycin 150mg q12h ,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-77,1.0,1,1.0,2006-12-07,PO Clarithromycin 125mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.23,1.0,,,1.0,0.0,False,True,Complete excision
+6229-77,3.0,3,2.0,2007-01-31,PO Clarithromycin 110mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.23,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-78,1.0,1,1.0,,,,,Unclassifiable,Unclassifiable,keyword,,,,,1.0,0.0,False,True,Complete excision
+6229-78,3.0,3,2.0,2006-11-15,PO Clarithromycin 125mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.7,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-79,1.0,1,1.0,,,,,Unclassifiable,Unclassifiable,keyword,,,,,,,False,True,Complete excision
+6229-79,3.0,3,2.0,2006-08-30,PO Clarithromycin 150mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.7,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-8,2.0,2,1.0,2021-12-10,IV Amikacin 238.5mg via PICC daily,amikacin,,NTM-directed,NTM-directed,keyword,1.63,0.0,Amikacin stopped given high risk for ototoxicity at 1.63 months. The remaining 4 abx continued (see fourth entry),Adverse effect / intolerance,1.0,0.0,True,True,Incomplete excision/biopsy
+6229-8,4.0,4,2.0,2021-12-10,PO Azithromycin 160mg daily  PO Ethambutol 325mg daily  PO Moxifloxacin 160mg daily  PO Rifampin 237.5mg daily,azithromycin; rifamycin; ethambutol; fluoroquinolone,,NTM-directed,NTM-directed,keyword,25.5,1.0,,,0.0,1.0,True,True,No further intervention recorded
+6229-80,1.0,1,1.0,2006-01-22,PO Amoxicillin,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.47,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-80,2.0,2,2.0,2006-02-09,PO Clarithromycin,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,1.0,0.0,False,True,Complete excision
+6229-80,4.0,4,3.0,2022-03-06,PO Clarithromycin 80mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.23,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-81,1.0,1,1.0,2006-09-19,PO clarithromycin,clarithromycin,,NTM-directed,NTM-directed,keyword,0.33,1.0,,,1.0,0.0,True,False,Complete excision
+6229-81,3.0,3,2.0,2006-02-13,PO Clarithromycin 150mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.23,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-82,1.0,1,1.0,2005-11-23,PO Cephalexin,,cephalosporin,Empiric,Empiric,keyword,0.1,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-82,2.0,2,2.0,2005-11-26,IV Clindamycin,,clindamycin,Empiric,Empiric,keyword,0.03,0.0,"Stopped after 1 day, because risk of MRSA (parents are healthcare workers)",Other,1.0,0.0,False,True,Antibiotics
+6229-82,3.0,3,3.0,2005-11-27,IV Vancomycin 85mg q6h,,vancomycin,Empiric,Empiric,keyword,0.1,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-82,4.0,4,4.0,2005-11-29,PO Clindamycin 82.5mg q8h,,clindamycin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-82,5.0,5,5.0,2005-12-15,PO Clarithromycin ,clarithromycin,,NTM-directed,NTM-directed,keyword,0.7,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6229-82,7.0,7,6.0,2005-12-31,IV Tazocin 680mg q6h  IV gentamycin 20mg q8h,,,Unclassifiable,Unclassifiable,keyword,0.067,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-83,1.0,1,1.0,2005-05-13,PO amoxicillin,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.23,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-83,2.0,2,2.0,2005-05-17,PO Clarithromycin 400mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.7,1.0,,,1.0,0.0,False,True,Complete excision
+6229-83,4.0,4,3.0,2005-06-09,PO Clarithromycin 400mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.33,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-84,1.0,1,1.0,,,,,Unclassifiable,Unclassifiable,keyword,,,,,1.0,0.0,False,True,Antibiotics
+6229-84,2.0,2,2.0,2005-03-22,PO Clavulin 200mg q12h,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.23,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6229-84,4.0,4,3.0,2005-04-12,Clarithromycin 100mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,1.0,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-85,2.0,2,1.0,2005-02-01,PO Clindamycin 150mg q8h,,clindamycin,Empiric,Empiric,keyword,1.33,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-86,1.0,1,1.0,2004-12-15,PO Clarithromycin,clarithromycin,,NTM-directed,NTM-directed,keyword,,1.0,,,1.0,0.0,False,True,Complete excision
+6229-86,3.0,3,2.0,2005-01-27,PO Clarithromycin 200mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-87,2.0,2,1.0,2004-12-13,PO Clarithromycin 90mg q12h ,clarithromycin,,NTM-directed,NTM-directed,keyword,0.23,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-88,2.0,2,1.0,2004-10-26,PO Clarithromycin,clarithromycin,,NTM-directed,NTM-directed,keyword,0.46,1.0,,,1.0,0.0,True,True,Incomplete excision/biopsy
+6229-88,6.0,6,2.0,2004-11-19,PO Clarithromycin,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-89,2.0,2,1.0,2004-10-15,PO Clarithromycin 250mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.33,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-9,1.0,1,1.0,,,,,Unclassifiable,Unclassifiable,keyword,,,,,,,False,True,Incomplete excision/biopsy
+6229-9,3.0,3,2.0,,,,,Unclassifiable,Unclassifiable,keyword,,,,,,,True,True,Complete excision
+6229-90,2.0,2,1.0,2004-06-07,PO Clarithromycin 100mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.33,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-91,1.0,1,1.0,2004-05-23,IV Cefuroxime 400mg q8h,,cephalosporin,Empiric,Empiric,keyword,0.1,1.0,,,0.0,1.0,False,False,Antibiotics
+6229-91,2.0,2,2.0,2004-05-26,PO Clarithromycin 93mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,0.0,1.0,False,False,No further intervention recorded
+6229-92,1.0,1,1.0,2004-02-26,PO Clarithromycin,clarithromycin,,NTM-directed,NTM-directed,keyword,0.23,1.0,,,1.0,0.0,False,True,Complete excision
+6229-93,2.0,2,1.0,2004-02-01,PO Clarithromycin,clarithromycin,,NTM-directed,NTM-directed,keyword,1.0,1.0,,,1.0,0.0,True,True,Complete excision
+6229-93,4.0,4,2.0,2004-04-26,PO Clarithromycin 250mg q12h ,clarithromycin,,NTM-directed,NTM-directed,keyword,0.23,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-94,1.0,1,1.0,2004-04-13,PO Clarithromycin,clarithromycin,,NTM-directed,NTM-directed,keyword,0.23,1.0,,,1.0,0.0,False,True,Complete excision
+6229-95,1.0,1,1.0,2004-02-17,IV clindamycin 135mg q8h,,clindamycin,Empiric,Empiric,keyword,0.2,1.0,,,1.0,0.0,False,True,Antibiotics
+6229-95,2.0,2,2.0,2004-02-22,PO Rifabutin 70mg q24h,rifamycin,,NTM-directed,NTM-directed,keyword,0.93,1.0,,,1.0,0.0,False,True,Complete excision
+6229-95,4.0,4,3.0,2004-02-17,PO clarithromycin 174mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,0.0,1.0,False,True,No further intervention recorded
+6229-96,1.0,1,1.0,2003-12-31,PO Clarithromycin,clarithromycin,,NTM-directed,NTM-directed,keyword,1.0,1.0,,,1.0,0.0,False,True,Complete excision
+6229-96,3.0,3,2.0,2004-04-12,PO Clarithromycin 300mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6229-97,1.0,1,1.0,2004-02-10,IV Cefzil,,cephalosporin,Empiric,Empiric,keyword,0.7,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6229-98,1.0,1,1.0,2004-01-29,PO Clarithromycin 5mL BID,clarithromycin,,NTM-directed,NTM-directed,keyword,0.47,1.0,,,1.0,0.0,False,True,Complete excision
+6229-99,1.0,1,1.0,2003-11-12,PO Clarithromycin 100mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.33,1.0,,,1.0,0.0,False,True,Complete excision
+6229-99,3.0,3,2.0,2004-01-10,PO Clarithromycin 125mg q12h,clarithromycin,,NTM-directed,NTM-directed,keyword,0.33,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6230-3,1.0,1,1.0,2021-03-19,,,,Unclassifiable,Unclassifiable,keyword,,1.0,,,1.0,0.0,False,True,Complete excision
+6233-10,2.0,2,1.0,2023-03-04,Azithromycin 120mg po daily for at least 3 months planned  Rifampin 250mg po daily for at least 3 months planned,azithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,1.0,0.0,Stopped Rifampin after 1 month due to concern for skin changes and per physician recommendation given side effect  Family stopped giving azithromycin after about 1 month despite recommendations to continue,Adverse effect / intolerance,1.0,0.0,True,True,Incomplete excision/biopsy
+6233-10,4.0,4,2.0,2023-06-01,Clindamycin 140mg TID x 7 days  azithromycin 125mg daily initially planned for at least x 6 month  rifabutin 75 to 125mg daily initially planned for at least x 6 month,azithromycin; rifamycin,clindamycin,Mixed,Mixed,keyword,1.0,0.0,"side effects to medications including weight loss, decreased appetite, and fatigue so stopped at 1 month ID followup",Adverse effect / intolerance,0.0,1.0,True,True,Incomplete excision/biopsy
+6233-11,1.0,1,1.0,2020-05-08,  Clarithromycin  mg b.i.d. for 14 days,clarithromycin,,NTM-directed,NTM-directed,keyword,0.5,1.0,,,1.0,0.0,False,True,Complete excision
+6233-12,1.0,1,1.0,2019-06-22,Cefdinir 6/22/19  for a few days  IM ceftriaxone on 06/24/2019  PO Clindamycin 07/08/2019- 07/10/19  IV Unasyn 07/10-07/16/19  Augmentin 07/16/19-07/27/2019  Clindamycin IV 90mg q8hr 07/27/2019-08/01/2019,,amoxicillin/augmentin; ampicillin/unasyn; cephalosporin; clindamycin,Empiric,Empiric,keyword,1.25,,,,1.0,0.0,False,True,Antibiotics
+6233-12,2.0,2,2.0,2019-08-01,Azithromycin 90 mg PO daily for 8 weeks  Rifampin 150 mg PO daily for 8 weeks,azithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,2.0,1.0,,,0.0,1.0,True,False,Incomplete excision/biopsy
+6233-16,1.0,1,1.0,2019-02-23, Augmentin 400-57 mg/ 5 mL -  3 mL twice daily for 10 days,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6233-16,3.0,3,2.0,2019-03-11, clindamycin 105 mg 3 times daily for 10 days,,clindamycin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,True,True,Complete excision
+6233-17,1.0,1,1.0,2019-10-30, Augmentin 400-57 mg/ 5 mL- 6.5 mL twice daily for 10 days,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6233-2,2.0,2,1.0,2020-11-21,Azithromycin 200 mg daily x 90 days  Ethambutol 300 mg daily x 90 days  Rifampin 300 mg daily x 90 days,azithromycin; rifamycin; ethambutol,,NTM-directed,NTM-directed,keyword,3.0,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6233-20,1.0,1,1.0,2011-10-08,Clindamycin IV 30 mg/kg/day,,clindamycin,Empiric,Empiric,keyword,0.1,,,,1.0,0.0,True,False,Antibiotics
+6233-20,2.0,2,2.0,2010-10-04,Augmentin,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.1,0.0,,Not documented,1.0,0.0,False,True,Complete excision
+6233-22,1.0,1,1.0,2018-12-28,"Augmentin 150-62.5 mg/mL, 10 ml, oralley every 12 hrs, 14 days",,amoxicillin/augmentin,Empiric,Empiric,keyword,0.5,1.0,,,1.0,0.0,False,True,Antibiotics
+6233-22,2.0,2,2.0,2019-01-29,Clarithromycin 365 mg BID,clarithromycin,,NTM-directed,NTM-directed,keyword,,,,,0.0,1.0,True,False,Complete excision
+6233-23,2.0,2,1.0,,"Biaxin for ""extended period of time""",clarithromycin,,NTM-directed,NTM-directed,keyword,,,,,,,True,False,No further intervention recorded
+6233-26,1.0,1,1.0,,Augmentin,,amoxicillin/augmentin,Empiric,Empiric,keyword,,,,,1.0,0.0,False,True,Complete excision
+6233-27,1.0,1,1.0,,1st hospitalization 12/14/11:   Unasyn and clindamycin for a few days;  Switched to Ceftriaxone and clindamycin per ID recommendations. Discharged on Clindamycin 300 mg po tid x 10 days    2nd hospitalization 1/26/12  IV clindamycin and Unasyn,,ampicillin/unasyn; cephalosporin; clindamycin,Empiric,Empiric,keyword,,,,,,,False,True,Complete excision
+6233-30,1.0,1,1.0,2018-05-01,Clarithromycin 150mg BID,clarithromycin,,NTM-directed,NTM-directed,keyword,2.0,1.0,,,1.0,0.0,False,True,Complete excision
+6233-31,1.0,1,1.0,2018-08-20,,,,Unclassifiable,Unclassifiable,keyword,,0.0,Lost to follow up,Lost to follow-up,0.0,1.0,False,False,No further intervention recorded
+6233-4,3.0,3,1.0,2019-02-07,Augmentin 200 mg- 28.5 mg BID for 10 days,,amoxicillin/augmentin,Empiric,Empiric,keyword,,1.0,,,1.0,0.0,True,True,Antibiotics
+6233-4,4.0,4,2.0,2019-02-20,Clarithromycin 62.5 mg BID for 6 weeks,clarithromycin,,NTM-directed,NTM-directed,keyword,1.5,1.0,,,0.0,1.0,True,True,No further intervention recorded
+6233-6,1.0,1,1.0,2020-06-12, clarithromycin 87.5  mg b.i.d. x14 days,clarithromycin,,NTM-directed,NTM-directed,keyword,0.5,1.0,,,1.0,0.0,False,True,Complete excision
+6233-7,1.0,1,1.0,2024-06-01,Azithromycin (unclear dosage) x 0.25 months  Repeat azithromycin 10mg/kg per dose daily  x 5 months and Rifampin 10mg/kg per dose daily x 4 months  ,azithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,5.0,1.0,,,0.0,1.0,False,False,No further intervention recorded
+6233-8,2.0,2,1.0,,"amoxicillin 90 mg/kg/day div TID x 10 days  clarithromycin 15 to 30 mg/kg daily po x 6 months   rifampin 15-20mg/kg daily po x 6 months  Also was on interferon gamma with immunology, MWF 0.06 mL subq inj (2,000,000 intl units/0.5mL) x 4 months",clarithromycin; rifamycin,amoxicillin/augmentin,Mixed,Mixed,keyword,6.0,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6233-9,2.0,2,1.0,2024-11-12,azithromycin 5cc daily (200mg/5cc)  rifampin 8cc daily (25mg/cc),azithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,7.0,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6591-1,1.0,1,1.0,2014-06-17,Biaxin 250 mg   Rifampin 150mg   Pyrazinamide 500mg   Isoniazid 300mg ,clarithromycin; rifamycin; isoniazid; pyrazinamide,,NTM-directed,NTM-directed,keyword,2.0,1.0,,,1.0,0.0,False,True,Complete excision
+6591-10,1.0,1,1.0,2018-04-03,Clindamycin 16 mL,,clindamycin,Empiric,Empiric,keyword,0.75,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6591-10,3.0,3,2.0,2018-04-21,"clarithromycin 175 mg QD, rifampin 350 mg",clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,4.0,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6591-11,1.0,1,1.0,2016-05-12,rifampin 50 mg QD  clarithromycin 75 mg BID  ,clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,3.0,1.0,,,1.0,0.0,False,True,Complete excision
+6591-12,1.0,1,1.0,2017-04-02,clarithromycin 90 mg BID  rifampin 100 mg daily ,clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,2.5,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6591-13,3.0,3,1.0,2013-04-16,azithromycin 130 mg daily  rifampin 200 mg daily,azithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,8.0,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6591-15,2.0,2,1.0,2016-04-20,"rifampin 160 mg QD, clarithromycin 120 mg BID",clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,5.0,1.0,,,1.0,0.0,True,True,Complete excision
+6591-16,2.0,2,1.0,2017-12-20,80 mg BID clarithromycin  100 mg QD rifampin ,clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,4.5,1.0,,,1.0,0.0,True,False,Complete excision
+6591-16,4.0,4,2.0,2014-04-02,rifabutin 150 mg QD,rifamycin,,NTM-directed,NTM-directed,keyword,1.5,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6591-17,1.0,1,1.0,2017-03-09,clarithromycin 100 mg BID  rifampin 150 mg QD,clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,3.0,1.0,,,1.0,0.0,False,True,Complete excision
+6591-18,2.0,2,1.0,2014-10-15,Clarithromycin 125 mg BID  rifabutin 75 mg QD,clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,3.0,0.0,switched to rifampin 160 mg BID,Regimen change (other/unspecified reason),1.0,0.0,True,True,Complete excision
+6591-19,2.0,2,1.0,2014-06-19,Clarithromycin 500 mg BID   Rifampin 300 mg BID,clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,3.0,1.0,,,1.0,0.0,True,True,Complete excision
+6591-2,1.0,1,1.0,2017-06-27,clarithromycin 125 mg/5mL,clarithromycin,,NTM-directed,NTM-directed,keyword,1.0,1.0,,,1.0,0.0,False,True,Complete excision
+6591-20,1.0,1,1.0,2015-04-29,clarithromycin 120 mg BID,clarithromycin,,NTM-directed,NTM-directed,keyword,5.0,1.0,,,1.0,0.0,False,True,Complete excision
+6591-21,2.0,2,1.0,2013-05-09,,,,Unclassifiable,Unclassifiable,keyword,7.0,0.0,switched to rifabutin on 6/14 due to resistance to rifampin on cultures,Regimen change (other/unspecified reason),1.0,0.0,True,True,Complete excision
+6591-21,4.0,4,2.0,2014-01-01,clarithromycin 115 mg BID  rifabutin150 mg QD,clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,2.0,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6591-22,2.0,2,1.0,,"clarithromycin, rifampon",clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,,,,,1.0,0.0,True,True,Complete excision
+6591-23,2.0,2,1.0,2014-03-27,clarithromycin 75 mg BID,clarithromycin,,NTM-directed,NTM-directed,keyword,4.0,0.0,"lack of improvement, rifampin added in",Lack of response,1.0,0.0,True,True,Incomplete excision/biopsy
+6591-24,2.0,2,1.0,2021-09-17,cephalexin 250 mg ,,cephalosporin,Empiric,Empiric,keyword,0.5,1.0,,,1.0,0.0,True,True,Antibiotics
+6591-24,3.0,3,2.0,2021-10-03,clarithryomycin 150 mg BID   rifampin 150 mg QD,clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,6.0,1.0,,,1.0,0.0,True,True,Incomplete excision/biopsy
+6591-25,1.0,1,1.0,2021-04-23,clarithromycin 500 mg BID,clarithromycin,,NTM-directed,NTM-directed,keyword,5.0,1.0,,,1.0,0.0,False,True,Complete excision
+6591-26,1.0,1,1.0,2023-01-28,"cephalexin (KEFLEX) 250 mg/5 mL suspension; Give 3.4 mL (170 mg total, 12.5 mg/kg/dose x 13.8 kg) by mouth every 8 hours for 10 days ",,cephalosporin,Empiric,Empiric,keyword,0.3,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+6591-26,3.0,3,2.0,2023-02-27,Rifampin 140 mg QD   Clarithromycin 100 mg BID,clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,3.5,1.0,,,1.0,0.0,True,True,Complete excision
+6591-27,1.0,1,1.0,2023-09-19,clarithromyicin 100mg BID   Rifampin 150mg QD ,clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,3.0,1.0,,,1.0,0.0,False,True,Complete excision
+6591-29,2.0,2,1.0,2017-02-07,clarithromycin  rifampin,clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,1.0,1.0,,,1.0,0.0,True,True,Complete excision
+6591-3,1.0,1,1.0,2016-06-04,clarithromycin 15 mg/kg/day   Rifampin 150 mg QD,clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,1.0,1.0,,,1.0,0.0,False,True,Complete excision
+6591-30,2.0,2,1.0,2019-02-04,clarithromycin 1000 mg BID  rifampin 150 BID,clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,2.0,1.0,,,0.0,1.0,True,False,No further intervention recorded
+6591-31,2.0,2,1.0,2019-01-26,clarithromycin 100 mg BID,clarithromycin,,NTM-directed,NTM-directed,keyword,3.0,1.0,,,1.0,0.0,False,True,Antibiotics
+6591-31,3.0,3,2.0,2019-02-13,clarithromycin 90 mg BID  rifampin 100 mg BID,clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,3.0,1.0,,,1.0,0.0,True,True,Complete excision
+6591-32,2.0,2,1.0,2019-01-22,clarithromycin 77 mg BID  rifampin 150 mg QD   ,clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,2.0,1.0,,,1.0,0.0,True,False,No further intervention recorded
+6591-33,1.0,1,1.0,2019-02-05,clarithromycin 125 mg BID,clarithromycin,,NTM-directed,NTM-directed,keyword,0.5,1.0,,,1.0,0.0,False,True,Antibiotics
+6591-33,2.0,2,2.0,2019-02-15,rifampin 125 mg BID,rifamycin,,NTM-directed,NTM-directed,keyword,3.0,1.0,,,1.0,0.0,False,True,Complete excision
+6591-4,1.0,1,1.0,2016-03-23,Clarithromycin 250 mg BID  Rifampin 150 mg BID,clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,6.0,1.0,,,1.0,0.0,False,True,Complete excision
+6591-5,1.0,1,1.0,2014-10-15,Clarithromycin 125 mg (5mL) BID   Rifampin 150 mg QD,clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,1.0,1.0,,,1.0,0.0,False,True,Complete excision
+6591-6,1.0,1,1.0,2016-01-01,clindamycin (no dosage available),,clindamycin,Empiric,Empiric,keyword,7.0,1.0,,,1.0,0.0,False,True,Complete excision
+6591-6,3.0,3,2.0,2016-03-30,clarithromycin 250 mg BID  levofloxacin 250 mg QD,clarithromycin; fluoroquinolone,,NTM-directed,NTM-directed,keyword,50.0,1.0,,,1.0,0.0,False,True,No further intervention recorded
+6591-7,1.0,1,1.0,2010-04-07,Azithromycin,azithromycin,,NTM-directed,Empiric,keyword,0.25,1.0,,,1.0,0.0,False,True,Antibiotics
+6591-7,2.0,2,2.0,2010-04-14,Rifampin 100mg   Biaxin 125mg ,clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,0.5,1.0,,,1.0,0.0,False,True,Complete excision
+6591-7,4.0,4,3.0,2010-06-09,Biaxin 100mg BID   Rifampin 150mg QD ,clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,2.0,1.0,,,1.0,0.0,True,True,Antibiotics
+6591-7,5.0,5,4.0,2010-08-09,Ciprofloxacin 125mg BID   Ethambutol 200mg QD ,ethambutol; fluoroquinolone,,NTM-directed,NTM-directed,keyword,2.0,1.0,,,1.0,0.0,True,True,Complete excision
+6591-8,1.0,1,1.0,2017-07-05,Rifampin 130 mg QD  Clarithromycin 100 mg BID,clarithromycin; rifamycin,,NTM-directed,NTM-directed,keyword,0.15,0.0,had surgery,Surgery / hospital admission,0.0,1.0,False,True,Incomplete excision/biopsy
+6591-9,3.0,3,1.0,2017-03-21,"rifampin (300 mg QD), azithromycin (4 mL QD) , ethambutol (100 mg QD)",azithromycin; rifamycin; ethambutol,,NTM-directed,NTM-directed,keyword,7.0,1.0,,,0.0,1.0,True,False,No further intervention recorded
+7,1.0,1,1.0,2019-09-24,"Augmentin 400-57 mg/ 5mL, 7mL (560g) by mouth bid",,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+8,1.0,1,1.0,2014-09-10,Augmentin-ES 600mg po bid,,amoxicillin/augmentin,Empiric,Empiric,keyword,0.33,1.0,,,1.0,0.0,False,True,Incomplete excision/biopsy
+8,3.0,3,2.0,2014-10-10,Clarithromycin 100 mg po bid,clarithromycin,,NTM-directed,NTM-directed,keyword,3.5,1.0,,,1.0,0.0,True,True,Complete excision
+9,1.0,1,1.0,2017-08-03,"Azithromycin 200mg/5mL  6 22.5mL po first day, then 3mL po qd",azithromycin,,NTM-directed,Empiric,keyword,0.17,1.0,,,1.0,0.0,False,False,No further intervention recorded
