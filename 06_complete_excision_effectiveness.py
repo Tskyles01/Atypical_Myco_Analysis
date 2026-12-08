@@ -279,6 +279,175 @@ ax.set_title("Duration of disease: presentation to last known disease identifica
              + (f"\nMann-Whitney p={p_mw:.3f}" if pd.notna(p_mw) else ""), fontsize=10)
 save(fig, "fig3_time_res_distribution.png")
 
+
+# ============================================================
+# FIGURE 3B: DURATION OF DISEASE
+# ANY COMPLETE EXCISION VS NO COMPLETE EXCISION
+# ============================================================
+
+p("\n=== FIGURE 3B: DURATION BY COMPLETE EXCISION STATUS ===")
+
+# Start with all eligible patients, not just the excision cohort
+duration_cohort = base.copy()
+
+duration_cohort["followup"] = num(duration_cohort["followup"])
+duration_cohort["time_res"] = num(duration_cohort["time_res"])
+
+# Include patients with documented follow-up
+duration_cohort = duration_cohort[
+    duration_cohort["followup"].eq(1)
+].copy()
+
+# Identify patients with at least one complete excision
+excision_ids = set(
+    iv.loc[iv["int_type"].eq(4), "record_id"]
+)
+
+duration_cohort["excision_group"] = np.where(
+    duration_cohort["record_id"].isin(excision_ids),
+    "Any complete excision",
+    "No complete excision"
+)
+
+# Exclude missing duration values from statistical comparison
+duration_analysis = duration_cohort[
+    duration_cohort["time_res"].notna()
+].copy()
+
+groups_3b = [
+    "Any complete excision",
+    "No complete excision"
+]
+
+duration_results = []
+plot_data = []
+
+for group in groups_3b:
+
+    x = duration_analysis.loc[
+        duration_analysis["excision_group"].eq(group),
+        "time_res"
+    ]
+
+    plot_data.append(x.to_numpy())
+
+    duration_results.append({
+        "Group": group,
+        "N": len(x),
+        "Median months": x.median(),
+        "Q1": x.quantile(0.25),
+        "Q3": x.quantile(0.75),
+        "Minimum": x.min(),
+        "Maximum": x.max(),
+        "Median (IQR)": med_iqr(x)
+    })
+
+duration_3b_results = pd.DataFrame(duration_results)
+
+p(duration_3b_results.to_string(index=False))
+
+# Mann-Whitney U test
+if all(len(x) > 0 for x in plot_data):
+
+    mw_stat, p_3b = mannwhitneyu(
+        plot_data[0],
+        plot_data[1],
+        alternative="two-sided"
+    )
+
+else:
+    mw_stat = np.nan
+    p_3b = np.nan
+
+p(f"\nMann-Whitney U statistic: {mw_stat}")
+p(f"Mann-Whitney p-value: {p_3b}")
+
+p(
+    "Note: time_res represents months from presentation "
+    "to last known disease identification, not time "
+    "from surgery to confirmed healing."
+)
+
+# ------------------------------------------------------------
+# CREATE FIGURE 3B
+# ------------------------------------------------------------
+
+fig, ax = plt.subplots(figsize=(8, 5))
+
+colors = ["#4C72B0", "#DD8452"]
+
+# Boxplots
+bp = ax.boxplot(
+    plot_data,
+    patch_artist=True,
+    widths=0.45,
+    showfliers=False,
+    medianprops={"color": "black", "linewidth": 2}
+)
+
+for patch, color in zip(bp["boxes"], colors):
+    patch.set_facecolor(color)
+    patch.set_alpha(0.45)
+
+# Individual patient observations
+rng = np.random.default_rng(42)
+
+for i, (values, color) in enumerate(
+    zip(plot_data, colors),
+    start=1
+):
+
+    jitter = rng.uniform(
+        -0.12,
+        0.12,
+        len(values)
+    )
+
+    ax.scatter(
+        np.full(len(values), i) + jitter,
+        values,
+        color=color,
+        alpha=0.65,
+        s=18,
+        zorder=3
+    )
+
+# Group labels with sample sizes
+ax.set_xticks(
+    [1, 2],
+    [
+        f"{group}\n(n={len(values)})"
+        for group, values in zip(groups_3b, plot_data)
+    ]
+)
+
+ax.set_ylabel("Duration of disease (months)")
+
+# Statistical annotation
+if pd.notna(p_3b):
+
+    p_label = (
+        "p < 0.001"
+        if p_3b < 0.001
+        else f"p = {p_3b:.3f}"
+    )
+
+else:
+    p_label = "p = not testable"
+
+ax.set_title(
+    "Duration of disease by complete excision status\n"
+    f"Mann-Whitney U test: {p_label}"
+)
+
+save(
+    fig,
+    "fig3b_duration_excision_vs_no_excision.png"
+)
+
+p("\nFigure 3B saved successfully.")
+
+
 # Fig 4 complications
 o = comp_tab.iloc[::-1]
 fig, ax = plt.subplots(figsize=(7.5, 4))
@@ -545,6 +714,35 @@ with pd.ExcelWriter(
         index=False
     )
 
+    # Figure 3B: Duration by complete excision status
+    duration_3b_results.to_excel(
+        w,
+        sheet_name="Duration excision vs none",
+        index=False
+    )
+
+    duration_analysis[
+        [
+            "record_id",
+            "excision_group",
+            "time_res"
+        ]
+    ].to_excel(
+        w,
+        sheet_name="Duration comparison patients",
+        index=False
+    )
+
+    pd.DataFrame([{
+        "Test": "Mann-Whitney U",
+        "Statistic": mw_stat,
+        "p-value": p_3b
+    }]).to_excel(
+        w,
+        sheet_name="Duration comparison test",
+        index=False
+    )
+
     # Original analyses
     flow.to_excel(
         w,
@@ -604,4 +802,4 @@ with open(
 ) as f:
     f.write("\n".join(out_lines))
 
-print(f"\nAll results + 5 figures saved in: {OUTDIR}")
+print(f"\nAll results + 6 figures saved in: {OUTDIR}")

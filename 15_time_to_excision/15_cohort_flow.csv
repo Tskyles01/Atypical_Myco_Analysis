@@ -1,0 +1,6 @@
+Step,N
+Patients with a complete excision,344
+  ...with int_dt,339
+  ...and physpresent_dt,331
+  ...and priorsymp,244
+  ...excluding negative intervals (date errors) -> FINAL COHORT,241

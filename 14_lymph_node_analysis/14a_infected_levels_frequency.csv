@@ -1,0 +1,14 @@
+Level,Patients with path read at level,Infected (necrotizing gran. or AFB+),% of cohort,95% CI low,95% CI high,% of reads at that level positive,Infected (any granulomatous),% of cohort (any granulomatous)
+Level Ia,17,15,5.4,3.0,8.7,88.2,17,6.1
+Level Ib,82,77,27.6,22.4,33.2,93.9,81,29.0
+Level IIa,172,139,49.8,43.8,55.8,80.8,155,55.6
+Level IIb,90,68,24.4,19.5,29.8,75.6,78,28.0
+Level III,67,49,17.6,13.3,22.5,73.1,57,20.4
+Level IV,19,16,5.7,3.3,9.1,84.2,18,6.5
+Level Va,21,18,6.5,3.9,10.0,85.7,18,6.5
+Level Vb,9,8,2.9,1.2,5.6,88.9,9,3.2
+Level VI,1,1,0.4,0.0,2.0,100.0,1,0.4
+Parotid,69,52,18.6,14.2,23.7,75.4,56,20.1
+Parapharyngeal,2,2,0.7,0.1,2.6,100.0,2,0.7
+Submandibular gland,23,19,6.8,4.1,10.4,82.6,22,7.9
+Other specimen,17,13,4.7,2.5,7.8,76.5,16,5.7

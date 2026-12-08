@@ -1,0 +1,10 @@
+Step,N
+Patients with any FNA instance,44
+FNA is the ONLY intervention instance,2
+  ...and followup = 1,2
+  ...and txfail documented  -> FNA-alone cohort,2
+"Complete excision ONLY, followup=1, txfail documented",19
+"FNA instances (followup=1, txfail documented)",43
+  from N patients,38
+"Complete-excision instances (followup=1, txfail documented)",248
+  from N patients,225

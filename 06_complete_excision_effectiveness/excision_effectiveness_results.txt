@@ -57,6 +57,17 @@ Unsatisfactory scarring    10/185 (5.4%; 95% CI 2.6-9.7)    3/40 (7.5%; 95% CI 1
         Frey's syndrome     6/185 (3.2%; 95% CI 1.2-6.9)    1/40 (2.5%; 95% CI 0.1-13.2)      1.0000
        Any complication 81/185 (43.8%; 95% CI 36.5-51.3) 21/40 (52.5%; 95% CI 36.1-68.5)      0.3817
 
+=== FIGURE 3B: DURATION BY COMPLETE EXCISION STATUS ===
+                Group   N  Median months  Q1    Q3  Minimum  Maximum                                        Median (IQR)
+Any complete excision 229          3.000 1.8  6.17     0.17    111.0 n=229, median 3.0 mo (IQR 1.8-6.2), range 0.2-111.0
+ No complete excision  64          4.375 2.0 10.00     0.20    108.0 n=64, median 4.4 mo (IQR 2.0-10.0), range 0.2-108.0
+
+Mann-Whitney U statistic: 6257.0
+Mann-Whitney p-value: 0.07356059668199827
+Note: time_res represents months from presentation to last known disease identification, not time from surgery to confirmed healing.
+
+Figure 3B saved successfully.
+
 === COMPLETE EXCISION ONLY VS ADDITIONAL TREATMENT ===
                       Treatment group  Success n   N  Success (%)  95% CI low  95% CI high                     n (%; 95% CI)
                Complete excision only         17  19    89.473684   66.862334    98.698784   17/19 (89.5%; 95% CI 66.9-98.7)

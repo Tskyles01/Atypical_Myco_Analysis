@@ -1,0 +1,6 @@
+Analysis,Outcome,FNA alone k/N,Complete excision only k/N,Odds ratio,Fisher p,FNA instances k/N,Complete excision instances k/N
+A: patient level,Cured (txfail=0),1/2,18/19,0.05555555555555555,0.18571428571428572,,
+A: patient level,Re-intervention (txfail_done=2),0/2,0/19,,1.0,,
+A: patient level,Fistula (comp___2),0/2,1/19,0.0,1.0,,
+B: instance level,Success (txfail=0),,,0.020314629010281183,1.534889549710779e-21,4/43,207/248
+B: instance level,Re-intervention (txfail_done=2),,,44.81111111111111,2.9929713523318736e-22,37/43,30/248

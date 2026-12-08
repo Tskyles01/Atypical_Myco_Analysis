@@ -1,0 +1,11 @@
+Group,Outcome,k,N,Percent,CI_low_%,CI_high_%,Analysis
+FNA alone,Cured (txfail=0),1,2,50.0,1.3,98.7,A: patient level
+FNA alone,Re-intervention (txfail_done=2),0,2,0.0,0.0,84.2,A: patient level
+FNA alone,Fistula (comp___2),0,2,0.0,0.0,84.2,A: patient level
+Complete excision only,Cured (txfail=0),18,19,94.7,74.0,99.9,A: patient level
+Complete excision only,Re-intervention (txfail_done=2),0,19,0.0,0.0,17.6,A: patient level
+Complete excision only,Fistula (comp___2),1,19,5.3,0.1,26.0,A: patient level
+FNA instances,Success (txfail=0),4,43,9.3,2.6,22.1,B: instance level
+FNA instances,Re-intervention (txfail_done=2),37,43,86.0,72.1,94.7,B: instance level
+Complete excision instances,Success (txfail=0),207,248,83.5,78.2,87.9,B: instance level
+Complete excision instances,Re-intervention (txfail_done=2),30,248,12.1,8.3,16.8,B: instance level

@@ -1,0 +1,83 @@
+Records (non-repeating rows): 446
+Excluded 'None of the above' only: 4
+
+Incomplete-excision (int_type=3) instances by type:
+label
+I&D                                        60
+FNA                                        51
+Excisional biopsy                          27
+Incision & curettage                       23
+Selective neck dissection                  14
+Incisional biopsy                          12
+Incomplete excision (type not recorded)    10
+Core needle biopsy                          5
+
+================================================================================
+CURETTAGE EFFECTIVENESS (index = first curettage)
+================================================================================
+                                                      Step   n
+                                         Eligible patients 442
+Patients with >=1 curettage (int_type=3, int_inexc_type=2)  23
+                             ...with followup = 1 (cohort)  22
+               Excluded: txfail missing on index curettage   1
+                                                Analyzable  21
+                                Patients with >1 curettage   0
+                Index curettage was the first intervention   6
+
+Outcomes after curettage (exact Clopper-Pearson 95% CI):
+                                                       Outcome  Total  Evaluable  Event n    %  95% CI low  95% CI high                   n (%; 95% CI)  Not evaluable
+                     Cure (txfail=0 AND no persistent disease)     21         21        9 42.9        21.8         66.0  9/21 (42.9%; 95% CI 21.8-66.0)              0
+                    Index curettage not failed (txfail=0 only)     21         21       10 47.6        25.7         70.2 10/21 (47.6%; 95% CI 25.7-70.2)              0
+                               Re-intervention (txfail_done=2)     21         21       11 52.4        29.8         74.3 11/21 (52.4%; 95% CI 29.8-74.3)              0
+Supplemental: any later intervention recorded (abx or surgery)     21         21       13 61.9        38.4         81.9 13/21 (61.9%; 95% CI 38.4-81.9)              0
+                         Supplemental: later complete excision     21         21        7 33.3        14.6         57.0  7/21 (33.3%; 95% CI 14.6-57.0)              0
+                                            Fistula (comp___2)     21         21        8 38.1        18.1         61.6  8/21 (38.1%; 95% CI 18.1-61.6)              0
+Failed curettage with txfail_done blank (re-intervention not evaluable): 0
+Fistula: patient-level comp___2, any time during treatment; cannot be attributed to the curettage alone.
+
+What was done after failed curettage (txfail_done)  n
+                                  New intervention 11
+
+Next recorded intervention after failed curettage  n
+                                      Antibiotics  7
+                                Complete excision  2
+                                              I&D  1
+                 No further intervention recorded  1
+
+================================================================================
+INSTANCE LEVEL: every curettage instance
+================================================================================
+                                                 Outcome  Patients  Total  Evaluable  Event n    %  95% CI low  95% CI high                   n (%; 95% CI)  Not evaluable
+          All curettage instances: not failed (txfail=0)        23     23         22       10 45.5        24.4         67.8 10/22 (45.5%; 95% CI 24.4-67.8)              1
+All curettage instances: re-intervention (txfail_done=2)        23     23         22       12 54.5        32.2         75.6 12/22 (54.5%; 95% CI 32.2-75.6)              1
+                               1st curettage: not failed        23     23         22       10 45.5        24.4         67.8 10/22 (45.5%; 95% CI 24.4-67.8)              1
+                     Repeat curettage (2nd+): not failed         0      0          0        0  NaN         NaN          NaN                             0/0              0
+
+================================================================================
+COMPARISON WITH COMPLETE EXCISION
+================================================================================
+Primary: curettage analyzable n=21 vs complete excision (never had curettage) analyzable n=217 (CE patients without curettage: 336; followup=1: 290)
+Sensitivity (first surgery): curettage first n=17 vs complete excision first n=156; first surgery was another incomplete-excision type (excluded): 129
+                                    Comparison                                   Outcome                       Curettage                 Complete excision  Proc %  CE %  OR (Curettage vs CE)  95% CI low  95% CI high  Haldane correction  Fisher p
+Primary: Curettage vs CE (never had curettage) Cure (txfail=0 AND no persistent disease)  9/21 (42.9%; 95% CI 21.8-66.0) 181/217 (83.4%; 95% CI 77.8-88.1)    42.9  83.4                 0.149       0.059        0.380               False    0.0001
+Primary: Curettage vs CE (never had curettage)           Re-intervention (txfail_done=2) 11/21 (52.4%; 95% CI 29.8-74.3)    21/216 (9.7%; 95% CI 6.1-14.5)    52.4   9.7                10.214       3.882       26.877               False    0.0000
+Primary: Curettage vs CE (never had curettage)                        Fistula (comp___2)  8/21 (38.1%; 95% CI 18.1-61.6)   28/217 (12.9%; 95% CI 8.7-18.1)    38.1  12.9                 4.154       1.581       10.914               False    0.0060
+    Sensitivity: first surgery curettage vs CE Cure (txfail=0 AND no persistent disease)  8/17 (47.1%; 95% CI 23.0-72.2) 134/156 (85.9%; 95% CI 79.4-90.9)    47.1  85.9                 0.146       0.051        0.419               False    0.0006
+    Sensitivity: first surgery curettage vs CE           Re-intervention (txfail_done=2)  8/17 (47.1%; 95% CI 23.0-72.2)    14/156 (9.0%; 95% CI 5.0-14.6)    47.1   9.0                 9.016       3.003       27.067               False    0.0002
+    Sensitivity: first surgery curettage vs CE                        Fistula (comp___2)  6/17 (35.3%; 95% CI 14.2-61.7)   20/156 (12.8%; 95% CI 8.0-19.1)    35.3  12.8                 3.709       1.235       11.142               False    0.0250
+
+================================================================================
+DURATION OF DISEASE (time_res: presentation -> last known disease identification, months)
+================================================================================
+                                            Group                                             Summary
+                       Curettage (all analyzable)   n=18, median 3.2 mo (IQR 2.0-9.0), range 1.0-35.0
+           Complete excision, never had Curettage n=207, median 3.0 mo (IQR 1.8-6.2), range 0.2-111.0
+  Curettage vs complete excision (Mann-Whitney U)                                            p=0.3642
+                                 Curettage: cured    n=9, median 2.0 mo (IQR 1.8-3.1), range 1.0-10.0
+                             Curettage: not cured   n=9, median 6.0 mo (IQR 6.0-12.0), range 1.0-35.0
+              Cured vs not cured (Mann-Whitney U)                                            p=0.0211
+                       Curettage: re-intervention   n=9, median 6.0 mo (IQR 6.0-12.0), range 1.0-35.0
+                    Curettage: no re-intervention    n=9, median 2.0 mo (IQR 1.8-3.1), range 1.0-10.0
+         Re-intervention vs none (Mann-Whitney U)                                            p=0.0211
+time_res blank: Curettage 3 of 21; complete excision 10 of 217
+Note: time_res is patient-level and covers the whole treatment course, not time from the curettage to healing.

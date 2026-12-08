@@ -1,0 +1,176 @@
+# 15_time_to_excision.py
+# Does time from symptom onset to complete excision affect outcomes?
+#
+# Cohort: patients with a complete excision (int_type=4) and int_dt, physpresent_dt, priorsymp all present.
+#   If a patient has >1 complete excision, the FIRST (earliest int_dt) is used.
+#   Intervals < 0 (excision dated before presentation) are flagged and excluded as date errors.
+# Interval (months) = priorsymp + (int_dt - physpresent_dt) / 30.4
+# Outcomes:
+#   Any complication = any comp___1-5 checked (patient-level; requires followup=1)
+#   Treatment failure = txfail on that complete-excision instance (blank = excluded, not "no")
+#   Persistent/recurrent disease = persistent_disease (requires followup=1)
+# Tests: logistic regression (per month, and per log2 month as sensitivity), Mann-Whitney U,
+#        Spearman's rho of interval vs time_res.
+
+import os
+import warnings
+warnings.filterwarnings("ignore")
+import numpy as np
+import pandas as pd
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+plt.rcParams["axes.grid"] = False
+from scipy.stats import mannwhitneyu, spearmanr
+import statsmodels.api as sm
+
+DATA_FILE = "IncidenceGeographicD_DATA_2026-12-06_1834.csv"
+OUT_DIR = "15_time_to_excision"
+os.makedirs(OUT_DIR, exist_ok=True)
+
+df = pd.read_csv(DATA_FILE, low_memory=False)
+num_cols = ["int_type", "txfail", "followup", "persistent_disease", "priorsymp", "time_res",
+            "inclusion_criteria___10"] + [f"comp___{i}" for i in range(1, 6)]
+for c in num_cols:
+    df[c] = pd.to_numeric(df[c], errors="coerce")
+for c in ["int_dt", "physpresent_dt"]:
+    df[c] = pd.to_datetime(df[c], errors="coerce")
+
+# ---------------- PATIENT-LEVEL ----------------
+base = df[df["redcap_repeat_instrument"].isna()].copy()
+base = base[base["inclusion_criteria___10"] != 1]
+comp_cols = [f"comp___{i}" for i in range(1, 6)]
+base["any_comp"] = np.where(base["followup"] == 1, (base[comp_cols].fillna(0).max(axis=1) == 1).astype(float), np.nan)
+base["persist"] = np.where(base["followup"] == 1, base["persistent_disease"], np.nan)
+base = base[["record_id", "physpresent_dt", "priorsymp", "time_res", "followup", "any_comp", "persist"]]
+
+# ---------------- FIRST COMPLETE EXCISION ----------------
+iv = df[(df["redcap_repeat_instrument"] == "interventionsmanagement") & (df["int_type"] == 4)]
+flow = [("Patients with a complete excision", iv["record_id"].nunique())]
+ce = iv[iv["int_dt"].notna()].sort_values(["record_id", "int_dt"]).groupby("record_id").first().reset_index()
+ce = ce[["record_id", "int_dt", "txfail"]].merge(base, on="record_id", how="inner")
+flow.append(("  ...with int_dt", len(ce)))
+ce = ce[ce["physpresent_dt"].notna()]; flow.append(("  ...and physpresent_dt", len(ce)))
+ce = ce[ce["priorsymp"].notna()]; flow.append(("  ...and priorsymp", len(ce)))
+
+ce["interval_mo"] = ce["priorsymp"] + (ce["int_dt"] - ce["physpresent_dt"]).dt.days / 30.4
+neg = ce[ce["interval_mo"] < 0]
+neg[["record_id", "physpresent_dt", "int_dt", "priorsymp", "interval_mo"]].to_csv(
+    os.path.join(OUT_DIR, "15_flag_negative_intervals.csv"), index=False)
+ce = ce[ce["interval_mo"] >= 0]
+flow.append(("  ...excluding negative intervals (date errors) -> FINAL COHORT", len(ce)))
+flow = pd.DataFrame(flow, columns=["Step", "N"])
+flow.to_csv(os.path.join(OUT_DIR, "15_cohort_flow.csv"), index=False)
+ce.to_csv(os.path.join(OUT_DIR, "15_patient_level_data.csv"), index=False)
+
+# ---------------- TESTS ----------------
+OUTCOMES = {"any_comp": "Any complication", "txfail": "Treatment failure", "persist": "Persistent/recurrent disease"}
+
+def logit(y, x):
+    X = sm.add_constant(x)
+    try:
+        m = sm.Logit(y, X).fit(disp=0)
+        OR = np.exp(m.params.iloc[1]); lo, hi = np.exp(m.conf_int().iloc[1])
+        return OR, lo, hi, m.pvalues.iloc[1]
+    except Exception:
+        return np.nan, np.nan, np.nan, np.nan
+
+rows = []
+for col, lab in OUTCOMES.items():
+    d = ce[ce[col].notna()]
+    y = d[col].astype(int); x = d["interval_mo"]
+    yes, no = x[y == 1], x[y == 0]
+    OR, lo, hi, p = logit(y, x)
+    OR2, lo2, hi2, p2 = logit(y, np.log2(x + 1))
+    mw_p = mannwhitneyu(yes, no, alternative="two-sided").pvalue if len(yes) and len(no) else np.nan
+    rows.append({"Outcome": lab, "N": len(d), "Events": int(y.sum()),
+                 "Median interval if YES (IQR)": f"{yes.median():.1f} ({yes.quantile(.25):.1f}-{yes.quantile(.75):.1f})" if len(yes) else "NA",
+                 "Median interval if NO (IQR)": f"{no.median():.1f} ({no.quantile(.25):.1f}-{no.quantile(.75):.1f})" if len(no) else "NA",
+                 "Mann-Whitney p": mw_p,
+                 "OR per month": OR, "OR 95% CI": f"{lo:.2f}-{hi:.2f}", "Logistic p": p,
+                 "OR per doubling (log2)": OR2, "OR log2 95% CI": f"{lo2:.2f}-{hi2:.2f}", "Logistic log2 p": p2})
+res = pd.DataFrame(rows)
+if (res["Events"] < 10).any():
+    res["Note"] = np.where(res["Events"] < 10, "<10 events: logistic estimate unstable", "")
+res.to_csv(os.path.join(OUT_DIR, "15_outcomes_vs_interval.csv"), index=False)
+
+# Spearman: interval vs time_res
+d = ce[ce["time_res"].notna()]
+rho, sp_p = spearmanr(d["interval_mo"], d["time_res"])
+sp = pd.DataFrame([{"N": len(d), "Spearman rho": rho, "p": sp_p}])
+sp.to_csv(os.path.join(OUT_DIR, "15_spearman_interval_vs_time_res.csv"), index=False)
+
+# Descriptives
+desc = ce["interval_mo"].describe(percentiles=[.25, .5, .75]).to_frame("Interval (months)")
+desc.to_csv(os.path.join(OUT_DIR, "15_interval_descriptives.csv"))
+
+def fmt_p(p):
+    return "p=NA" if pd.isna(p) else ("p<0.001" if p < 0.001 else f"p={p:.3f}")
+
+# ---------------- FIGURES ----------------
+# Fig 15a: distribution of interval
+fig, ax = plt.subplots(figsize=(7, 4.5))
+ax.hist(ce["interval_mo"], bins=30, color="#4C72B0", edgecolor="white")
+ax.axvline(ce["interval_mo"].median(), color="k", ls="--", label=f"Median {ce['interval_mo'].median():.1f} mo")
+ax.set_xlabel("Months from symptom onset to complete excision"); ax.set_ylabel("Patients")
+ax.set_title(f"Fig 15a. Time from symptom onset to complete excision (n={len(ce)})", fontsize=10)
+ax.legend(); plt.tight_layout(); plt.savefig(os.path.join(OUT_DIR, "Fig15a_interval_distribution.png"), dpi=300); plt.close()
+
+# Fig 15b: boxplots interval by outcome yes/no (log scale)
+fig, axes = plt.subplots(1, 3, figsize=(12, 4.8), sharey=True)
+for ax, (col, lab) in zip(axes, OUTCOMES.items()):
+    d = ce[ce[col].notna()]
+    no, yes = d.loc[d[col] == 0, "interval_mo"], d.loc[d[col] == 1, "interval_mo"]
+    ax.boxplot([no + 0.1, yes + 0.1], widths=0.5, showfliers=False)
+    ax.set_xticks([1, 2]); ax.set_xticklabels([f"No\n(n={len(no)})", f"Yes\n(n={len(yes)})"])
+    for i, v in enumerate([no, yes], start=1):
+        ax.scatter(np.random.normal(i, 0.06, len(v)), v + 0.1, s=8, alpha=0.4, color="#4C72B0")
+    ax.set_yscale("log"); ax.set_title(lab, fontsize=10)
+    p = res.set_index("Outcome").loc[lab, "Mann-Whitney p"]
+    ax.text(0.5, 0.97, f"Mann-Whitney {fmt_p(p)}", transform=ax.transAxes, ha="center", va="top", fontsize=9)
+axes[0].set_ylabel("Months from symptom onset to excision (+0.1, log scale)")
+fig.suptitle("Fig 15b. Time to excision by outcome", fontsize=11)
+plt.tight_layout(); plt.savefig(os.path.join(OUT_DIR, "Fig15b_interval_by_outcome.png"), dpi=300); plt.close()
+
+# Fig 15c: outcome rate by interval tertile/category
+bins = [-0.01, 1, 3, 6, np.inf]; labels = ["<=1 mo", ">1-3 mo", ">3-6 mo", ">6 mo"]
+np.random.seed(1)
+ce["interval_cat"] = pd.cut(ce["interval_mo"], bins=bins, labels=labels)
+fig, ax = plt.subplots(figsize=(8, 5)); w = 0.26; x = np.arange(len(labels))
+cat_rows = []
+for i, (col, lab) in enumerate(OUTCOMES.items()):
+    d = ce[ce[col].notna()]
+    g = d.groupby("interval_cat", observed=False)[col].agg(["sum", "count"])
+    pct = 100 * g["sum"] / g["count"].replace(0, np.nan)
+    bars = ax.bar(x + (i - 1) * w, pct.fillna(0), w, label=lab)
+    for b, k, n in zip(bars, g["sum"], g["count"]):
+        ax.text(b.get_x() + b.get_width() / 2, b.get_height() + 0.8, f"{int(k)}/{int(n)}", ha="center", fontsize=7)
+    for c_, k, n in zip(labels, g["sum"], g["count"]):
+        cat_rows.append({"Outcome": lab, "Interval": c_, "Events": int(k), "N": int(n),
+                         "%": round(100 * k / n, 1) if n else np.nan})
+pd.DataFrame(cat_rows).to_csv(os.path.join(OUT_DIR, "15_outcomes_by_interval_category.csv"), index=False)
+ax.set_xticks(x); ax.set_xticklabels(labels); ax.set_ylabel("Patients with outcome (%)")
+ax.set_xlabel("Months from symptom onset to complete excision")
+ax.set_title("Fig 15c. Outcome rates by time to excision (descriptive)", fontsize=10)
+ax.legend(fontsize=8); plt.tight_layout()
+plt.savefig(os.path.join(OUT_DIR, "Fig15c_outcomes_by_interval_category.png"), dpi=300); plt.close()
+
+# Fig 15d: scatter interval vs time_res
+d = ce[ce["time_res"].notna()]
+fig, ax = plt.subplots(figsize=(6.5, 5))
+ax.scatter(d["interval_mo"], d["time_res"], s=14, alpha=0.6, color="#4C72B0")
+ax.set_xlabel("Months from symptom onset to complete excision")
+ax.set_ylabel("Duration of disease, time_res (months)")
+ax.set_title(f"Fig 15d. Time to excision vs duration of disease (n={len(d)})\n"
+             f"Spearman rho={rho:.2f}, {fmt_p(sp_p)}", fontsize=10)
+plt.tight_layout(); plt.savefig(os.path.join(OUT_DIR, "Fig15d_interval_vs_time_res.png"), dpi=300); plt.close()
+
+# ---------------- PRINT ----------------
+pd.set_option("display.width", 250); pd.set_option("display.max_columns", 20)
+print("\nCOHORT FLOW\n", flow.to_string(index=False))
+print(f"\nInterval: median {ce['interval_mo'].median():.1f} mo "
+      f"(IQR {ce['interval_mo'].quantile(.25):.1f}-{ce['interval_mo'].quantile(.75):.1f}), "
+      f"range {ce['interval_mo'].min():.1f}-{ce['interval_mo'].max():.1f}")
+print("\nOUTCOMES VS INTERVAL\n", res.to_string(index=False))
+print("\nSPEARMAN (interval vs time_res)\n", sp.to_string(index=False))
+print(f"\nOutputs saved to: {os.path.abspath(OUT_DIR)}")
