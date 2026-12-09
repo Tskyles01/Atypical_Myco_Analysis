@@ -1,0 +1,433 @@
+record_id,country,state,followup,LTFU,followup_status,country_group
+2,USA,MN,1.0,0.0,followup_documented,United States
+3,USA,WI,1.0,0.0,followup_documented,United States
+4,USA,MN,1.0,0.0,followup_documented,United States
+5,USA,WI,1.0,0.0,followup_documented,United States
+6,USA,MN,0.0,1.0,no_followup,United States
+7,USA,WI,1.0,0.0,followup_documented,United States
+8,USA,WI,1.0,0.0,followup_documented,United States
+9,USA,MN,0.0,1.0,no_followup,United States
+10,USA,MN,1.0,0.0,followup_documented,United States
+11,USA,MN,1.0,0.0,followup_documented,United States
+12,USA,WI,1.0,0.0,followup_documented,United States
+13,USA,FL,1.0,0.0,followup_documented,United States
+14,USA,WI,0.0,1.0,no_followup,United States
+15,USA,MN,1.0,0.0,followup_documented,United States
+16,USA,MN,0.0,1.0,no_followup,United States
+17,USA,WI,1.0,0.0,followup_documented,United States
+18,USA,MN,1.0,0.0,followup_documented,United States
+19,USA,MN,1.0,0.0,followup_documented,United States
+20,USA,MN,1.0,0.0,followup_documented,United States
+6224-1,USA,MN,1.0,0.0,followup_documented,United States
+6224-2,USA,MN,1.0,0.0,followup_documented,United States
+6224-3,USA,WI,1.0,0.0,followup_documented,United States
+6224-4,USA,WI,1.0,0.0,followup_documented,United States
+6224-5,USA,ND,0.0,1.0,no_followup,United States
+6224-6,USA,ND,1.0,0.0,followup_documented,United States
+6224-7,USA,IA,1.0,0.0,followup_documented,United States
+6224-8,USA,WI,1.0,0.0,followup_documented,United States
+6224-9,USA,WI,1.0,0.0,followup_documented,United States
+6224-10,USA,MN,1.0,0.0,followup_documented,United States
+6224-11,USA,SD,1.0,0.0,followup_documented,United States
+6224-12,USA,IA,1.0,0.0,followup_documented,United States
+6224-13,USA,MN,1.0,0.0,followup_documented,United States
+6224-14,USA,MN,0.0,1.0,no_followup,United States
+6224-15,USA,MN,1.0,0.0,followup_documented,United States
+6224-16,USA,MN,1.0,0.0,followup_documented,United States
+6224-17,USA,AZ,1.0,0.0,followup_documented,United States
+6224-18,USA,MN,0.0,1.0,no_followup,United States
+6224-19,USA,MN,0.0,1.0,no_followup,United States
+6224-20,USA,IA,1.0,0.0,followup_documented,United States
+6224-21,USA,ND,1.0,0.0,followup_documented,United States
+6224-22,USA,WI,1.0,0.0,followup_documented,United States
+6224-23,USA,ND,1.0,0.0,followup_documented,United States
+6224-24,USA,WI,1.0,0.0,followup_documented,United States
+6224-25,USA,MN,1.0,0.0,followup_documented,United States
+6224-26,USA,MN,0.0,1.0,no_followup,United States
+6224-27,USA,MN,1.0,0.0,followup_documented,United States
+6224-28,USA,ND,1.0,0.0,followup_documented,United States
+6224-29,USA,ND,1.0,0.0,followup_documented,United States
+6224-30,USA,MN,1.0,0.0,followup_documented,United States
+6224-31,USA,WI,1.0,0.0,followup_documented,United States
+6224-32,USA,WI,1.0,0.0,followup_documented,United States
+6224-33,USA,MN,1.0,0.0,followup_documented,United States
+6224-34,USA,IA,1.0,0.0,followup_documented,United States
+6224-35,USA,MN,1.0,0.0,followup_documented,United States
+6224-36,USA,WI,1.0,0.0,followup_documented,United States
+6224-37,USA,MN,1.0,0.0,followup_documented,United States
+6224-38,USA,MN,1.0,0.0,followup_documented,United States
+6224-39,USA,WI,1.0,0.0,followup_documented,United States
+6224-40,USA,MN,1.0,0.0,followup_documented,United States
+6224-41,USA,IA,1.0,0.0,followup_documented,United States
+6224-42,USA,IA,1.0,0.0,followup_documented,United States
+6224-43,USA,MN,1.0,0.0,followup_documented,United States
+6224-44,USA,IA,1.0,0.0,followup_documented,United States
+6224-45,USA,MN,1.0,0.0,followup_documented,United States
+6224-46,USA,IA,1.0,0.0,followup_documented,United States
+6224-47,USA,MN,1.0,0.0,followup_documented,United States
+6224-48,USA,MN,0.0,1.0,no_followup,United States
+6224-49,USA,MN,0.0,1.0,no_followup,United States
+6224-50,USA,MN,1.0,0.0,followup_documented,United States
+6224-51,USA,SD,1.0,0.0,followup_documented,United States
+6224-52,USA,MN,1.0,0.0,followup_documented,United States
+6224-53,USA,WY,1.0,0.0,followup_documented,United States
+6224-54,USA,ND,1.0,0.0,followup_documented,United States
+6224-55,USA,WI,1.0,0.0,followup_documented,United States
+6224-56,USA,MN,1.0,0.0,followup_documented,United States
+6224-58,USA,MN,1.0,0.0,followup_documented,United States
+6224-60,USA,WI,1.0,0.0,followup_documented,United States
+6224-61,USA,WI,1.0,0.0,followup_documented,United States
+6224-62,USA,MN,1.0,0.0,followup_documented,United States
+6224-63,USA,MN,1.0,0.0,followup_documented,United States
+6224-64,USA,IA,1.0,0.0,followup_documented,United States
+6224-65,USA,MN,0.0,1.0,no_followup,United States
+6224-66,USA,MN,0.0,1.0,no_followup,United States
+6224-67,USA,MN,1.0,0.0,followup_documented,United States
+6224-68,USA,WI,1.0,0.0,followup_documented,United States
+6224-69,USA,MN,1.0,0.0,followup_documented,United States
+6224-70,USA,MN,1.0,0.0,followup_documented,United States
+6224-71,USA,MN,1.0,0.0,followup_documented,United States
+6224-72,USA,MN,1.0,0.0,followup_documented,United States
+6224-73,USA,MN,1.0,0.0,followup_documented,United States
+6224-74,USA,WI,1.0,0.0,followup_documented,United States
+6224-75,USA,MN,1.0,0.0,followup_documented,United States
+6224-76,USA,IA,1.0,0.0,followup_documented,United States
+6224-77,USA,IA,1.0,0.0,followup_documented,United States
+6224-78,USA,MN,1.0,0.0,followup_documented,United States
+6224-79,USA,MN,1.0,0.0,followup_documented,United States
+6224-80,USA,MN,1.0,0.0,followup_documented,United States
+6224-81,USA,MN,1.0,0.0,followup_documented,United States
+6224-82,USA,MN,1.0,0.0,followup_documented,United States
+6224-83,USA,WA,1.0,0.0,followup_documented,United States
+6224-84,USA,IA,1.0,0.0,followup_documented,United States
+6224-85,USA,MN,1.0,0.0,followup_documented,United States
+6224-87,USA,MN,1.0,0.0,followup_documented,United States
+6224-88,USA,WI,1.0,0.0,followup_documented,United States
+6224-89,USA,MN,1.0,0.0,followup_documented,United States
+6224-90,USA,WI,1.0,0.0,followup_documented,United States
+6224-91,USA,IN,1.0,0.0,followup_documented,United States
+6224-92,USA,MN,1.0,0.0,followup_documented,United States
+6224-93,USA,MN,1.0,0.0,followup_documented,United States
+6224-94,USA,MN,1.0,0.0,followup_documented,United States
+6224-95,USA,IA,1.0,0.0,followup_documented,United States
+6224-96,USA,MN,1.0,0.0,followup_documented,United States
+6224-97,USA,MN,1.0,0.0,followup_documented,United States
+6224-98,USA,MN,1.0,0.0,followup_documented,United States
+6224-99,USA,MN,1.0,0.0,followup_documented,United States
+6224-100,USA,SD,1.0,0.0,followup_documented,United States
+6224-101,USA,IA,1.0,0.0,followup_documented,United States
+6224-102,USA,MN,1.0,0.0,followup_documented,United States
+6224-103,USA,NV,1.0,0.0,followup_documented,United States
+6224-104,USA,SD,1.0,0.0,followup_documented,United States
+6224-105,USA,MN,1.0,0.0,followup_documented,United States
+6224-106,USA,MN,1.0,0.0,followup_documented,United States
+6224-107,USA,WI,1.0,0.0,followup_documented,United States
+6224-108,USA,WI,1.0,0.0,followup_documented,United States
+6224-109,USA,WI,1.0,0.0,followup_documented,United States
+6224-110,USA,MN,1.0,0.0,followup_documented,United States
+6224-111,USA,IA,1.0,0.0,followup_documented,United States
+6224-112,USA,AZ,1.0,0.0,followup_documented,United States
+6224-113,USA,MN,1.0,0.0,followup_documented,United States
+6224-114,USA,MN,1.0,0.0,followup_documented,United States
+6224-115,USA,MN,1.0,0.0,followup_documented,United States
+6224-116,USA,MN,1.0,0.0,followup_documented,United States
+6224-117,USA,MN,1.0,0.0,followup_documented,United States
+6224-118,USA,WI,1.0,0.0,followup_documented,United States
+6224-119,USA,MN,0.0,1.0,no_followup,United States
+6224-120,USA,IN,0.0,1.0,no_followup,United States
+6224-121,USA,IA,0.0,1.0,no_followup,United States
+6224-122,USA,MN,1.0,0.0,followup_documented,United States
+6224-123,USA,IA,1.0,0.0,followup_documented,United States
+6224-124,USA,,0.0,1.0,no_followup,United States
+6224-125,USA,MN,0.0,1.0,no_followup,United States
+6228-1,BEL,,1.0,0.0,followup_documented,Belgium
+6228-2,BEL,,1.0,0.0,followup_documented,Belgium
+6228-3,BEL,,1.0,0.0,followup_documented,Belgium
+6228-4,BEL,,1.0,0.0,followup_documented,Belgium
+6228-5,BEL,,1.0,0.0,followup_documented,Belgium
+6228-6,BEL,,1.0,0.0,followup_documented,Belgium
+6228-7,BEL,,1.0,0.0,followup_documented,Belgium
+6228-8,BEL,,1.0,0.0,followup_documented,Belgium
+6228-9,BEL,,1.0,0.0,followup_documented,Belgium
+6228-10,BEL,,1.0,0.0,followup_documented,Belgium
+6229-1,CAN,,1.0,0.0,followup_documented,Canada
+6229-2,CAN,,1.0,0.0,followup_documented,Canada
+6229-3,CAN,,1.0,0.0,followup_documented,Canada
+6229-4,CAN,,1.0,0.0,followup_documented,Canada
+6229-5,CAN,,1.0,0.0,followup_documented,Canada
+6229-7,CAN,,1.0,0.0,followup_documented,Canada
+6229-8,CAN,,1.0,0.0,followup_documented,Canada
+6229-9,CAN,,1.0,0.0,followup_documented,Canada
+6229-10,CAN,,1.0,0.0,followup_documented,Canada
+6229-11,CAN,MT,1.0,0.0,followup_documented,Canada
+6229-12,CAN,,1.0,0.0,followup_documented,Canada
+6229-13,CAN,,1.0,0.0,followup_documented,Canada
+6229-14,CAN,,1.0,0.0,followup_documented,Canada
+6229-15,CAN,,1.0,0.0,followup_documented,Canada
+6229-16,CAN,MT,1.0,0.0,followup_documented,Canada
+6229-18,CAN,,1.0,0.0,followup_documented,Canada
+6229-19,CAN,,1.0,0.0,followup_documented,Canada
+6229-20,CAN,,1.0,0.0,followup_documented,Canada
+6229-21,CAN,,1.0,0.0,followup_documented,Canada
+6229-22,CAN,,1.0,0.0,followup_documented,Canada
+6229-23,CAN,,1.0,0.0,followup_documented,Canada
+6229-24,CAN,,1.0,0.0,followup_documented,Canada
+6229-25,CAN,,1.0,0.0,followup_documented,Canada
+6229-26,CAN,,1.0,0.0,followup_documented,Canada
+6229-27,CAN,,1.0,0.0,followup_documented,Canada
+6229-28,CAN,,1.0,0.0,followup_documented,Canada
+6229-29,CAN,,1.0,0.0,followup_documented,Canada
+6229-30,CAN,,1.0,0.0,followup_documented,Canada
+6229-31,CAN,,1.0,0.0,followup_documented,Canada
+6229-32,CAN,,1.0,0.0,followup_documented,Canada
+6229-33,CAN,,0.0,1.0,no_followup,Canada
+6229-34,CAN,,1.0,0.0,followup_documented,Canada
+6229-35,CAN,,1.0,0.0,followup_documented,Canada
+6229-36,CAN,,1.0,0.0,followup_documented,Canada
+6229-37,CAN,,1.0,0.0,followup_documented,Canada
+6229-38,CAN,,1.0,0.0,followup_documented,Canada
+6229-39,CAN,,1.0,0.0,followup_documented,Canada
+6229-40,CAN,,1.0,0.0,followup_documented,Canada
+6229-41,CAN,,1.0,0.0,followup_documented,Canada
+6229-42,CAN,,1.0,0.0,followup_documented,Canada
+6229-43,CAN,,1.0,0.0,followup_documented,Canada
+6229-44,CAN,,1.0,0.0,followup_documented,Canada
+6229-45,CAN,,1.0,0.0,followup_documented,Canada
+6229-46,CAN,,0.0,1.0,no_followup,Canada
+6229-47,CAN,,1.0,0.0,followup_documented,Canada
+6229-48,CAN,,1.0,0.0,followup_documented,Canada
+6229-49,CAN,,1.0,0.0,followup_documented,Canada
+6229-50,CAN,,1.0,0.0,followup_documented,Canada
+6229-51,CAN,,1.0,0.0,followup_documented,Canada
+6229-52,CAN,,1.0,0.0,followup_documented,Canada
+6229-53,CAN,,1.0,0.0,followup_documented,Canada
+6229-54,CAN,,1.0,0.0,followup_documented,Canada
+6229-55,CAN,,1.0,0.0,followup_documented,Canada
+6229-56,CAN,,1.0,0.0,followup_documented,Canada
+6229-57,CAN,,1.0,0.0,followup_documented,Canada
+6229-58,CAN,,0.0,1.0,no_followup,Canada
+6229-59,CAN,,1.0,0.0,followup_documented,Canada
+6229-60,CAN,,1.0,0.0,followup_documented,Canada
+6229-61,CAN,,1.0,0.0,followup_documented,Canada
+6229-62,CAN,,1.0,0.0,followup_documented,Canada
+6229-63,CAN,,1.0,0.0,followup_documented,Canada
+6229-64,CAN,,1.0,0.0,followup_documented,Canada
+6229-65,CAN,,1.0,0.0,followup_documented,Canada
+6229-66,CAN,,1.0,0.0,followup_documented,Canada
+6229-67,CAN,,1.0,0.0,followup_documented,Canada
+6229-68,CAN,,1.0,0.0,followup_documented,Canada
+6229-69,CAN,,1.0,0.0,followup_documented,Canada
+6229-70,CAN,,1.0,0.0,followup_documented,Canada
+6229-71,CAN,,1.0,0.0,followup_documented,Canada
+6229-72,CAN,,1.0,0.0,followup_documented,Canada
+6229-73,CAN,,1.0,0.0,followup_documented,Canada
+6229-74,CAN,,1.0,0.0,followup_documented,Canada
+6229-75,CAN,,1.0,0.0,followup_documented,Canada
+6229-76,CAN,,1.0,0.0,followup_documented,Canada
+6229-77,CAN,,1.0,0.0,followup_documented,Canada
+6229-78,CAN,,1.0,0.0,followup_documented,Canada
+6229-79,CAN,,1.0,0.0,followup_documented,Canada
+6229-80,CAN,,1.0,0.0,followup_documented,Canada
+6229-81,CAN,,1.0,0.0,followup_documented,Canada
+6229-82,CAN,,1.0,0.0,followup_documented,Canada
+6229-83,CAN,,1.0,0.0,followup_documented,Canada
+6229-84,CAN,,1.0,0.0,followup_documented,Canada
+6229-85,CAN,,1.0,0.0,followup_documented,Canada
+6229-86,CAN,,1.0,0.0,followup_documented,Canada
+6229-87,CAN,,1.0,0.0,followup_documented,Canada
+6229-88,CAN,,1.0,0.0,followup_documented,Canada
+6229-89,CAN,,1.0,0.0,followup_documented,Canada
+6229-90,CAN,,1.0,0.0,followup_documented,Canada
+6229-91,CAN,,1.0,0.0,followup_documented,Canada
+6229-92,CAN,,1.0,0.0,followup_documented,Canada
+6229-93,CAN,,1.0,0.0,followup_documented,Canada
+6229-94,CAN,,0.0,1.0,no_followup,Canada
+6229-95,CAN,,1.0,0.0,followup_documented,Canada
+6229-96,CAN,,1.0,0.0,followup_documented,Canada
+6229-97,CAN,,1.0,0.0,followup_documented,Canada
+6229-98,CAN,,1.0,0.0,followup_documented,Canada
+6229-99,CAN,,1.0,0.0,followup_documented,Canada
+6229-100,CAN,,1.0,0.0,followup_documented,Canada
+6229-101,CAN,,1.0,0.0,followup_documented,Canada
+6229-102,CAN,,1.0,0.0,followup_documented,Canada
+6229-103,CAN,,1.0,0.0,followup_documented,Canada
+6229-104,CAN,,1.0,0.0,followup_documented,Canada
+6229-105,CAN,,1.0,0.0,followup_documented,Canada
+6229-106,CAN,,1.0,0.0,followup_documented,Canada
+6229-107,CAN,,1.0,0.0,followup_documented,Canada
+6229-108,CAN,,1.0,0.0,followup_documented,Canada
+6229-109,CAN,,0.0,1.0,no_followup,Canada
+6229-110,CAN,,1.0,0.0,followup_documented,Canada
+6229-111,CAN,,1.0,0.0,followup_documented,Canada
+6230-1,USA,MN,,,missing_followup_status,United States
+6230-2,USA,MN,,,missing_followup_status,United States
+6230-3,USA,MN,1.0,0.0,followup_documented,United States
+6230-4,USA,MN,1.0,0.0,followup_documented,United States
+6230-5,USA,MN,1.0,0.0,followup_documented,United States
+6230-6,USA,MN,,,missing_followup_status,United States
+6230-7,USA,MN,,,missing_followup_status,United States
+6230-8,USA,MN,,,missing_followup_status,United States
+6230-9,USA,MN,1.0,0.0,followup_documented,United States
+6230-10,USA,MN,1.0,0.0,followup_documented,United States
+6230-11,USA,MN,0.0,1.0,no_followup,United States
+6230-12,USA,MN,1.0,0.0,followup_documented,United States
+6230-13,USA,MN,1.0,0.0,followup_documented,United States
+6230-14,USA,MN,0.0,1.0,no_followup,United States
+6230-15,USA,MN,1.0,0.0,followup_documented,United States
+6230-16,USA,MN,0.0,1.0,no_followup,United States
+6230-17,USA,MN,,,missing_followup_status,United States
+6230-18,USA,MN,,,missing_followup_status,United States
+6230-19,USA,MN,1.0,0.0,followup_documented,United States
+6230-20,USA,MN,1.0,0.0,followup_documented,United States
+6230-21,USA,MN,1.0,0.0,followup_documented,United States
+6230-22,USA,MN,1.0,0.0,followup_documented,United States
+6230-23,USA,MN,1.0,0.0,followup_documented,United States
+6230-24,USA,MN,1.0,0.0,followup_documented,United States
+6230-25,USA,MN,,,missing_followup_status,United States
+6230-26,USA,MN,0.0,1.0,no_followup,United States
+6230-27,USA,MN,1.0,0.0,followup_documented,United States
+6230-28,USA,MN,,,missing_followup_status,United States
+6230-29,USA,MN,,,missing_followup_status,United States
+6230-30,USA,MN,1.0,0.0,followup_documented,United States
+6230-31,USA,MN,1.0,0.0,followup_documented,United States
+6230-32,USA,MN,1.0,0.0,followup_documented,United States
+6230-33,USA,MN,1.0,0.0,followup_documented,United States
+6230-34,USA,MN,,,missing_followup_status,United States
+6230-35,USA,CA,1.0,0.0,followup_documented,United States
+6230-36,USA,MN,1.0,0.0,followup_documented,United States
+6230-37,USA,ND,,,missing_followup_status,United States
+6230-38,USA,MN,1.0,0.0,followup_documented,United States
+6230-39,USA,MN,1.0,0.0,followup_documented,United States
+6230-40,USA,MN,1.0,0.0,followup_documented,United States
+6230-41,USA,MN,1.0,0.0,followup_documented,United States
+6230-42,USA,MN,1.0,0.0,followup_documented,United States
+6230-43,USA,MN,1.0,0.0,followup_documented,United States
+6230-44,USA,MN,1.0,0.0,followup_documented,United States
+6230-45,USA,MN,1.0,0.0,followup_documented,United States
+6230-46,USA,MN,1.0,0.0,followup_documented,United States
+6230-47,USA,MN,1.0,0.0,followup_documented,United States
+6230-48,USA,WI,1.0,0.0,followup_documented,United States
+6230-50,USA,MN,1.0,0.0,followup_documented,United States
+6230-51,USA,MN,1.0,0.0,followup_documented,United States
+6230-52,USA,MN,1.0,0.0,followup_documented,United States
+6230-53,USA,MN,1.0,0.0,followup_documented,United States
+6230-54,USA,MN,1.0,0.0,followup_documented,United States
+6230-55,USA,MN,0.0,1.0,no_followup,United States
+6230-56,USA,MN,1.0,0.0,followup_documented,United States
+6230-57,USA,MN,1.0,0.0,followup_documented,United States
+6230-58,USA,MN,1.0,0.0,followup_documented,United States
+6230-60,USA,MN,1.0,0.0,followup_documented,United States
+6230-61,USA,MN,1.0,0.0,followup_documented,United States
+6230-62,USA,MN,1.0,0.0,followup_documented,United States
+6230-63,USA,MN,1.0,0.0,followup_documented,United States
+6230-64,USA,MN,1.0,0.0,followup_documented,United States
+6230-65,USA,MN,1.0,0.0,followup_documented,United States
+6230-66,USA,MN,0.0,1.0,no_followup,United States
+6230-67,USA,MN,1.0,0.0,followup_documented,United States
+6230-68,USA,MN,1.0,0.0,followup_documented,United States
+6230-69,USA,MN,1.0,0.0,followup_documented,United States
+6230-70,USA,MN,1.0,0.0,followup_documented,United States
+6230-71,USA,MN,1.0,0.0,followup_documented,United States
+6230-72,USA,MN,1.0,0.0,followup_documented,United States
+6230-73,USA,WI,1.0,0.0,followup_documented,United States
+6230-74,USA,MN,1.0,0.0,followup_documented,United States
+6230-76,USA,MN,1.0,0.0,followup_documented,United States
+6230-77,USA,MN,1.0,0.0,followup_documented,United States
+6230-78,USA,MN,1.0,0.0,followup_documented,United States
+6230-79,USA,WI,1.0,0.0,followup_documented,United States
+6230-80,USA,MN,1.0,0.0,followup_documented,United States
+6230-81,USA,MN,1.0,0.0,followup_documented,United States
+6230-82,USA,MN,1.0,0.0,followup_documented,United States
+6230-83,USA,MN,1.0,0.0,followup_documented,United States
+6230-84,USA,MN,1.0,0.0,followup_documented,United States
+6230-86,USA,MN,1.0,0.0,followup_documented,United States
+6230-87,USA,MN,1.0,0.0,followup_documented,United States
+6230-88,USA,MN,1.0,0.0,followup_documented,United States
+6230-89,USA,MN,,,missing_followup_status,United States
+6230-90,USA,MN,1.0,0.0,followup_documented,United States
+6230-91,USA,MN,1.0,0.0,followup_documented,United States
+6230-92,USA,MN,,,missing_followup_status,United States
+6230-93,USA,MN,1.0,0.0,followup_documented,United States
+6230-94,USA,MN,1.0,0.0,followup_documented,United States
+6230-95,USA,MN,,,missing_followup_status,United States
+6230-96,USA,MN,1.0,0.0,followup_documented,United States
+6230-97,USA,MN,1.0,0.0,followup_documented,United States
+6230-98,USA,MN,,,missing_followup_status,United States
+6230-99,USA,MN,1.0,0.0,followup_documented,United States
+6230-100,USA,WI,1.0,0.0,followup_documented,United States
+6230-101,USA,MN,1.0,0.0,followup_documented,United States
+6230-102,USA,MN,1.0,0.0,followup_documented,United States
+6230-103,USA,MN,,,missing_followup_status,United States
+6230-104,USA,MN,1.0,0.0,followup_documented,United States
+6230-105,USA,MN,1.0,0.0,followup_documented,United States
+6230-106,USA,MN,1.0,0.0,followup_documented,United States
+6230-107,USA,MN,1.0,0.0,followup_documented,United States
+6230-108,USA,MN,,,missing_followup_status,United States
+6230-109,USA,MN,,,missing_followup_status,United States
+6230-110,USA,MN,,,missing_followup_status,United States
+6230-111,USA,MN,,,missing_followup_status,United States
+6230-112,USA,MN,,,missing_followup_status,United States
+6230-113,USA,MN,,,missing_followup_status,United States
+6230-114,USA,MN,0.0,1.0,no_followup,United States
+6230-115,USA,MN,,,missing_followup_status,United States
+6230-117,USA,MN,1.0,0.0,followup_documented,United States
+6233-1,USA,AZ,1.0,0.0,followup_documented,United States
+6233-2,USA,AZ,1.0,0.0,followup_documented,United States
+6233-3,USA,AZ,1.0,0.0,followup_documented,United States
+6233-4,USA,AZ,1.0,0.0,followup_documented,United States
+6233-5,USA,AZ,1.0,0.0,followup_documented,United States
+6233-6,USA,AZ,1.0,0.0,followup_documented,United States
+6233-7,USA,AZ,1.0,0.0,followup_documented,United States
+6233-8,USA,AZ,1.0,0.0,followup_documented,United States
+6233-9,USA,AZ,1.0,0.0,followup_documented,United States
+6233-10,USA,AZ,1.0,0.0,followup_documented,United States
+6233-11,USA,AZ,1.0,0.0,followup_documented,United States
+6233-12,USA,AZ,1.0,0.0,followup_documented,United States
+6233-13,USA,AZ,1.0,0.0,followup_documented,United States
+6233-14,USA,AZ,1.0,0.0,followup_documented,United States
+6233-15,USA,AZ,1.0,0.0,followup_documented,United States
+6233-16,USA,AZ,1.0,0.0,followup_documented,United States
+6233-17,USA,AZ,1.0,0.0,followup_documented,United States
+6233-18,USA,AZ,0.0,1.0,no_followup,United States
+6233-19,USA,AZ,0.0,1.0,no_followup,United States
+6233-20,USA,AZ,,,missing_followup_status,United States
+6233-22,USA,AZ,1.0,0.0,followup_documented,United States
+6233-23,USA,AZ,0.0,1.0,no_followup,United States
+6233-24,USA,AZ,1.0,0.0,followup_documented,United States
+6233-25,USA,AZ,0.0,1.0,no_followup,United States
+6233-26,USA,AZ,1.0,0.0,followup_documented,United States
+6233-27,USA,AZ,0.0,1.0,no_followup,United States
+6233-30,USA,AZ,1.0,0.0,followup_documented,United States
+6233-31,USA,AZ,1.0,0.0,followup_documented,United States
+6591-1,USA,IL,1.0,0.0,followup_documented,United States
+6591-2,USA,IL,1.0,0.0,followup_documented,United States
+6591-3,USA,IL,1.0,0.0,followup_documented,United States
+6591-4,USA,IL,1.0,0.0,followup_documented,United States
+6591-5,USA,IL,1.0,0.0,followup_documented,United States
+6591-6,USA,IL,1.0,0.0,followup_documented,United States
+6591-7,USA,IL,1.0,0.0,followup_documented,United States
+6591-8,USA,IL,1.0,0.0,followup_documented,United States
+6591-9,USA,IL,1.0,0.0,followup_documented,United States
+6591-10,USA,IL,1.0,0.0,followup_documented,United States
+6591-11,USA,IL,1.0,0.0,followup_documented,United States
+6591-12,USA,IL,1.0,0.0,followup_documented,United States
+6591-13,USA,IL,1.0,0.0,followup_documented,United States
+6591-14,USA,IL,1.0,0.0,followup_documented,United States
+6591-15,USA,IL,1.0,0.0,followup_documented,United States
+6591-16,USA,IL,1.0,0.0,followup_documented,United States
+6591-17,USA,IL,1.0,0.0,followup_documented,United States
+6591-18,USA,IL,1.0,0.0,followup_documented,United States
+6591-19,USA,IL,1.0,0.0,followup_documented,United States
+6591-20,USA,IL,1.0,0.0,followup_documented,United States
+6591-21,USA,IL,1.0,0.0,followup_documented,United States
+6591-22,USA,IL,1.0,0.0,followup_documented,United States
+6591-23,USA,IL,1.0,0.0,followup_documented,United States
+6591-24,USA,IL,1.0,0.0,followup_documented,United States
+6591-25,USA,IL,1.0,0.0,followup_documented,United States
+6591-26,USA,IL,1.0,0.0,followup_documented,United States
+6591-27,USA,IL,1.0,0.0,followup_documented,United States
+6591-29,USA,IL,1.0,0.0,followup_documented,United States
+6591-30,USA,IL,1.0,0.0,followup_documented,United States
+6591-31,USA,IL,1.0,0.0,followup_documented,United States
+6591-32,USA,IL,1.0,0.0,followup_documented,United States
+6591-33,USA,IL,1.0,0.0,followup_documented,United States

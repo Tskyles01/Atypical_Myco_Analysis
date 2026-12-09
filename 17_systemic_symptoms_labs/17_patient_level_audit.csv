@@ -1,0 +1,443 @@
+record_id,initial_dt,birth_date,cbc_date,crp_date,cbc_in_workup,crp_in_workup,age_months_at_cbc,symptoms_documented,CRP_elevated,wbc,wbc_lower_ref,wbc_upper_ref,wbc_abnormal,wbc_status,neutr_tc,neutr_tc_lower_ref,neutr_tc_upper_ref,neutr_tc_abnormal,neutr_tc_status,lymph_tc,lymph_tc_lower_ref,lymph_tc_upper_ref,lymph_tc_abnormal,lymph_tc_status,mono_tc,mono_tc_lower_ref,mono_tc_upper_ref,mono_tc_abnormal,mono_tc_status,eosin_tc,eosin_tc_lower_ref,eosin_tc_upper_ref,eosin_tc_abnormal,eosin_tc_status
+2,2024-01-16,2019-08-19,2024-06-28,2024-06-28,False,False,58.31622176591376,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+3,1999-03-31,1986-12-15,2020-02-12,,False,False,397.9301848049281,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+4,2001-03-06,1997-07-23,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+5,2021-08-30,2014-07-01,,2021-09-23,False,True,,True,0.0,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6,2017-07-13,2010-12-07,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+7,2019-09-24,2017-04-07,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+8,2014-09-10,2012-07-06,2014-09-10,2014-09-10,True,True,26.151950718685832,True,0.0,6.4,5.5,15.5,0.0,normal,2.49,1.5,8.5,0.0,normal,2.93,2.0,8.0,0.0,normal,0.77,0.275,0.775,0.0,normal,0.22,0.165,0.465,0.0,normal
+9,2017-07-23,2012-02-05,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+10,2010-10-06,2009-04-06,2010-10-08,,True,False,18.069815195071868,True,,8.2,6.0,17.0,0.0,normal,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+11,2013-02-06,2011-08-19,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+12,2015-11-11,2014-03-04,2015-11-18,,True,False,20.501026694045173,True,,8.0,6.0,17.0,0.0,normal,3.6,1.5,8.5,0.0,normal,2.8,3.0,9.5,1.0,below,1.4,0.3,0.85,1.0,above,0.2,0.18,0.51,0.0,normal
+13,2016-04-09,2015-10-09,2016-10-04,2016-10-04,False,False,11.860369609856264,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+14,2016-08-20,2015-11-26,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+15,2015-12-24,2012-02-13,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+16,2017-03-27,2015-06-19,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+17,2014-11-29,2009-05-04,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+18,2019-11-11,2010-08-14,2019-12-13,2019-12-13,True,True,111.96714579055441,True,0.0,7.5,,,,no reference range for age,3.16,1.7,7.5,0.0,normal,3.66,1.25,7.0,0.0,normal,0.53,0.028,0.825,0.0,normal,0.09,0.04,0.65,0.0,normal
+19,2017-01-23,2016-01-23,2017-01-25,,True,False,12.09034907597536,True,,12.0,6.0,17.0,0.0,normal,3.63,1.5,8.5,0.0,normal,5.74,3.0,9.5,0.0,normal,1.64,0.3,0.85,1.0,above,0.91,0.18,0.51,1.0,above
+20,2017-10-26,2016-07-06,2017-11-03,2017-11-03,True,True,15.93429158110883,True,1.0,16.2,6.0,17.0,0.0,normal,7.2,1.5,8.5,0.0,normal,7.2,3.0,9.5,0.0,normal,1.3,0.3,0.85,1.0,above,0.5,0.18,0.51,0.0,normal
+6224-1,2018-10-15,2016-06-13,2019-10-19,,False,False,40.18069815195072,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-2,2011-11-09,2010-09-03,2012-04-19,,False,False,19.515400410677618,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-3,2016-10-02,2015-07-09,2017-01-06,,False,False,17.971252566735114,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-4,2017-02-01,2015-03-06,3017-03-22,2017-04-13,False,True,12024.279260780288,True,0.0,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-5,2017-02-20,2014-08-26,2017-05-22,,False,False,32.85420944558521,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-6,2017-03-01,2013-05-10,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-7,2017-08-11,2016-07-06,2017-08-21,2017-09-15,True,True,13.503080082135524,True,1.0,15.7,6.0,17.0,0.0,normal,8.66,1.5,8.5,1.0,above,5.33,3.0,9.5,0.0,normal,1.21,0.3,0.85,1.0,above,0.13,0.18,0.51,1.0,below
+6224-8,2020-02-19,2017-11-29,2020-02-19,2020-02-19,True,True,26.677618069815196,True,0.0,8.9,5.5,15.5,0.0,normal,3.39,1.5,8.5,0.0,normal,4.58,2.0,8.0,0.0,normal,0.66,0.275,0.775,0.0,normal,0.25,0.165,0.465,0.0,normal
+6224-9,2018-05-29,2012-03-08,2018-07-16,2018-07-16,True,True,76.25462012320328,True,0.0,9.4,,,,no reference range for age,4.76,1.7,7.5,0.0,normal,3.51,1.25,7.0,0.0,normal,0.84,0.028,0.825,1.0,above,0.3,0.04,0.65,0.0,normal
+6224-10,2018-01-20,2016-06-19,2018-05-02,,False,False,22.406570841889117,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-11,2010-09-30,2009-07-16,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-12,2010-11-06,2008-08-02,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-13,2021-10-08,2018-07-31,2021-10-13,2021-10-13,True,True,38.4394250513347,True,0.0,10.0,5.5,15.5,0.0,normal,4.4,1.5,8.5,0.0,normal,4.9,2.0,8.0,0.0,normal,0.5,0.275,0.775,0.0,normal,0.16,0.165,0.465,1.0,below
+6224-14,2010-12-26,2009-04-28,2010-12-31,,True,False,20.10677618069815,True,,11.3,6.0,17.0,0.0,normal,,,,,missing value or age,3.955,3.0,9.5,0.0,normal,,,,,missing value or age,,,,,missing value or age
+6224-15,2012-05-28,2011-02-17,2012-06-12,2012-06-12,True,True,15.80287474332649,True,0.0,11.2,6.0,17.0,0.0,normal,4.2,1.5,8.5,0.0,normal,6.13,3.0,9.5,0.0,normal,0.71,0.3,0.85,0.0,normal,0.15,0.18,0.51,1.0,below
+6224-16,2010-11-12,2009-04-01,2010-10-26,,False,False,18.82546201232033,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-17,2019-01-09,2001-07-05,2019-03-06,2019-03-06,True,True,212.00821355236138,True,0.0,10.1,,,,no reference range for age,8.93,1.7,7.5,1.0,above,0.92,1.25,7.0,1.0,below,0.19,0.028,0.825,0.0,normal,0.0,0.04,0.65,1.0,below
+6224-18,2019-02-01,2017-09-09,2019-02-05,,True,False,16.8870636550308,True,,8.7,6.0,17.0,0.0,normal,2.7,1.5,8.5,0.0,normal,5.22,3.0,9.5,0.0,normal,,,,,missing value or age,,,,,missing value or age
+6224-19,2021-11-12,2019-04-17,2021-12-09,,True,False,31.770020533880903,True,,9.5,5.5,15.5,0.0,normal,3.85,1.5,8.5,0.0,normal,4.24,2.0,8.0,0.0,normal,1.14,0.275,0.775,1.0,above,0.21,0.165,0.465,0.0,normal
+6224-20,2020-02-17,2018-02-12,2020-08-06,2020-05-29,False,False,29.765913757700204,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-21,2014-10-17,2013-05-19,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-22,2011-01-21,2010-03-13,2011-02-11,2011-02-11,True,True,11.006160164271048,True,0.0,12.1,6.0,17.5,0.0,normal,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-23,2011-04-20,2010-01-18,2011-05-12,2011-05-12,True,True,15.737166324435318,True,0.0,8.1,6.0,17.0,0.0,normal,,,,,missing value or age,3.483,3.0,9.5,0.0,normal,0.81,0.3,0.85,0.0,normal,,,,,missing value or age
+6224-24,2011-03-31,2005-02-20,2011-07-29,2011-07-29,False,False,77.20739219712526,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-25,2015-03-13,2011-10-01,2015-03-27,2015-03-13,True,True,41.82340862422998,True,0.0,12.8,5.5,15.5,0.0,normal,7.62,1.5,8.5,0.0,normal,4.21,2.0,8.0,0.0,normal,0.78,0.275,0.775,1.0,above,0.11,0.165,0.465,1.0,below
+6224-26,2013-12-30,2011-10-22,2014-06-30,,False,False,32.26283367556468,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-27,2018-11-01,2013-11-25,2018-11-16,2018-11-14,True,True,59.696098562628336,True,0.0,4.3,,,,no reference range for age,2.58,1.5,8.5,0.0,normal,1.333,2.0,8.0,1.0,below,0.344,0.275,0.775,0.0,normal,0.043,0.165,0.465,1.0,below
+6224-28,2011-12-17,2010-05-04,2012-01-02,2011-12-28,True,True,19.975359342915812,True,0.0,9.6,6.0,17.0,0.0,normal,2.13,1.5,8.5,0.0,normal,6.36,3.0,9.5,0.0,normal,0.6,0.3,0.85,0.0,normal,0.41,0.18,0.51,0.0,normal
+6224-29,2011-10-30,2009-08-03,2012-02-01,,False,False,29.963039014373717,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-30,2015-02-25,2012-02-09,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-31,2011-12-27,2009-12-22,2012-02-28,2012-04-16,True,False,26.217659137577,True,,10.4,5.5,15.5,0.0,normal,5.54,1.5,8.5,0.0,normal,3.98,2.0,8.0,0.0,normal,0.77,0.275,0.775,0.0,normal,0.09,0.165,0.465,1.0,below
+6224-32,2017-01-03,2014-06-25,2017-10-26,2022-06-07,False,False,40.049281314168375,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-33,2020-03-05,2012-06-28,2020-03-17,2020-03-05,True,True,92.61601642710473,True,0.0,7.8,,,,no reference range for age,3.84,1.7,7.5,0.0,normal,2.95,1.25,7.0,0.0,normal,0.77,0.028,0.825,0.0,normal,0.19,0.04,0.65,0.0,normal
+6224-34,2014-07-25,2012-02-10,2014-08-25,,True,False,30.455852156057496,True,,13.6,5.5,15.5,0.0,normal,8.29,1.5,8.5,0.0,normal,3.3,2.0,8.0,0.0,normal,1.43,0.275,0.775,1.0,above,0.5,0.165,0.465,1.0,above
+6224-35,2021-12-11,2016-08-20,2022-01-04,2022-01-04,True,True,64.49281314168378,True,0.0,10.5,,,,no reference range for age,6.78,1.7,7.5,0.0,normal,2.92,1.25,7.0,0.0,normal,0.61,0.028,0.825,0.0,normal,0.17,0.04,0.65,0.0,normal
+6224-36,2000-02-01,1998-06-05,2000-05-08,,False,False,23.096509240246405,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-37,2000-05-30,1997-09-25,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-38,2006-04-25,2002-07-05,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-39,2001-12-01,1999-11-15,,2003-08-21,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-40,2008-10-15,2006-11-21,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-41,2009-11-11,2006-08-14,2009-11-25,,True,False,39.39219712525667,True,,9.2,5.5,15.5,0.0,normal,6.1,1.5,8.5,0.0,normal,2.576,2.0,8.0,0.0,normal,,,,,missing value or age,,,,,missing value or age
+6224-42,2010-04-10,2008-04-16,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-43,2016-11-05,2012-07-26,2016-11-10,2016-11-10,True,True,51.51540041067762,True,0.0,12.2,,,,no reference range for age,7.0,1.5,8.5,0.0,normal,3.7,2.0,8.0,0.0,normal,0.9,0.275,0.775,1.0,above,0.4,0.165,0.465,0.0,normal
+6224-44,2008-12-05,2005-06-14,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-45,2002-09-11,1997-02-22,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-46,2011-11-09,2010-08-06,2012-12-03,,False,False,27.926078028747433,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-47,2015-11-05,2012-12-03,2015-12-01,,True,False,35.90965092402464,True,,9.0,5.5,15.5,0.0,normal,3.96,1.5,8.5,0.0,normal,4.07,2.0,8.0,0.0,normal,0.75,0.275,0.775,0.0,normal,0.15,0.165,0.465,1.0,below
+6224-48,2015-05-08,2013-06-03,2015-05-13,2015-05-13,True,True,23.293634496919918,True,0.0,9.0,6.0,17.0,0.0,normal,1.91,1.5,8.5,0.0,normal,5.91,3.0,9.5,0.0,normal,0.84,0.3,0.85,0.0,normal,0.22,0.18,0.51,0.0,normal
+6224-49,2014-01-28,2012-01-24,2014-02-18,,True,False,24.83778234086242,True,,9.2,5.5,15.5,0.0,normal,2.55,1.5,8.5,0.0,normal,5.07,2.0,8.0,0.0,normal,1.14,0.275,0.775,1.0,above,0.37,0.165,0.465,0.0,normal
+6224-50,2015-07-27,2014-01-05,2015-12-09,,False,False,23.096509240246405,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-51,2012-10-24,2011-07-15,2012-10-27,2012-10-29,True,True,15.441478439425051,True,0.0,15.4,6.0,17.0,0.0,normal,9.9,1.5,8.5,1.0,above,3.85,3.0,9.5,0.0,normal,0.77,0.3,0.85,0.0,normal,0.15,0.18,0.51,1.0,below
+6224-52,2001-03-26,1998-03-04,2018-09-25,,False,False,246.73511293634496,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-53,2001-04-02,1997-04-17,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-54,2016-11-15,2013-11-07,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-55,2016-04-11,2011-06-29,2016-05-10,,True,False,58.38193018480493,True,,5.0,,,,no reference range for age,2.05,1.5,8.5,0.0,normal,2.44,2.0,8.0,0.0,normal,0.39,0.275,0.775,0.0,normal,0.04,0.165,0.465,1.0,below
+6224-56,2002-12-31,2001-08-15,2003-02-18,,True,False,18.135523613963038,True,,16.0,6.0,17.0,0.0,normal,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-57,2000-09-01,1999-02-17,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-58,2018-08-16,2015-01-27,2018-08-22,2018-08-25,True,True,42.809034907597535,True,1.0,5.2,5.5,15.5,1.0,below,0.2,1.5,8.5,1.0,below,3.44,2.0,8.0,0.0,normal,1.4,0.275,0.775,1.0,above,0.13,0.165,0.465,1.0,below
+6224-59,,2005-08-15,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-60,2014-09-25,2013-03-31,2014-10-14,2014-10-14,True,True,18.46406570841889,True,1.0,10.8,6.0,17.0,0.0,normal,,,,,missing value or age,4.61,3.0,9.5,0.0,normal,0.74,0.3,0.85,0.0,normal,0.09,0.18,0.51,1.0,below
+6224-61,2016-01-12,2013-06-22,2019-03-08,2016-01-19,False,True,68.50102669404518,True,1.0,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-62,2019-03-25,2017-01-30,2019-04-05,2019-04-05,True,True,26.119096509240247,True,0.0,12.8,5.5,15.5,0.0,normal,2.86,1.5,8.5,0.0,normal,8.32,2.0,8.0,1.0,above,0.93,0.275,0.775,1.0,above,0.42,0.165,0.465,0.0,normal
+6224-63,2018-08-06,2017-07-13,2018-08-06,2019-08-07,True,False,12.780287474332649,True,,14.1,6.0,17.0,0.0,normal,7.85,1.5,8.5,0.0,normal,4.52,3.0,9.5,0.0,normal,1.35,0.3,0.85,1.0,above,0.39,0.18,0.51,0.0,normal
+6224-64,2015-02-01,2013-08-15,2015-05-19,2015-05-19,False,False,21.09240246406571,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-65,2001-01-31,1985-10-10,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-66,2002-10-18,1999-09-20,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-67,2016-08-23,2014-09-11,2016-10-20,2016-10-20,True,True,25.297741273100616,True,1.0,14.0,5.5,15.5,0.0,normal,5.74,1.5,8.5,0.0,normal,7.28,2.0,8.0,0.0,normal,0.7,0.275,0.775,0.0,normal,0.14,0.165,0.465,1.0,below
+6224-68,2009-11-24,2008-03-06,2012-05-27,,False,False,50.69404517453799,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-69,2013-09-19,2010-05-25,2014-03-03,2014-03-03,False,False,45.27310061601643,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-70,2010-11-13,2009-08-06,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-71,2014-01-20,2011-03-28,2014-01-20,2014-01-22,True,True,33.80698151950719,True,1.0,19.1,5.5,15.5,1.0,above,7.73,1.5,8.5,0.0,normal,9.62,2.0,8.0,1.0,above,1.18,0.275,0.775,1.0,above,0.5,0.165,0.465,1.0,above
+6224-72,2014-07-09,2013-07-05,2014-07-21,,True,False,12.517453798767967,True,,5.1,6.0,17.0,1.0,below,0.66,1.5,8.5,1.0,below,3.44,3.0,9.5,0.0,normal,0.98,0.3,0.85,1.0,above,0.05,0.18,0.51,1.0,below
+6224-73,2015-09-08,2013-07-08,2015-09-08,2015-09-08,True,True,26.02053388090349,True,0.0,7.0,5.5,15.5,0.0,normal,2.69,1.5,8.5,0.0,normal,3.33,2.0,8.0,0.0,normal,0.76,0.275,0.775,0.0,normal,0.23,0.165,0.465,0.0,normal
+6224-74,2015-11-19,2013-12-01,2015-11-19,2015-11-19,True,True,23.589322381930184,True,0.0,13.7,6.0,17.0,0.0,normal,5.34,1.5,8.5,0.0,normal,6.71,3.0,9.5,0.0,normal,1.37,0.3,0.85,1.0,above,0.0274,0.18,0.51,1.0,below
+6224-75,2015-11-30,2014-03-13,2015-12-16,,True,False,21.125256673511295,True,,13.3,6.0,17.0,0.0,normal,4.63,1.5,8.5,0.0,normal,6.86,3.0,9.5,0.0,normal,1.12,0.3,0.85,1.0,above,0.63,0.18,0.51,1.0,above
+6224-76,2015-02-24,2013-09-24,2015-03-24,,True,False,17.93839835728953,True,,15.6,6.0,17.0,0.0,normal,5.64,1.5,8.5,0.0,normal,8.37,3.0,9.5,0.0,normal,1.31,0.3,0.85,1.0,above,0.28,0.18,0.51,0.0,normal
+6224-77,2016-11-02,2015-02-20,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-78,2015-03-10,2012-09-02,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-79,2015-09-24,2012-04-27,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-80,2015-09-27,2013-11-11,2015-11-09,2015-12-16,True,True,23.917864476386036,True,0.0,19.8,6.0,17.0,1.0,above,11.99,1.5,8.5,1.0,above,5.06,3.0,9.5,0.0,normal,2.66,0.3,0.85,1.0,above,0.01,0.18,0.51,1.0,below
+6224-81,2003-10-19,2003-01-22,2012-06-29,2012-06-29,False,False,113.21560574948666,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-82,2005-10-09,2004-01-18,2012-09-23,2017-08-16,False,False,104.18069815195072,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-83,2015-11-20,2014-09-06,2016-03-28,2015-12-19,False,True,18.694045174537987,True,1.0,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-84,2016-09-14,2014-04-07,2016-09-14,2016-09-14,True,True,29.27310061601643,True,0.0,11.2,5.5,15.5,0.0,normal,5.69,1.5,8.5,0.0,normal,5.36,2.0,8.0,0.0,normal,0.68,0.275,0.775,0.0,normal,0.13,0.165,0.465,1.0,below
+6224-85,2006-02-15,2002-07-02,2022-11-10,2022-11-10,False,False,244.30390143737165,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-86,,2000-12-04,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-87,2007-12-01,2005-09-07,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-88,2015-02-04,2011-11-05,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-89,2017-01-24,2015-01-05,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-90,2005-05-02,2003-07-31,2005-07-19,,True,False,23.62217659137577,True,,4.7,6.0,17.0,1.0,below,2.35,1.5,8.5,0.0,normal,1.551,3.0,9.5,1.0,below,0.611,0.3,0.85,0.0,normal,0.188,0.18,0.51,0.0,normal
+6224-91,2002-12-01,2000-11-05,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-92,2007-10-03,2006-01-28,2018-02-05,,False,False,144.26283367556468,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-93,2009-02-28,2006-12-02,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-94,2011-01-10,2006-12-01,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-95,2006-03-01,2004-07-03,2007-08-10,,False,False,37.223819301848046,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-96,2009-11-09,2008-07-29,2015-09-30,2025-01-28,False,False,86.04517453798768,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-97,2007-02-01,2000-08-16,2007-10-05,,False,False,85.61806981519507,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-98,2013-08-12,2011-03-15,2013-08-13,,True,False,28.97741273100616,True,,7.1,5.5,15.5,0.0,normal,2.49,1.5,8.5,0.0,normal,3.35,2.0,8.0,0.0,normal,0.7,0.275,0.775,0.0,normal,0.51,0.165,0.465,1.0,above
+6224-99,2016-09-16,2013-09-24,2016-10-05,,True,False,36.369609856262834,True,,9.2,5.5,15.5,0.0,normal,4.73,1.5,8.5,0.0,normal,3.74,2.0,8.0,0.0,normal,0.51,0.275,0.775,0.0,normal,0.22,0.165,0.465,0.0,normal
+6224-100,2009-02-10,2005-06-05,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-101,2012-09-24,2008-10-13,2012-10-26,,True,False,48.427104722792606,True,,7.8,,,,no reference range for age,4.34,1.5,8.5,0.0,normal,2.48,2.0,8.0,0.0,normal,0.97,0.275,0.775,1.0,above,0.01,0.165,0.465,1.0,below
+6224-102,2008-11-01,2005-04-05,2024-03-05,,False,False,226.98973305954826,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-103,2009-01-01,2007-09-21,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-104,2008-10-01,2007-06-11,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-105,2017-05-30,2015-05-24,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-106,2018-03-21,2016-08-22,2018-07-08,2018-07-08,False,False,22.50513347022587,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-107,2020-09-18,2018-11-16,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-108,2021-11-03,2019-03-25,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-109,2020-07-21,2018-11-09,2020-09-23,2020-07-28,True,True,22.472279260780287,True,0.0,6.8,6.0,17.0,0.0,normal,2.69,1.5,8.5,0.0,normal,3.08,3.0,9.5,0.0,normal,0.74,0.3,0.85,0.0,normal,0.23,0.18,0.51,0.0,normal
+6224-110,2020-07-16,2019-01-12,2020-11-11,2020-11-11,False,False,21.97946611909651,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-111,2009-07-07,2008-01-14,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-112,2009-10-02,2002-05-27,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-113,2010-10-19,2009-06-24,2010-12-10,,True,False,17.544147843942504,True,,14.0,6.0,17.0,0.0,normal,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-114,2009-09-18,2008-02-19,2010-01-11,2010-01-11,False,False,22.73511293634497,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-115,2009-12-25,2006-07-10,2010-01-18,2010-01-18,True,True,42.31622176591376,True,0.0,9.6,5.5,15.5,0.0,normal,5.0,1.5,8.5,0.0,normal,3.3,2.0,8.0,0.0,normal,1.0,0.275,0.775,1.0,above,0.3,0.165,0.465,0.0,normal
+6224-116,2010-04-06,2008-08-28,2010-05-05,,True,False,20.205338809034906,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-117,2012-12-17,2010-05-02,2012-12-26,2012-12-26,True,True,31.835728952772072,True,0.0,13.3,5.5,15.5,0.0,normal,7.32,1.5,8.5,0.0,normal,4.79,2.0,8.0,0.0,normal,0.92,0.275,0.775,1.0,above,0.2,0.165,0.465,0.0,normal
+6224-118,2009-10-28,2009-01-30,2009-10-25,,False,False,8.804928131416839,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-119,2002-02-04,1994-09-02,2002-02-20,,True,False,89.62628336755647,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-120,2005-04-25,1988-12-29,2005-07-11,2005-07-11,True,True,198.37371663244352,True,0.0,8.9,,,,no reference range for age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-121,2001-10-06,1994-09-20,2003-03-27,,False,False,102.17659137577002,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-122,2008-07-15,2006-05-29,2008-07-22,,True,False,25.790554414784395,True,,8.6,5.5,15.5,0.0,normal,2.86,1.5,8.5,0.0,normal,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-123,2008-01-01,2006-04-02,2008-05-01,2008-05-01,False,False,24.969199178644764,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-124,2008-10-01,1991-05-16,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6224-125,2006-12-08,2004-12-14,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6228-1,2023-01-06,2019-08-23,2023-01-13,2023-01-13,True,True,40.70636550308008,True,0.0,7.7,5.5,15.5,0.0,normal,3.02,1.5,8.5,0.0,normal,3.79,2.0,8.0,0.0,normal,0.79,0.275,0.775,1.0,above,0.09,0.165,0.465,1.0,below
+6228-2,2022-10-27,2019-04-08,2022-10-27,2022-10-27,True,True,42.64476386036961,True,0.0,11.1,5.5,15.5,0.0,normal,5.36,1.5,8.5,0.0,normal,4.56,2.0,8.0,0.0,normal,0.74,0.275,0.775,0.0,normal,0.37,0.165,0.465,0.0,normal
+6228-3,2020-11-30,2018-10-22,2020-11-10,2020-11-10,False,False,24.640657084188913,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6228-4,2022-10-14,2019-11-19,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6228-5,2024-06-12,2018-09-02,2024-06-07,2024-06-07,False,False,69.15811088295688,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6228-6,2019-08-22,2013-07-11,2019-08-12,2019-08-12,False,False,73.03490759753593,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6228-7,2018-11-11,2013-11-30,2019-10-12,2019-10-12,False,False,70.37371663244353,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6228-8,2025-01-26,2019-04-19,2025-01-28,,True,False,69.35523613963039,True,,8.83,,,,no reference range for age,4.08,1.7,7.5,0.0,normal,3.77,1.25,7.0,0.0,normal,0.68,0.028,0.825,0.0,normal,0.22,0.04,0.65,0.0,normal
+6228-9,2022-11-16,2020-03-23,2022-12-06,2022-12-23,True,True,32.459958932238195,True,0.0,7.37,5.5,15.5,0.0,normal,3.15,1.5,8.5,0.0,normal,3.68,2.0,8.0,0.0,normal,0.43,0.275,0.775,0.0,normal,0.04,0.165,0.465,1.0,below
+6228-10,2021-08-31,2017-09-18,2021-09-02,,True,False,47.474332648870636,True,,10.6,5.5,15.5,0.0,normal,6.23,1.5,8.5,0.0,normal,2.95,2.0,8.0,0.0,normal,0.99,0.275,0.775,1.0,above,0.36,0.165,0.465,0.0,normal
+6229-1,2022-05-05,2013-05-01,2020-09-29,,False,False,88.96919917864476,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-2,2023-12-11,2022-09-09,2024-01-24,2024-01-24,True,True,16.49281314168378,True,1.0,7.66,6.0,17.0,0.0,normal,2.82,1.5,8.5,0.0,normal,3.9,3.0,9.5,0.0,normal,0.74,0.3,0.85,0.0,normal,0.15,0.18,0.51,1.0,below
+6229-3,2023-08-26,2022-06-21,2023-09-01,2023-09-01,True,True,14.35728952772074,True,1.0,7.79,6.0,17.0,0.0,normal,0.07,1.5,8.5,1.0,below,5.96,3.0,9.5,0.0,normal,1.42,0.3,0.85,1.0,above,0.2,0.18,0.51,0.0,normal
+6229-4,2024-01-02,2015-05-25,2023-06-16,2023-06-16,False,False,96.72279260780287,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-5,2023-08-27,2023-07-13,2023-08-29,2023-08-29,True,True,1.5441478439425051,True,1.0,27.29,5.0,19.5,1.0,above,20.17,1.0,9.0,1.0,above,4.28,2.5,16.5,0.0,normal,0.96,0.35,1.365,0.0,normal,1.17,0.15,0.585,1.0,above
+6229-7,2021-09-24,2020-02-06,2023-03-29,,False,False,37.68377823408624,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-8,2020-12-21,2019-01-05,2023-04-17,2023-02-06,False,False,51.351129363449694,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-9,2018-03-01,2016-12-18,2021-10-16,2021-10-16,False,False,57.921971252566735,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-10,2022-09-22,2021-03-23,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-11,2022-08-30,2020-11-07,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-12,2021-09-21,2019-12-13,2021-10-02,2021-10-01,True,True,21.650924024640656,True,1.0,16.27,6.0,17.0,0.0,normal,7.92,1.5,8.5,0.0,normal,7.35,3.0,9.5,0.0,normal,0.7,0.3,0.85,0.0,normal,0.15,0.18,0.51,1.0,below
+6229-13,2021-02-11,2019-03-19,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-14,2020-12-23,2017-10-28,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-15,2021-10-18,2010-06-11,2021-11-08,2021-11-08,True,True,136.93634496919918,True,1.0,8.07,,,,no reference range for age,5.29,1.7,7.5,0.0,normal,2.03,1.25,7.0,0.0,normal,0.6,0.028,0.825,0.0,normal,0.11,0.04,0.65,0.0,normal
+6229-16,2020-07-06,2019-02-20,2020-07-06,2020-07-06,True,True,16.49281314168378,True,0.0,11.93,6.0,17.0,0.0,normal,3.5,1.5,8.5,0.0,normal,7.61,3.0,9.5,0.0,normal,0.41,0.3,0.85,0.0,normal,0.42,0.18,0.51,0.0,normal
+6229-17,,2008-08-27,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-18,2019-03-26,2017-08-30,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-19,2018-10-16,2012-04-21,2018-11-05,2018-11-05,True,True,78.48870636550308,True,1.0,11.3,,,,no reference range for age,6.16,1.7,7.5,0.0,normal,3.66,1.25,7.0,0.0,normal,0.96,0.028,0.825,1.0,above,0.42,0.04,0.65,0.0,normal
+6229-20,2018-09-30,2017-06-29,2018-10-04,2018-10-04,True,True,15.178644763860369,True,1.0,13.13,6.0,17.0,0.0,normal,5.56,1.5,8.5,0.0,normal,6.48,3.0,9.5,0.0,normal,0.88,0.3,0.85,1.0,above,0.14,0.18,0.51,1.0,below
+6229-21,2018-04-01,2015-12-28,2018-05-31,,True,False,29.075975359342916,True,,8.2,5.5,15.5,0.0,normal,2.56,1.5,8.5,0.0,normal,4.88,2.0,8.0,0.0,normal,0.61,0.275,0.775,0.0,normal,0.11,0.165,0.465,1.0,below
+6229-22,2018-05-28,2016-11-15,2018-05-29,2018-05-29,True,True,18.39835728952772,True,0.0,12.6,6.0,17.0,0.0,normal,0.33,1.5,8.5,1.0,below,0.57,3.0,9.5,1.0,below,0.06,0.3,0.85,1.0,below,0.04,0.18,0.51,1.0,below
+6229-23,2018-10-01,2017-08-23,2022-07-23,2022-07-23,False,False,58.97330595482546,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-24,2018-02-18,2015-09-02,2018-04-28,2018-04-28,True,True,31.835728952772072,True,1.0,19.75,5.5,15.5,1.0,above,13.57,1.5,8.5,1.0,above,6.0,2.0,8.0,0.0,normal,0.18,0.275,0.775,1.0,below,0.0,0.165,0.465,1.0,below
+6229-25,2017-03-14,2014-03-15,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-26,2017-07-25,2015-04-01,2017-07-25,,True,False,27.794661190965094,True,,6.0,5.5,15.5,0.0,normal,2.3,1.5,8.5,0.0,normal,2.9,2.0,8.0,0.0,normal,0.6,0.275,0.775,0.0,normal,0.1,0.165,0.465,1.0,below
+6229-27,2017-02-10,2014-12-24,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-28,2016-02-01,2013-07-28,2016-01-27,,False,False,29.9958932238193,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-29,2016-08-23,2014-10-24,2016-08-25,2016-08-25,True,True,22.04517453798768,True,1.0,10.6,6.0,17.0,0.0,normal,4.3,1.5,8.5,0.0,normal,4.71,3.0,9.5,0.0,normal,1.39,0.3,0.85,1.0,above,0.14,0.18,0.51,1.0,below
+6229-30,2016-06-30,2014-07-13,2016-07-05,2016-07-05,True,True,23.753593429158112,True,0.0,7.0,6.0,17.0,0.0,normal,2.92,1.5,8.5,0.0,normal,3.23,3.0,9.5,0.0,normal,0.79,0.3,0.85,0.0,normal,0.08,0.18,0.51,1.0,below
+6229-31,2016-06-05,2014-06-05,2016-06-29,2016-06-29,True,True,24.804928131416837,True,0.0,16.4,5.5,15.5,1.0,above,6.9,1.5,8.5,0.0,normal,8.1,2.0,8.0,1.0,above,1.1,0.275,0.775,1.0,above,0.2,0.165,0.465,0.0,normal
+6229-32,2015-03-21,2013-03-15,2015-04-08,,True,False,24.772073921971252,True,,12.0,5.5,15.5,0.0,normal,6.36,1.5,8.5,0.0,normal,4.19,2.0,8.0,0.0,normal,1.23,0.275,0.775,1.0,above,0.17,0.165,0.465,0.0,normal
+6229-33,2015-11-03,2014-07-15,2016-02-04,2016-02-04,False,False,18.694045174537987,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-34,2014-10-13,2013-07-30,2014-10-14,,True,False,14.48870636550308,True,,18.2,6.0,17.0,1.0,above,12.8,1.5,8.5,1.0,above,4.44,3.0,9.5,0.0,normal,0.84,0.3,0.85,0.0,normal,0.06,0.18,0.51,1.0,below
+6229-35,2014-10-24,2014-07-26,2014-10-27,2015-05-04,True,False,3.055441478439425,True,,30.0,6.0,17.5,1.0,above,11.4,1.0,8.5,1.0,above,12.6,4.0,13.5,0.0,normal,3.3,0.3,0.875,1.0,above,0.6,0.18,0.525,1.0,above
+6229-36,2015-02-21,2013-05-20,2015-05-06,,True,False,23.523613963039015,True,,10.2,6.0,17.0,0.0,normal,2.04,1.5,8.5,0.0,normal,6.43,3.0,9.5,0.0,normal,1.12,0.3,0.85,1.0,above,0.2,0.18,0.51,0.0,normal
+6229-37,2014-11-28,2012-09-09,2015-09-03,,False,False,35.7782340862423,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-38,2014-05-06,2013-03-01,2014-05-30,2014-05-30,True,True,14.948665297741274,True,1.0,15.2,6.0,17.0,0.0,normal,6.08,1.5,8.5,0.0,normal,7.76,3.0,9.5,0.0,normal,1.06,0.3,0.85,1.0,above,0.15,0.18,0.51,1.0,below
+6229-39,2012-12-06,2009-01-30,2012-10-31,,False,False,45.01026694045174,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-40,2013-11-01,2008-09-17,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-41,2015-01-07,2010-06-30,2015-01-23,2015-01-23,True,True,54.80082135523614,True,1.0,6.5,,,,no reference range for age,2.78,1.5,8.5,0.0,normal,3.0,2.0,8.0,0.0,normal,0.44,0.275,0.775,0.0,normal,0.21,0.165,0.465,0.0,normal
+6229-42,2015-02-10,2012-10-31,2015-03-02,2015-03-02,True,True,27.991786447638603,True,1.0,12.0,5.5,15.5,0.0,normal,1.56,1.5,8.5,0.0,normal,6.96,2.0,8.0,0.0,normal,0.6,0.275,0.775,0.0,normal,0.6,0.165,0.465,1.0,above
+6229-43,2014-11-14,2011-10-23,2014-12-17,2014-12-17,True,True,37.81519507186858,True,1.0,19.3,5.5,15.5,1.0,above,14.67,1.5,8.5,1.0,above,3.09,2.0,8.0,0.0,normal,1.16,0.275,0.775,1.0,above,0.19,0.165,0.465,0.0,normal
+6229-44,2014-01-28,1997-01-11,2014-01-30,2014-01-30,True,True,204.6160164271047,True,1.0,5.3,,,,no reference range for age,3.2,1.7,7.5,0.0,normal,1.53,1.25,7.0,0.0,normal,5.0,0.028,0.825,1.0,above,0.1,0.04,0.65,0.0,normal
+6229-45,2013-02-11,2004-08-21,2013-03-03,,True,False,102.37371663244353,True,,8.4,,,,no reference range for age,4.7,1.7,7.5,0.0,normal,2.6,1.25,7.0,0.0,normal,0.8,0.028,0.825,0.0,normal,0.3,0.04,0.65,0.0,normal
+6229-46,2013-09-01,2010-01-25,2013-09-04,,True,False,43.30184804928131,True,,7.7,5.5,15.5,0.0,normal,3.77,1.5,8.5,0.0,normal,3.31,2.0,8.0,0.0,normal,0.31,0.275,0.775,0.0,normal,0.31,0.165,0.465,0.0,normal
+6229-47,2012-03-03,2010-12-28,2012-05-31,,True,False,17.084188911704313,True,,10.5,6.0,17.0,0.0,normal,2.42,1.5,8.5,0.0,normal,7.12,3.0,9.5,0.0,normal,0.32,0.3,0.85,0.0,normal,0.32,0.18,0.51,0.0,normal
+6229-48,2012-06-22,2010-07-02,2012-06-26,2012-06-26,True,True,23.81930184804928,True,1.0,14.6,6.0,17.0,0.0,normal,3.21,1.5,8.5,0.0,normal,10.36,3.0,9.5,1.0,above,0.44,0.3,0.85,0.0,normal,0.44,0.18,0.51,0.0,normal
+6229-49,2012-02-01,2000-10-22,2012-01-20,,False,False,134.9322381930185,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-50,2011-10-18,2001-05-01,2011-10-24,2011-10-24,True,True,125.7659137577002,True,1.0,10.4,,,,no reference range for age,6.44,1.7,7.5,0.0,normal,1.94,1.25,7.0,0.0,normal,1.09,0.028,0.825,1.0,above,0.94,0.04,0.65,1.0,above
+6229-51,2011-05-18,2007-01-21,2011-05-13,,False,False,51.67967145790554,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-52,2011-06-13,2009-05-08,2011-06-24,,True,False,25.527720739219713,True,,13.0,5.5,15.5,0.0,normal,5.74,1.5,8.5,0.0,normal,5.96,2.0,8.0,0.0,normal,0.94,0.275,0.775,1.0,above,0.25,0.165,0.465,0.0,normal
+6229-53,2011-04-27,2006-12-02,2011-05-13,2011-05-13,True,True,53.322381930184804,True,1.0,11.5,,,,no reference range for age,5.23,1.5,8.5,0.0,normal,4.88,2.0,8.0,0.0,normal,0.93,0.275,0.775,1.0,above,0.4,0.165,0.465,0.0,normal
+6229-54,2011-11-08,2010-07-17,2011-11-08,,True,False,15.737166324435318,True,,14.2,6.0,17.0,0.0,normal,6.3,1.5,8.5,0.0,normal,6.2,3.0,9.5,0.0,normal,1.4,0.3,0.85,1.0,above,0.3,0.18,0.51,0.0,normal
+6229-55,2011-08-04,2008-09-30,2011-09-01,2011-09-01,True,True,35.02258726899384,True,1.0,16.2,5.5,15.5,1.0,above,7.13,1.5,8.5,0.0,normal,7.29,2.0,8.0,0.0,normal,1.3,0.275,0.775,1.0,above,0.32,0.165,0.465,0.0,normal
+6229-56,2010-11-15,2002-10-29,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-57,2010-10-03,2008-04-24,2010-11-20,2010-11-20,True,True,30.882956878850102,True,1.0,13.6,5.5,15.5,0.0,normal,7.88,1.5,8.5,0.0,normal,4.56,2.0,8.0,0.0,normal,0.97,0.275,0.775,1.0,above,0.09,0.165,0.465,1.0,below
+6229-58,2010-10-20,2008-01-10,2010-10-05,,False,False,32.82135523613963,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-59,2010-02-22,2003-05-10,2010-03-17,2010-03-17,True,True,82.2340862422998,True,1.0,11.2,,,,no reference range for age,7.9,1.7,7.5,1.0,above,2.53,1.25,7.0,0.0,normal,0.6,0.028,0.825,0.0,normal,0.07,0.04,0.65,0.0,normal
+6229-60,2010-11-29,2008-06-22,2010-11-29,2010-11-29,True,True,29.240246406570844,True,0.0,11.7,5.5,15.5,0.0,normal,0.49,1.5,8.5,1.0,below,0.43,2.0,8.0,1.0,below,0.07,0.275,0.775,1.0,below,0.02,0.165,0.465,1.0,below
+6229-61,2010-02-26,2007-09-22,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-62,2009-12-21,2008-03-31,2010-02-09,2010-02-09,True,True,22.340862422997947,True,1.0,9.8,6.0,17.0,0.0,normal,5.09,1.5,8.5,0.0,normal,3.04,3.0,9.5,0.0,normal,1.18,0.3,0.85,1.0,above,0.1,0.18,0.51,1.0,below
+6229-63,2009-07-21,2005-10-11,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-64,2010-01-25,2005-11-20,2010-02-05,2010-02-05,True,True,50.52977412731006,True,1.0,12.4,,,,no reference range for age,4.84,1.5,8.5,0.0,normal,6.57,2.0,8.0,0.0,normal,0.12,0.275,0.775,1.0,below,0.5,0.165,0.465,1.0,above
+6229-65,2009-12-26,2006-10-27,2010-01-06,2010-01-06,True,True,38.340862422997944,True,1.0,3.0,5.5,15.5,1.0,below,0.03,1.5,8.5,1.0,below,2.04,2.0,8.0,0.0,normal,0.63,0.275,0.775,0.0,normal,0.12,0.165,0.465,1.0,below
+6229-66,2009-03-26,2007-10-22,2009-04-15,2009-04-15,True,True,17.7741273100616,True,0.0,8.8,6.0,17.0,0.0,normal,3.01,1.5,8.5,0.0,normal,4.96,3.0,9.5,0.0,normal,0.53,0.3,0.85,0.0,normal,0.16,0.18,0.51,1.0,below
+6229-67,2009-12-03,2005-06-16,2009-12-20,,True,False,54.143737166324435,True,,16.3,,,,no reference range for age,11.1,1.5,8.5,1.0,above,3.72,2.0,8.0,0.0,normal,1.21,0.275,0.775,1.0,above,0.22,0.165,0.465,0.0,normal
+6229-68,2009-10-30,2007-05-02,2009-11-14,2009-11-14,True,True,30.455852156057496,True,0.0,14.4,5.5,15.5,0.0,normal,0.3,1.5,8.5,1.0,below,0.62,2.0,8.0,1.0,below,0.07,0.275,0.775,1.0,below,0.01,0.165,0.465,1.0,below
+6229-69,2008-08-05,2005-07-01,2008-08-05,,True,False,37.158110882956876,True,,7.3,5.5,15.5,0.0,normal,3.37,1.5,8.5,0.0,normal,3.29,2.0,8.0,0.0,normal,0.47,0.275,0.775,0.0,normal,0.12,0.165,0.465,1.0,below
+6229-70,2007-09-01,2006-02-24,2008-05-13,,False,False,26.579055441478438,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-71,2009-03-04,2008-12-30,2009-07-13,2009-07-13,False,False,6.406570841889117,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-72,2008-02-16,2006-11-30,2008-03-20,,True,False,15.638603696098563,True,,14.3,6.0,17.0,0.0,normal,4.0,1.5,8.5,0.0,normal,8.87,3.0,9.5,0.0,normal,0.72,0.3,0.85,0.0,normal,0.14,0.18,0.51,1.0,below
+6229-73,2007-02-01,2004-10-03,2007-04-17,,True,False,30.42299794661191,True,,9.6,5.5,15.5,0.0,normal,3.17,1.5,8.5,0.0,normal,5.42,2.0,8.0,0.0,normal,0.66,0.275,0.775,0.0,normal,0.24,0.165,0.465,0.0,normal
+6229-74,2006-08-22,2004-06-19,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-75,2006-05-07,2001-10-17,2006-06-07,,True,False,55.65503080082136,True,,9.5,,,,no reference range for age,4.72,1.5,8.5,0.0,normal,3.55,2.0,8.0,0.0,normal,1.01,0.275,0.775,1.0,above,0.13,0.165,0.465,1.0,below
+6229-76,2006-08-17,2003-08-29,2006-07-14,,False,False,34.496919917864474,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-77,,2004-05-31,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-78,2006-09-30,2001-04-05,2006-11-08,,True,False,67.1211498973306,True,,13.8,,,,no reference range for age,9.9,1.7,7.5,1.0,above,2.9,1.25,7.0,0.0,normal,0.9,0.028,0.825,1.0,above,0.0,0.04,0.65,1.0,below
+6229-79,2006-04-01,2003-09-15,2008-01-06,,False,False,51.71252566735113,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-80,2006-01-22,2004-07-16,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-81,2006-09-19,2006-02-07,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-82,2005-11-26,2005-04-05,2005-12-22,2005-11-26,True,True,8.574948665297741,True,1.0,10.8,6.0,17.5,0.0,normal,0.43,1.5,8.5,1.0,below,8.1,4.0,10.5,0.0,normal,1.62,0.3,0.875,1.0,above,0.54,0.18,0.525,1.0,above
+6229-83,2005-05-10,1999-03-29,2005-05-10,,True,False,73.39630390143738,True,,10.1,,,,no reference range for age,5.86,1.7,7.5,0.0,normal,3.03,1.25,7.0,0.0,normal,1.11,0.028,0.825,1.0,above,0.1,0.04,0.65,0.0,normal
+6229-84,2005-03-22,2003-03-07,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-85,2005-01-31,1997-09-09,2005-01-31,,True,False,88.73921971252567,True,,7.7,,,,no reference range for age,4.34,1.7,7.5,0.0,normal,2.78,1.25,7.0,0.0,normal,0.52,0.028,0.825,0.0,normal,0.03,0.04,0.65,1.0,below
+6229-86,2004-12-15,2001-02-28,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-87,2004-12-13,2002-10-12,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-88,2003-11-19,1999-08-19,2004-10-27,,False,False,62.29158110882957,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-89,2004-10-06,1996-07-27,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-90,2004-03-29,2000-06-02,2004-04-02,,True,False,45.9958932238193,True,,5.1,5.5,15.5,1.0,below,1.83,1.5,8.5,0.0,normal,2.51,2.0,8.0,0.0,normal,0.59,0.275,0.775,0.0,normal,0.16,0.165,0.465,1.0,below
+6229-91,2004-05-22,2002-06-17,2004-05-23,,True,False,23.195071868583163,True,,13.4,6.0,17.0,0.0,normal,6.3,1.5,8.5,0.0,normal,6.58,3.0,9.5,0.0,normal,0.27,0.3,0.85,1.0,below,0.27,0.18,0.51,0.0,normal
+6229-92,2004-02-26,2002-05-22,2004-03-19,,True,False,21.913757700205338,True,,14.2,6.0,17.0,0.0,normal,5.75,1.5,8.5,0.0,normal,6.55,3.0,9.5,0.0,normal,1.18,0.3,0.85,1.0,above,0.73,0.18,0.51,1.0,above
+6229-93,2003-06-04,1998-04-24,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-94,2004-04-13,1998-10-07,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-95,2004-02-17,2002-02-12,2004-02-16,,False,False,24.11498973305955,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-96,2003-12-31,1999-11-17,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-97,2004-01-29,1999-11-30,2004-01-29,2004-01-29,True,True,49.97125256673511,True,0.0,10.6,,,,no reference range for age,6.9,1.5,8.5,0.0,normal,2.4,2.0,8.0,0.0,normal,0.8,0.275,0.775,1.0,above,0.4,0.165,0.465,0.0,normal
+6229-98,2004-01-29,2001-05-21,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-99,2003-11-12,1999-10-31,2003-11-26,,True,False,48.85420944558521,True,,7.6,,,,no reference range for age,,,,,missing value or age,3.34,2.0,8.0,0.0,normal,0.46,0.275,0.775,0.0,normal,0.08,0.165,0.465,1.0,below
+6229-100,2003-11-18,2002-03-02,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-101,2003-11-09,1997-10-02,2003-12-15,,True,False,74.41478439425052,True,,19.7,,,,no reference range for age,13.99,1.7,7.5,1.0,above,3.15,1.25,7.0,0.0,normal,1.38,0.028,0.825,1.0,above,0.39,0.04,0.65,0.0,normal
+6229-102,2003-01-18,2000-07-04,2003-01-18,,True,False,30.48870636550308,True,,16.5,5.5,15.5,1.0,above,5.28,1.5,8.5,0.0,normal,10.07,2.0,8.0,1.0,above,0.82,0.275,0.775,1.0,above,0.33,0.165,0.465,0.0,normal
+6229-103,2002-06-20,1992-12-23,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-104,2002-11-18,1995-11-09,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-105,2002-11-12,1999-12-18,2002-11-12,,True,False,34.82546201232033,True,,13.0,5.5,15.5,0.0,normal,5.85,1.5,8.5,0.0,normal,5.46,2.0,8.0,0.0,normal,0.78,0.275,0.775,1.0,above,0.78,0.165,0.465,1.0,above
+6229-106,2002-07-19,2001-04-02,2002-07-26,,True,False,15.770020533880903,True,,13.3,6.0,17.0,0.0,normal,4.79,1.5,8.5,0.0,normal,7.45,3.0,9.5,0.0,normal,0.93,0.3,0.85,1.0,above,,,,,missing value or age
+6229-107,2002-06-18,2000-01-26,2002-05-30,,False,False,28.09034907597536,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-108,2002-06-28,2000-08-07,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-109,2001-12-05,1999-01-20,2001-12-09,,True,False,34.62833675564682,True,,21.3,5.5,15.5,1.0,above,,,,,missing value or age,5.7,2.0,8.0,0.0,normal,4.1,0.275,0.775,1.0,above,,,,,missing value or age
+6229-110,2002-04-10,2000-01-29,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6229-111,2002-04-15,1999-08-02,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-1,2024-10-21,2014-02-25,2024-12-04,2024-12-04,True,True,129.28131416837783,True,1.0,7.9,,,,no reference range for age,4.45,1.7,7.5,0.0,normal,2.12,1.25,7.0,0.0,normal,0.82,0.028,0.825,0.0,normal,0.38,0.04,0.65,0.0,normal
+6230-2,2018-11-01,2017-02-23,2019-02-28,,False,False,24.147843942505133,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-3,2012-01-27,2011-12-19,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-4,2017-11-09,2012-08-30,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-5,,2012-01-13,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-6,2015-11-26,2013-08-31,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-7,,2013-05-16,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-8,2015-01-26,2013-07-13,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-9,2016-04-05,2014-09-01,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-10,2019-03-29,2014-01-07,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-11,2018-01-11,2014-12-21,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-12,2018-04-09,2013-04-03,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-13,2018-04-09,2013-04-03,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-14,2017-02-20,2015-07-02,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-15,2017-11-22,2015-11-19,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-16,2017-03-09,2013-07-07,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-17,,2014-09-02,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-18,2018-11-02,2015-07-01,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-19,2016-03-18,2015-01-10,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-20,2017-06-05,2015-10-22,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-21,2019-02-06,2016-06-05,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-22,2016-09-22,2014-06-19,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-23,2017-11-15,2015-10-04,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-24,2018-06-07,2016-08-12,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-25,2016-09-27,2012-03-30,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-26,2016-12-19,2015-07-29,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-27,2019-06-05,2016-10-03,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-28,2019-03-22,2016-10-20,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-29,2017-03-03,2014-09-26,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-30,2017-04-19,2015-06-20,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-31,2017-05-29,2015-06-02,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-32,2017-06-12,2015-01-22,2017-09-14,,False,False,31.737166324435318,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-33,2017-08-11,2015-06-07,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-34,2022-08-11,2017-05-11,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-35,2019-02-21,2017-09-09,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-36,2020-11-24,2017-09-24,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-37,2017-11-03,2013-12-01,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-38,2017-11-08,2016-07-06,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-39,2017-11-26,2015-12-29,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-40,2017-11-29,2016-02-26,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-41,2017-12-04,2015-12-21,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-42,2020-01-24,2017-12-08,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-43,2020-02-13,2017-10-17,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-44,2022-06-09,2015-09-05,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-45,2020-05-07,2016-10-29,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-46,2018-02-07,2015-12-22,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-47,2019-03-07,2017-06-02,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-48,2018-03-15,2014-06-06,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-49,,2018-03-31,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-50,2023-02-08,2018-04-20,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-51,2018-10-31,2015-12-28,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-52,2022-12-31,2018-08-16,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-53,2018-09-09,2017-10-03,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-54,2018-10-09,2016-11-22,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-55,2021-01-25,2018-08-17,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-56,2018-11-30,2014-12-29,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-57,2020-03-16,2015-05-04,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-58,2019-01-23,2017-06-30,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-59,2021-03-09,2018-08-24,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-60,2019-02-25,2017-10-30,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-61,2020-11-27,2019-05-13,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-62,2020-07-01,2019-04-23,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-63,2019-08-26,2017-02-23,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-64,2019-07-16,2017-10-18,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-65,2019-08-26,2011-08-06,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-66,2023-09-04,2017-06-14,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-67,2020-01-16,2016-11-07,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-68,2022-04-01,2019-12-11,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-69,2020-01-27,2017-08-25,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-70,2020-02-04,2018-07-28,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-71,2020-03-04,2016-02-14,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-72,2020-04-10,2016-06-05,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-73,2020-07-07,2018-10-07,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-74,2021-06-14,2014-12-13,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-75,2022-04-01,2019-05-25,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-76,2021-11-17,2020-04-02,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-77,2021-01-23,2013-10-02,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-78,2021-09-18,2020-02-17,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-79,2021-02-03,2020-01-21,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-80,2021-10-20,2019-01-04,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-81,2021-02-11,2018-12-18,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-82,2021-03-16,2019-08-20,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-83,2022-10-21,2021-03-15,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-84,2021-06-14,2020-09-27,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-85,2021-08-11,2013-07-22,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-86,2023-08-28,2020-07-13,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-87,2021-10-14,2020-04-15,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-88,2022-01-10,2020-04-21,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-89,2023-07-09,2022-02-07,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-90,2022-03-18,2018-10-08,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-91,2022-03-03,2018-02-23,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-92,2023-12-28,2022-02-20,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-93,2023-04-05,2021-09-25,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-94,2022-04-07,2020-04-07,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-95,2024-05-14,2022-04-12,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-96,2023-01-13,2020-12-24,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-97,2022-06-23,2020-12-26,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-98,2024-07-04,2022-06-05,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-99,2023-02-27,2021-06-18,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-100,2022-10-11,2020-01-24,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-101,2022-11-17,2021-08-01,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-102,2022-11-16,2021-07-12,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-103,2024-12-06,2022-10-22,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-104,2022-12-29,2021-01-27,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-105,2022-12-29,2021-01-27,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-106,2023-03-06,2021-10-27,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-107,2023-04-10,2019-07-19,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-108,2024-09-09,2022-02-26,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-109,2024-10-01,2020-10-19,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-110,2023-10-26,2021-02-09,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-111,2025-07-22,2021-01-15,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-112,2024-02-27,2021-09-28,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-113,2024-02-22,2022-12-29,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-114,2024-04-09,2022-02-25,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-115,,2023-02-06,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-116,2024-08-05,2022-09-14,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6230-117,2024-12-05,2023-06-12,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6233-1,2024-05-31,2023-03-20,2024-07-22,2024-07-22,True,True,16.098562628336754,True,0.0,14.3,6.0,17.0,0.0,normal,27.0,1.5,8.5,1.0,above,62.0,3.0,9.5,1.0,above,9.0,0.3,0.85,1.0,above,2.0,0.18,0.51,1.0,above
+6233-2,2020-09-18,2018-09-21,2020-10-13,,True,False,24.739219712525667,True,,11.8,5.5,15.5,0.0,normal,4.4,1.5,8.5,0.0,normal,6.3,2.0,8.0,0.0,normal,0.9,0.275,0.775,1.0,above,0.2,0.165,0.465,0.0,normal
+6233-3,2022-07-29,2022-04-02,2022-07-29,2022-07-29,True,True,3.8767967145790556,True,1.0,28.6,6.0,17.5,1.0,above,43.0,1.0,8.5,1.0,above,44.0,4.0,13.5,1.0,above,10.0,0.3,0.875,1.0,above,4.0,0.18,0.525,1.0,above
+6233-4,2019-01-15,2018-03-27,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6233-5,2023-09-11,2018-01-08,2023-09-10,2023-09-10,False,False,68.04106776180699,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6233-6,2020-06-01,2018-12-31,2020-07-07,,True,False,18.20123203285421,True,,12.7,6.0,17.0,0.0,normal,7.7,1.5,8.5,0.0,normal,4.3,3.0,9.5,0.0,normal,0.5,0.3,0.85,0.0,normal,0.1,0.18,0.51,1.0,below
+6233-7,2024-02-26,2022-09-06,2024-07-02,,False,False,21.848049281314168,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6233-8,2022-10-14,2022-01-13,2022-11-02,2022-11-02,True,True,9.626283367556468,True,1.0,25.1,6.0,17.5,1.0,above,24.0,1.5,8.5,1.0,above,61.0,4.0,10.5,1.0,above,6.0,0.3,0.875,1.0,above,8.0,0.18,0.525,1.0,above
+6233-9,2024-10-13,2022-10-12,2024-10-17,2024-10-13,True,True,24.18069815195072,True,1.0,19.5,5.5,15.5,1.0,above,70.0,1.5,8.5,1.0,above,22.0,2.0,8.0,1.0,above,7.0,0.275,0.775,1.0,above,1.0,0.165,0.465,1.0,above
+6233-10,2022-12-10,2020-12-08,2023-06-01,2023-06-01,False,False,29.73305954825462,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6233-11,2020-05-08,2018-08-18,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6233-12,2019-06-20,2018-09-29,2019-07-10,2019-07-27,True,True,9.330595482546201,True,0.0,14.1,6.0,17.5,0.0,normal,4.9,1.5,8.5,0.0,normal,8.0,4.0,10.5,0.0,normal,1.1,0.3,0.875,1.0,above,0.1,0.18,0.525,1.0,below
+6233-13,2019-08-01,2018-10-09,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6233-14,2020-05-13,2016-07-25,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6233-15,2018-01-13,2016-02-13,2018-03-13,2018-03-13,True,True,24.93634496919918,True,0.0,11.0,5.5,15.5,0.0,normal,5.2,1.5,8.5,0.0,normal,4.4,2.0,8.0,0.0,normal,0.8,0.275,0.775,1.0,above,0.6,0.165,0.465,1.0,above
+6233-16,2019-02-23,2017-09-08,2019-03-11,,True,False,18.036960985626283,True,,9.6,6.0,17.0,0.0,normal,3.3,1.5,8.5,0.0,normal,4.8,3.0,9.5,0.0,normal,1.5,0.3,0.85,1.0,above,0.1,0.18,0.51,1.0,below
+6233-17,2019-10-30,2017-10-29,2019-11-19,2019-11-19,True,True,24.673511293634498,True,0.0,15.2,5.5,15.5,0.0,normal,5.5,1.5,8.5,0.0,normal,7.9,2.0,8.0,0.0,normal,0.8,0.275,0.775,1.0,above,0.8,0.165,0.465,1.0,above
+6233-18,2011-03-02,2005-05-22,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6233-19,2013-03-06,2010-09-08,2013-03-14,,True,False,30.16016427104723,True,,10.7,5.5,15.5,0.0,normal,3.6,1.5,8.5,0.0,normal,5.7,2.0,8.0,0.0,normal,1.0,0.275,0.775,1.0,above,0.4,0.165,0.465,0.0,normal
+6233-20,2010-10-04,2010-04-30,2010-10-11,2010-10-11,True,True,5.388090349075975,True,0.0,6.6,6.0,17.5,0.0,normal,2.6,1.0,8.5,0.0,normal,3.4,4.0,13.5,1.0,below,0.5,0.3,0.875,0.0,normal,0.1,0.18,0.525,1.0,below
+6233-22,2018-12-19,2009-05-13,2019-01-17,,True,False,116.17248459958932,True,,7.4,,,,no reference range for age,3.8,1.7,7.5,0.0,normal,2.6,1.25,7.0,0.0,normal,0.6,0.028,0.825,0.0,normal,0.4,0.04,0.65,0.0,normal
+6233-23,,2008-05-04,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6233-24,,1999-01-12,2010-02-08,2010-02-08,False,False,132.89527720739218,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6233-25,,2001-05-05,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6233-26,2013-12-20,2004-06-11,2013-11-18,,False,False,113.24845995893224,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6233-27,2011-12-14,2003-12-29,2012-01-26,,True,False,96.91991786447639,True,,9.5,,,,no reference range for age,6.1,1.7,7.5,0.0,normal,2.2,1.25,7.0,0.0,normal,1.1,0.028,0.825,1.0,above,0.1,0.04,0.65,0.0,normal
+6233-30,2018-01-04,2015-01-02,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6233-31,2018-08-19,2015-02-25,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6591-1,2014-06-17,2012-11-04,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6591-2,2017-06-27,2013-04-03,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6591-3,2016-06-04,2014-10-30,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6591-4,2016-02-27,2009-06-03,2016-02-06,2016-02-06,False,False,80.13141683778234,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6591-5,2014-09-10,2012-08-12,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6591-6,2016-03-30,2006-03-10,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6591-7,2010-04-07,2008-07-08,2010-04-14,,True,False,21.190965092402465,True,,10.6,6.0,17.0,0.0,normal,5.1,1.5,8.5,0.0,normal,4.8,3.0,9.5,0.0,normal,0.51,0.3,0.85,0.0,normal,0.14,0.18,0.51,1.0,below
+6591-8,2017-06-24,2015-03-13,2017-06-23,,False,False,27.367556468172484,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6591-9,2018-04-10,2016-01-18,2018-07-31,2018-09-21,False,False,30.390143737166323,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6591-10,2018-04-03,2011-12-21,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6591-11,2016-04-20,2015-04-06,2016-04-20,,True,False,12.484599589322382,True,,14.8,6.0,17.0,0.0,normal,9.2,1.5,8.5,1.0,above,3.82,3.0,9.5,0.0,normal,1.35,0.3,0.85,1.0,above,0.39,0.18,0.51,0.0,normal
+6591-12,2017-03-24,2015-03-12,2017-03-24,,True,False,24.410677618069816,True,,13.08,5.5,15.5,0.0,normal,6.15,1.5,8.5,0.0,normal,5.89,2.0,8.0,0.0,normal,0.66,0.275,0.775,0.0,normal,0.31,0.165,0.465,0.0,normal
+6591-13,2013-02-06,2011-02-05,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6591-14,2016-09-03,2010-08-02,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6591-15,2016-03-17,2012-02-15,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6591-16,2014-01-15,2012-04-09,2014-01-16,2014-01-16,True,True,21.256673511293634,True,0.0,7.1,6.0,17.0,0.0,normal,1.6,1.5,8.5,0.0,normal,4.8,3.0,9.5,0.0,normal,0.6,0.3,0.85,0.0,normal,0.1,0.18,0.51,1.0,below
+6591-17,2017-02-23,2014-07-04,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6591-18,2014-12-16,2011-07-01,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6591-19,2014-06-07,1997-06-19,2024-08-01,2014-08-01,False,True,325.42094455852157,True,0.0,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6591-20,2015-04-28,2014-01-31,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6591-21,2013-05-02,2012-01-20,2013-04-23,2013-04-23,False,False,15.080082135523615,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6591-22,2015-08-25,2010-09-26,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6591-23,2014-01-14,2012-12-23,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6591-24,2021-09-14,2020-07-20,2021-09-14,2021-09-14,True,True,13.831622176591376,True,1.0,19.7,6.0,17.0,1.0,above,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6591-25,2021-04-13,2009-06-04,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6591-26,2023-01-28,2020-10-19,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6591-27,2023-08-30,2021-10-07,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6591-28,2024-04-10,2021-02-20,2024-04-22,2024-04-22,True,True,38.012320328542096,True,0.0,8.5,5.5,15.5,0.0,normal,3.34,1.5,8.5,0.0,normal,4.5,2.0,8.0,0.0,normal,0.553,0.275,0.775,0.0,normal,0.043,0.165,0.465,1.0,below
+6591-29,2017-01-24,2010-03-12,2024-04-22,,False,False,169.36344969199178,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6591-30,2018-12-27,2014-12-22,2019-02-04,,True,False,49.445585215605746,True,,8.04,,,,no reference range for age,2.41,1.5,8.5,0.0,normal,5.23,2.0,8.0,0.0,normal,0.25,0.275,0.775,1.0,below,0.11,0.165,0.465,1.0,below
+6591-31,2019-01-26,2017-05-24,2019-07-31,,False,False,26.217659137577,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6591-32,2018-10-01,2016-11-27,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age
+6591-33,2019-02-05,2016-09-29,,,False,False,,True,,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age,,,,,missing value or age

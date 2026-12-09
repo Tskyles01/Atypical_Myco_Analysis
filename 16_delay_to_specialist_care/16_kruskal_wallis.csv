@@ -1,0 +1,3 @@
+comparison,groups_tested,group_names,Kruskal_Wallis_H,p_value
+country,3,Belgium; Canada; United States,15.708622158712744,0.0003880753332383586
+initial_physician,5,EM/Urgent Care; ENT; General surgery; Other; Pediatrics/Family Medicine,231.86840527065488,5.228258957558845e-49

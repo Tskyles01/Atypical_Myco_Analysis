@@ -1,0 +1,5 @@
+Outcome,N,N_no,N_yes,Median_no_days,Median_yes_days,Spearman_rho,Spearman_p
+Persistent/recurrent disease,287,264,23,16.0,26.0,0.02468759092395718,0.6770642424246378
+Any documented complication,340,221,119,6.0,19.0,0.2055773774628419,0.00013478190052950478
+Any intervention instance failed,300,53,247,5.0,19.0,0.137667971065428,0.017037580713301897
+Fistula complication,340,302,38,10.0,16.0,0.06754961256132755,0.21409425915974292

@@ -1,0 +1,5 @@
+Outcome,n,rho,p_value
+Time from presentation to last known disease identification (months),267,0.17266403903336688,0.004663571075664163
+Persistent/recurrent disease at last follow-up (0/1),287,0.02468759092395718,0.6770642424246378
+Any complication recorded at follow-up (0/1),340,0.2055773774628419,0.00013478190052950478
+Any intervention instance with treatment failure (0/1),300,0.137667971065428,0.017037580713301897

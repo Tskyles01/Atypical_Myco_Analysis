@@ -1,0 +1,3 @@
+Not run: alternative_pediatric_CBC_reference_ranges.csv was not supplied.
+To run, place it next to the script with columns: variable,age_start_months,age_end_months,lower,upper.
+Units for lower and upper must be x10^9/L. Use validated site-specific intervals.

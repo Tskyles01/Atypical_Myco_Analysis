@@ -1,0 +1,3 @@
+No literature rate was supplied. Exact one-sample binomial comparison not run.
+Provide a verified pooled rate via LITERATURE_RATE, or a literature_ltfu_benchmark.csv
+with source,ltfu_n,total_n (crude aggregate only; not formal meta-analysis).

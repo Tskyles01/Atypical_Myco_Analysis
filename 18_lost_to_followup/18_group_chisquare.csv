@@ -1,0 +1,2 @@
+Grouping,Chi_square,df,p_value,Minimum_expected_cell,Cells_expected_below_5,Interpretation_warning
+country_group,4.383334478360744,2,0.11173031208942244,0.85995085995086,1,Sparse expected counts: asymptotic chi-square p may be unreliable
