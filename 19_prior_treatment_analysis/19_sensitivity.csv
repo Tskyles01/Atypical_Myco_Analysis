@@ -1,0 +1,3 @@
+Model,Outcome,Term,N,Events,Events per variable,Method,OR,CI low,CI high,p,p (penalized LR; Firth only),Dropped for missing data,Covariates dropped (no variation),Status
+Primary (05 rules; indeterminate/same-day excluded),Any complication,any_prior,265,91,18.2,Logistic,5.910664098830726,2.8361348954662686,12.318155298273595,2.1125534701567357e-06,,12,,fit
+S1: also count pre-operative antibiotics at the index excision,Any complication,any_prior,269,93,18.6,Logistic,6.552291861129387,2.9472206422713665,14.56712402785531,3.997715149645244e-06,,12,,fit

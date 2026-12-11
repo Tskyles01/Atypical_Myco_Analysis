@@ -1,0 +1,22 @@
+Exposure,Outcome,Prior biopsy (N=69),No prior biopsy (N=225),Exposed events,Exposed N,Unexposed events,Unexposed N,Fisher OR (crude),p,Test,Prior antibiotics (N=164),No prior antibiotics (N=110),Any prior treatment (N=175),No prior treatment (N=102)
+Prior biopsy/incomplete excision,Any complication,38/69 (55.1%; 95% CI 42.6-67.1),63/225 (28.0%; 95% CI 22.2-34.4),38,69,63,225,3.152073732718894,7.315181171570125e-05,Fisher's exact,,,,
+Prior biopsy/incomplete excision,"Non-medication complication (fistula, scar, CN VII, Frey)",36/69 (52.2%; 95% CI 39.8-64.4),60/225 (26.7%; 95% CI 21.0-33.0),36,69,60,225,3.0,0.0001236389499788747,Fisher's exact,,,,
+Prior biopsy/incomplete excision,Medication side effects,4/69 (5.8%; 95% CI 1.6-14.2),4/225 (1.8%; 95% CI 0.5-4.5),4,69,4,225,3.4,0.09080813864756933,Fisher's exact,,,,
+Prior biopsy/incomplete excision,Fistula,13/69 (18.8%; 95% CI 10.4-30.1),20/225 (8.9%; 95% CI 5.5-13.4),13,69,20,225,2.3794642857142856,0.02905501733872691,Fisher's exact,,,,
+Prior biopsy/incomplete excision,Unsatisfactory scarring,8/69 (11.6%; 95% CI 5.1-21.6),5/225 (2.2%; 95% CI 0.7-5.1),8,69,5,225,5.770491803278689,0.002991269908287095,Fisher's exact,,,,
+Prior biopsy/incomplete excision,Facial nerve weakness,18/69 (26.1%; 95% CI 16.3-38.1),35/225 (15.6%; 95% CI 11.1-21.0),18,69,35,225,1.915966386554622,0.050981708751147874,Fisher's exact,,,,
+Prior biopsy/incomplete excision,Frey's syndrome,4/69 (5.8%; 95% CI 1.6-14.2),3/225 (1.3%; 95% CI 0.3-3.8),4,69,3,225,4.553846153846154,0.0550749194355457,Fisher's exact,,,,
+Prior antibiotics,Any complication,,,74,164,15,110,5.207407407407407,2.3060340124676925e-08,Fisher's exact,74/164 (45.1%; 95% CI 37.4-53.1),15/110 (13.6%; 95% CI 7.8-21.5),,
+Prior antibiotics,"Non-medication complication (fistula, scar, CN VII, Frey)",,,69,164,15,110,4.6,3.0827750746592806e-07,Fisher's exact,69/164 (42.1%; 95% CI 34.4-50.0),15/110 (13.6%; 95% CI 7.8-21.5),,
+Prior antibiotics,Medication side effects,,,9,164,0,110,inf,0.012424660968781616,Fisher's exact,9/164 (5.5%; 95% CI 2.5-10.2),0/110 (0.0%; 95% CI 0.0-3.3),,
+Prior antibiotics,Fistula,,,19,164,3,110,4.673563218390805,0.011001392881553652,Fisher's exact,19/164 (11.6%; 95% CI 7.1-17.5),3/110 (2.7%; 95% CI 0.6-7.8),,
+Prior antibiotics,Unsatisfactory scarring,,,11,164,2,110,3.8823529411764706,0.08215608885071958,Fisher's exact,11/164 (6.7%; 95% CI 3.4-11.7),2/110 (1.8%; 95% CI 0.2-6.4),,
+Prior antibiotics,Facial nerve weakness,,,43,164,9,110,3.988062442607897,0.00014136712852087067,Fisher's exact,43/164 (26.2%; 95% CI 19.7-33.6),9/110 (8.2%; 95% CI 3.8-15.0),,
+Prior antibiotics,Frey's syndrome,,,5,164,2,110,1.6981132075471699,0.7055706616516628,Fisher's exact,5/164 (3.0%; 95% CI 1.0-7.0),2/110 (1.8%; 95% CI 0.2-6.4),,
+Any prior treatment,Any complication,,,81,175,10,102,7.927659574468085,7.829454105057595e-11,Fisher's exact,,,81/175 (46.3%; 95% CI 38.7-54.0),10/102 (9.8%; 95% CI 4.8-17.3)
+Any prior treatment,"Non-medication complication (fistula, scar, CN VII, Frey)",,,76,175,10,102,7.062626262626263,1.421423334557318e-09,Fisher's exact,,,76/175 (43.4%; 95% CI 36.0-51.1),10/102 (9.8%; 95% CI 4.8-17.3)
+Any prior treatment,Medication side effects,,,9,175,0,102,inf,0.028703661177001967,Fisher's exact,,,9/175 (5.1%; 95% CI 2.4-9.5),0/102 (0.0%; 95% CI 0.0-3.6)
+Any prior treatment,Fistula,,,21,175,3,102,4.5,0.01318509359993299,Fisher's exact,,,21/175 (12.0%; 95% CI 7.6-17.8),3/102 (2.9%; 95% CI 0.6-8.4)
+Any prior treatment,Unsatisfactory scarring,,,12,175,1,102,7.435582822085889,0.03552409436850829,Fisher's exact,,,12/175 (6.9%; 95% CI 3.6-11.7),1/102 (1.0%; 95% CI 0.0-5.3)
+Any prior treatment,Facial nerve weakness,,,46,175,6,102,5.705426356589148,1.1993994045833731e-05,Fisher's exact,,,46/175 (26.3%; 95% CI 19.9-33.5),6/102 (5.9%; 95% CI 2.2-12.4)
+Any prior treatment,Frey's syndrome,,,7,175,0,102,inf,0.04944708272945986,Fisher's exact,,,7/175 (4.0%; 95% CI 1.6-8.1),0/102 (0.0%; 95% CI 0.0-3.6)

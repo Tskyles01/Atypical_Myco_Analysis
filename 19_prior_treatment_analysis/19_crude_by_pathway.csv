@@ -1,0 +1,8 @@
+Outcome,Primary excision (N=102),Prior biopsy/incomplete excision only (N=7),Prior antibiotics only (N=105),Prior biopsy + antibiotics (N=58),p (4 pathways),Test
+Any complication,10/102 (9.8%; 95% CI 4.8-17.3),5/7 (71.4%; 95% CI 29.0-96.3),42/105 (40.0%; 95% CI 30.6-50.0),31/58 (53.4%; 95% CI 39.9-66.7),2.2541684080014514e-09,Chi-square (sparse expected counts; interpret cautiously)
+"Non-medication complication (fistula, scar, CN VII, Frey)",10/102 (9.8%; 95% CI 4.8-17.3),5/7 (71.4%; 95% CI 29.0-96.3),39/105 (37.1%; 95% CI 27.9-47.1),29/58 (50.0%; 95% CI 36.6-63.4),1.9876534336554738e-08,Chi-square (sparse expected counts; interpret cautiously)
+Medication side effects,0/102 (0.0%; 95% CI 0.0-3.6),0/7 (0.0%; 95% CI 0.0-41.0),4/105 (3.8%; 95% CI 1.0-9.5),4/58 (6.9%; 95% CI 1.9-16.7),0.0799870701520848,Chi-square (sparse expected counts; interpret cautiously)
+Fistula,3/102 (2.9%; 95% CI 0.6-8.4),0/7 (0.0%; 95% CI 0.0-41.0),7/105 (6.7%; 95% CI 2.7-13.3),11/58 (19.0%; 95% CI 9.9-31.4),0.002507744866131583,Chi-square (sparse expected counts; interpret cautiously)
+Unsatisfactory scarring,1/102 (1.0%; 95% CI 0.0-5.3),1/7 (14.3%; 95% CI 0.4-57.9),4/105 (3.8%; 95% CI 1.0-9.5),7/58 (12.1%; 95% CI 5.0-23.3),0.008829948765277089,Chi-square (sparse expected counts; interpret cautiously)
+Facial nerve weakness,6/102 (5.9%; 95% CI 2.2-12.4),3/7 (42.9%; 95% CI 9.9-81.6),28/105 (26.7%; 95% CI 18.5-36.2),15/58 (25.9%; 95% CI 15.3-39.0),0.00019750574143272186,Chi-square
+Frey's syndrome,0/102 (0.0%; 95% CI 0.0-3.6),2/7 (28.6%; 95% CI 3.7-71.0),3/105 (2.9%; 95% CI 0.6-8.1),2/58 (3.4%; 95% CI 0.4-11.9),7.265845188769758e-05,Chi-square (sparse expected counts; interpret cautiously)
