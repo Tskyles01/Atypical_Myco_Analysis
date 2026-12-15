@@ -2,15 +2,14 @@ Records (non-repeating rows): 446
 Excluded 'None of the above' only: 4
 
 === COHORT ===
-                                                     Step   n
-                                        Eligible patients 442
-                   Had >=1 complete excision (int_type=4) 344
-                    ...and followup = 1 (analysis cohort) 298
-         Excluded: txfail missing on excision instance(s)  73
-  Excluded: txfail present but persistent_disease missing   0
-                         Analyzable for success (primary) 225
+                                                    Step   n
+                                       Eligible patients 442
+                  Had >=1 complete excision (int_type=4) 344
+                   ...and followup = 1 (analysis cohort) 298
+        Excluded: txfail missing on excision instance(s)  73
+ Excluded: txfail present but persistent_disease missing   0
+                        Analyzable for success (primary) 225
 Patients with >1 complete-excision instance: 21
-Note: patients with txfail=1 are counted as failures even if persistent_disease is blank.
 
 === TREATMENT SUCCESS AFTER COMPLETE EXCISION (exact Clopper-Pearson 95% CI) ===
                                Definition  Success n  N analyzable  % success  95% CI low  95% CI high                     n (%; 95% CI)  Not analyzable
@@ -23,17 +22,15 @@ Reasons for non-success (primary):
 persistent_disease = 1 only  9
                        Both  7
 
-=== DURATION OF DISEASE (time_res: presentation -> last known disease identification, months) ===
+=== DURATION OF DISEASE (time_res, months) ===
                                   Group                                             Summary
            Analysis cohort (followup=1) n=229, median 3.0 mo (IQR 1.8-6.2), range 0.2-111.0
                  Analyzable for success n=214, median 3.0 mo (IQR 1.8-6.9), range 0.2-111.0
                                 Success  n=184, median 2.8 mo (IQR 1.7-5.0), range 0.2-59.0
                             Not success n=30, median 9.8 mo (IQR 4.9-19.5), range 0.6-111.0
 Success vs not success (Mann-Whitney U)                                            p=0.0000
-time_res blank in analysis cohort: 69 of 298
 
 === COMPLICATIONS IN COMPLETE-EXCISION COHORT (followup=1) ===
-Note: comp___* recorded at last follow-up, any time during treatment; not attributable to the excision itself.
            Complication   n   N    %  95% CI low  95% CI high                     n (%; 95% CI)
 Medication side effects   9 298  3.0         1.4          5.7      9/298 (3.0%; 95% CI 1.4-5.7)
                 Fistula  34 298 11.4         8.0         15.6   34/298 (11.4%; 95% CI 8.0-15.6)
@@ -64,9 +61,6 @@ Any complete excision 229          3.000 1.8  6.17     0.17    111.0 n=229, medi
 
 Mann-Whitney U statistic: 6257.0
 Mann-Whitney p-value: 0.07356059668199827
-Note: time_res represents months from presentation to last known disease identification, not time from surgery to confirmed healing.
-
-Figure 3B saved successfully.
 
 === COMPLETE EXCISION ONLY VS ADDITIONAL TREATMENT ===
                       Treatment group  Success n   N  Success (%)  95% CI low  95% CI high                     n (%; 95% CI)
@@ -75,3 +69,84 @@ Complete excision + another treatment        168 206    81.553398   75.571427   
 
 Fisher's exact p-value: 0.5386056310787775
 Odds ratio: 1.9226190476190477
+
+=== DISEASE SEVERITY vs SUCCESS AND COMPLICATIONS ===
+lesion_dim1 available (US on/before first excision): 167 of 298
+Nodal-location count available (>=1 level on PE): 236 of 298
+Skin/fistula sources: symptoms___4/6, lymph_appear___6/7/8 (PE), im_us___5, im_ct___5, exc_skin=1 (excision).
+'Not documented' = none of these checked; unchecked boxes are not confirmed negatives.
+sx_fistula           26
+sx_skin              57
+lymph_appear___6    133
+lymph_appear___7     67
+lymph_appear___8    100
+im_us___5            25
+im_ct___5            46
+exc_skin            136
+
+Rates by severity group:
+                       Measure                 Group         Outcome                     n (%; 95% CI)            p       Test
+ Largest lesion dimension (US)                 <2 cm success_primary   23/28 (82.1%; 95% CI 63.1-93.9) 9.900468e-01 Chi-square
+ Largest lesion dimension (US)               2-<3 cm success_primary   61/74 (82.4%; 95% CI 71.8-90.3) 9.900468e-01 Chi-square
+ Largest lesion dimension (US)                >=3 cm success_primary   35/43 (81.4%; 95% CI 66.6-91.6) 9.900468e-01 Chi-square
+ Largest lesion dimension (US)                 <2 cm        any_comp   11/34 (32.4%; 95% CI 17.4-50.5) 7.950102e-01 Chi-square
+ Largest lesion dimension (US)               2-<3 cm        any_comp   32/82 (39.0%; 95% CI 28.4-50.4) 7.950102e-01 Chi-square
+ Largest lesion dimension (US)                >=3 cm        any_comp   19/51 (37.3%; 95% CI 24.1-51.9) 7.950102e-01 Chi-square
+ Largest lesion dimension (US)                 <2 cm        comp___1      0/34 (0.0%; 95% CI 0.0-10.3) 3.265251e-01 Chi-square
+ Largest lesion dimension (US)               2-<3 cm        comp___1      5/82 (6.1%; 95% CI 2.0-13.7) 3.265251e-01 Chi-square
+ Largest lesion dimension (US)                >=3 cm        comp___1      2/51 (3.9%; 95% CI 0.5-13.5) 3.265251e-01 Chi-square
+ Largest lesion dimension (US)                 <2 cm        comp___2     5/34 (14.7%; 95% CI 5.0-31.1) 8.377664e-01 Chi-square
+ Largest lesion dimension (US)               2-<3 cm        comp___2    10/82 (12.2%; 95% CI 6.0-21.3) 8.377664e-01 Chi-square
+ Largest lesion dimension (US)                >=3 cm        comp___2     8/51 (15.7%; 95% CI 7.0-28.6) 8.377664e-01 Chi-square
+ Largest lesion dimension (US)                 <2 cm        comp___3      0/34 (0.0%; 95% CI 0.0-10.3) 2.075776e-01 Chi-square
+ Largest lesion dimension (US)               2-<3 cm        comp___3      5/82 (6.1%; 95% CI 2.0-13.7) 2.075776e-01 Chi-square
+ Largest lesion dimension (US)                >=3 cm        comp___3      1/51 (2.0%; 95% CI 0.0-10.4) 2.075776e-01 Chi-square
+ Largest lesion dimension (US)                 <2 cm        comp___4     6/34 (17.6%; 95% CI 6.8-34.5) 7.836251e-01 Chi-square
+ Largest lesion dimension (US)               2-<3 cm        comp___4   18/82 (22.0%; 95% CI 13.6-32.5) 7.836251e-01 Chi-square
+ Largest lesion dimension (US)                >=3 cm        comp___4     9/51 (17.6%; 95% CI 8.4-30.9) 7.836251e-01 Chi-square
+ Largest lesion dimension (US)                 <2 cm        comp___5      1/34 (2.9%; 95% CI 0.1-15.3) 8.125822e-01 Chi-square
+ Largest lesion dimension (US)               2-<3 cm        comp___5       1/82 (1.2%; 95% CI 0.0-6.6) 8.125822e-01 Chi-square
+ Largest lesion dimension (US)                >=3 cm        comp___5      1/51 (2.0%; 95% CI 0.0-10.4) 8.125822e-01 Chi-square
+Number of nodal locations (PE)                     1 success_primary  94/107 (87.9%; 95% CI 80.1-93.4) 7.783338e-02 Chi-square
+Number of nodal locations (PE)                     2 success_primary   55/72 (76.4%; 95% CI 64.9-85.6) 7.783338e-02 Chi-square
+Number of nodal locations (PE)                   >=3 success_primary   31/41 (75.6%; 95% CI 59.7-87.6) 7.783338e-02 Chi-square
+Number of nodal locations (PE)                     1        any_comp  49/116 (42.2%; 95% CI 33.1-51.8) 7.735557e-01 Chi-square
+Number of nodal locations (PE)                     2        any_comp   32/78 (41.0%; 95% CI 30.0-52.7) 7.735557e-01 Chi-square
+Number of nodal locations (PE)                   >=3        any_comp   20/42 (47.6%; 95% CI 32.0-63.6) 7.735557e-01 Chi-square
+Number of nodal locations (PE)                     1        comp___1      3/116 (2.6%; 95% CI 0.5-7.4) 6.228610e-01 Chi-square
+Number of nodal locations (PE)                     2        comp___1      4/78 (5.1%; 95% CI 1.4-12.6) 6.228610e-01 Chi-square
+Number of nodal locations (PE)                   >=3        comp___1      2/42 (4.8%; 95% CI 0.6-16.2) 6.228610e-01 Chi-square
+Number of nodal locations (PE)                     1        comp___2   13/116 (11.2%; 95% CI 6.1-18.4) 1.222905e-01 Chi-square
+Number of nodal locations (PE)                     2        comp___2   16/78 (20.5%; 95% CI 12.2-31.2) 1.222905e-01 Chi-square
+Number of nodal locations (PE)                   >=3        comp___2      4/42 (9.5%; 95% CI 2.7-22.6) 1.222905e-01 Chi-square
+Number of nodal locations (PE)                     1        comp___3     8/116 (6.9%; 95% CI 3.0-13.1) 6.413152e-01 Chi-square
+Number of nodal locations (PE)                     2        comp___3      3/78 (3.8%; 95% CI 0.8-10.8) 6.413152e-01 Chi-square
+Number of nodal locations (PE)                   >=3        comp___3      2/42 (4.8%; 95% CI 0.6-16.2) 6.413152e-01 Chi-square
+Number of nodal locations (PE)                     1        comp___4  27/116 (23.3%; 95% CI 15.9-32.0) 1.932953e-01 Chi-square
+Number of nodal locations (PE)                     2        comp___4    13/78 (16.7%; 95% CI 9.2-26.8) 1.932953e-01 Chi-square
+Number of nodal locations (PE)                   >=3        comp___4   13/42 (31.0%; 95% CI 17.6-47.1) 1.932953e-01 Chi-square
+Number of nodal locations (PE)                     1        comp___5      1/116 (0.9%; 95% CI 0.0-4.7) 1.739215e-02 Chi-square
+Number of nodal locations (PE)                     2        comp___5       2/78 (2.6%; 95% CI 0.3-9.0) 1.739215e-02 Chi-square
+Number of nodal locations (PE)                   >=3        comp___5      4/42 (9.5%; 95% CI 2.7-22.6) 1.739215e-02 Chi-square
+   Skin or fistula involvement        Not documented success_primary   33/40 (82.5%; 95% CI 67.2-92.7) 1.000000e+00     Fisher
+   Skin or fistula involvement Skin/fistula involved success_primary 152/185 (82.2%; 95% CI 75.9-87.4) 1.000000e+00     Fisher
+   Skin or fistula involvement        Not documented        any_comp      6/99 (6.1%; 95% CI 2.3-12.7) 8.347952e-15     Fisher
+   Skin or fistula involvement Skin/fistula involved        any_comp  96/199 (48.2%; 95% CI 41.1-55.4) 8.347952e-15     Fisher
+   Skin or fistula involvement        Not documented        comp___1       1/99 (1.0%; 95% CI 0.0-5.5) 2.803023e-01     Fisher
+   Skin or fistula involvement Skin/fistula involved        comp___1      8/199 (4.0%; 95% CI 1.8-7.8) 2.803023e-01     Fisher
+   Skin or fistula involvement        Not documented        comp___2       0/99 (0.0%; 95% CI 0.0-3.7) 7.572035e-07     Fisher
+   Skin or fistula involvement Skin/fistula involved        comp___2  34/199 (17.1%; 95% CI 12.1-23.0) 7.572035e-07     Fisher
+   Skin or fistula involvement        Not documented        comp___3       0/99 (0.0%; 95% CI 0.0-3.7) 5.856851e-03     Fisher
+   Skin or fistula involvement Skin/fistula involved        comp___3    13/199 (6.5%; 95% CI 3.5-10.9) 5.856851e-03     Fisher
+   Skin or fistula involvement        Not documented        comp___4      5/99 (5.1%; 95% CI 1.7-11.4) 2.023397e-05     Fisher
+   Skin or fistula involvement Skin/fistula involved        comp___4  48/199 (24.1%; 95% CI 18.4-30.7) 2.023397e-05     Fisher
+   Skin or fistula involvement        Not documented        comp___5       0/99 (0.0%; 95% CI 0.0-3.7) 9.984116e-02     Fisher
+   Skin or fistula involvement Skin/fistula involved        comp___5      7/199 (3.5%; 95% CI 1.4-7.1) 9.984116e-02     Fisher
+
+Continuous severity measures:
+                  Measure         Outcome                                                          Group 1                                                         Group 0  p (Mann-Whitney)
+         lesion_dim1 (cm) success_primary          Success: n=119, median 2.5 (IQR 2.0-3.1), range 1.0-9.0      Not success: n=26, median 2.5 (IQR 2.1-3.0), range 0.2-5.1          0.832489
+         lesion_dim1 (cm)        any_comp  Any complication: n=62, median 2.5 (IQR 2.1-3.0), range 0.2-5.0 No complication: n=105, median 2.5 (IQR 2.0-3.1), range 1.2-9.0          0.981484
+Number of nodal locations success_primary          Success: n=180, median 1.0 (IQR 1.0-2.0), range 1.0-6.0      Not success: n=40, median 2.0 (IQR 1.0-2.2), range 1.0-5.0          0.024942
+Number of nodal locations        any_comp Any complication: n=101, median 2.0 (IQR 1.0-2.0), range 1.0-6.0 No complication: n=135, median 2.0 (IQR 1.0-2.0), range 1.0-5.0          0.649517
+Note: complications are recorded at last follow-up and are not attributable to the excision specifically.
