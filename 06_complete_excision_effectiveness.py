@@ -2,27 +2,29 @@
 Stats plan #4 - How effective is complete resection?
 Pediatric cervicofacial NTM (REDCap raw export)
 
-Run: python 06_complete_excision_effectiveness.py
+Run: py 06_complete_excision_effectiveness.py   (Mac: python3 ...)
 Outputs -> folder "06_complete_excision_effectiveness" next to this script.
 
 Definitions
- Cohort : >=1 interventions instance with int_type = 4 AND followup = 1
- Success : txfail = 0 on all complete-excision instance(s) AND persistent_disease = 0
+ Cohort     : >=1 interventions instance with int_type = 4 AND followup = 1
+ Success    : txfail = 0 on all complete-excision instance(s) AND persistent_disease = 0
  Sensitivity: FIRST complete-excision instance only
- time_res : months from presentation to last known disease identification
- comp___* : recorded at last follow-up; not attributable to the excision specifically
+ time_res   : months from presentation to last known disease identification
+ comp___*   : recorded at last follow-up; not attributable to the excision specifically
 
-NEW (figs 6-9) - severity measures
- lesion_dim1   : max US lesion_dim1 (im_type=1) with im_dt on/before first complete excision
- n_locations   : distinct lymph___* levels checked across all Physical Exam instances (pre-surgery by form design)
- skin/fistula  : any of symptoms___4, symptoms___6, lymph_appear___6/7/8, im_us___5, im_ct___5, exc_skin=1
+Severity measures (figs 6-9)
+ lesion_dim1  : max US lesion_dim1 (im_type=1) with im_dt on/before first complete excision
+ n_locations  : distinct lymph___* levels checked across all Physical Exam instances
+ skin/fistula : symptoms___4 or symptoms___6 (medical history, original presentation)
+                OR lymph_appear___6/7/8 (erythematous / fistula / violaceous) on ANY physical exam.
+                Same definition as 19_complications_prior_treatment.py. Imaging and exc_skin NOT used.
 """
 import os
 import numpy as np, pandas as pd
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from scipy.stats import beta, fisher_exact, mannwhitneyu
+from scipy.stats import beta, fisher_exact, mannwhitneyu, chi2_contingency
 
 # ===================== SETTINGS =====================
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -30,6 +32,8 @@ DATA = os.path.join(HERE, "IncidenceGeographicD_DATA_2026-12-06_1834.csv")
 EXCLUDE_NONE_OF_ABOVE = True
 OUTDIR = os.path.join(HERE, "06_complete_excision_effectiveness")
 os.makedirs(OUTDIR, exist_ok=True)
+SKIN_FISTULA_PE = ["lymph_appear___6", "lymph_appear___7", "lymph_appear___8"]
+SKIN_FISTULA_HX = ["symptoms___4", "symptoms___6"]
 # ====================================================
 
 COMP = {"comp___1": "Medication side effects", "comp___2": "Fistula",
@@ -66,7 +70,7 @@ base = d[d["redcap_repeat_instrument"].isna()].drop_duplicates("record_id").copy
 p(f"Records (non-repeating rows): {len(base)}")
 if EXCLUDE_NONE_OF_ABOVE:
     inc = [c for c in base if c.startswith("inclusion_criteria___") and c != "inclusion_criteria___10"]
-    only_none = num(base["inclusion_criteria___10"]).eq(1) & base[inc].apply(num).fillna(0).sum(1).eq(0)
+    only_none = num(base["inclusion_criteria___10"]).eq(1) & base[inc].apply(num).fillna(0).sum(axis=1).eq(0)
     p(f"Excluded 'None of the above' only: {int(only_none.sum())}")
     base = base[~only_none]
 
@@ -98,7 +102,7 @@ cohort["persistent_disease"] = num(cohort["persistent_disease"])
 cohort["time_res"] = num(cohort["time_res"])
 for v in list(COMP)[:-1]:
     cohort[v] = num(cohort[v])
-cohort["any_comp"] = (cohort[list(COMP)[:-1]].fillna(0).sum(1) > 0).astype(int)
+cohort["any_comp"] = (cohort[list(COMP)[:-1]].fillna(0).sum(axis=1) > 0).astype(int)
 
 def success_col(txcol):
     tx, pdz = cohort[txcol], cohort["persistent_disease"]
@@ -325,15 +329,12 @@ save(fig, "fig5_excision_only_vs_additional_treatment.png")
 
 # ============================================================
 # SEVERITY ANALYSIS: SUCCESS + COMPLICATIONS vs DISEASE SEVERITY
-# (complete-excision cohort, followup = 1)
 # ============================================================
 p("\n=== DISEASE SEVERITY vs SUCCESS AND COMPLICATIONS ===")
-from scipy.stats import chi2_contingency
-
 sev = cohort[["record_id", "first_excision_date", "success_primary", "any_comp"]
              + [c for c in COMP if c != "any_comp"]].copy()
 
-# --- 1) lesion_dim1: largest US dimension on/before first complete excision ---
+# --- 1) lesion_dim1 ---
 im = d[d["redcap_repeat_instrument"].eq("imaging")].copy()
 im["im_type"] = num(im["im_type"]); im["lesion_dim1"] = num(im["lesion_dim1"])
 im["im_dt_parsed"] = pd.to_datetime(im["im_dt"], errors="coerce")
@@ -346,32 +347,28 @@ sev["lesion_cat"] = pd.cut(sev["lesion_dim1_max"], [0, 2, 3, np.inf], right=Fals
                            labels=["<2 cm", "2-<3 cm", ">=3 cm"])
 p(f"lesion_dim1 available (US on/before first excision): {sev['lesion_dim1_max'].notna().sum()} of {len(sev)}")
 
-# --- 2) number of nodal locations: union of lymph___* across pre-op PE instances ---
+# --- 2) number of nodal locations ---
 pe = d[d["redcap_repeat_instrument"].eq("physical_exam")].copy()
 lcols = [c for c in pe if c.startswith("lymph___")]
 pe[lcols] = pe[lcols].apply(num).fillna(0)
-pe_ids = set(pe["record_id"])
-n_loc = pe.groupby("record_id")[lcols].max().sum(1)
+n_loc = pe.groupby("record_id")[lcols].max().sum(axis=1)
 sev["n_locations"] = sev["record_id"].map(n_loc)
-sev.loc[sev["n_locations"].eq(0), "n_locations"] = np.nan   # PE present but no level checked -> unknown
+sev.loc[sev["n_locations"].eq(0), "n_locations"] = np.nan
 sev["loc_cat"] = pd.cut(sev["n_locations"], [0, 1, 2, np.inf], labels=["1", "2", ">=3"])
 p(f"Nodal-location count available (>=1 level on PE): {sev['n_locations'].notna().sum()} of {len(sev)}")
 
-# --- 3) skin or fistula involvement (any source) ---
+# --- 3) skin or fistula involvement (medical history + physical exam only) ---
 bpe = base.set_index("record_id")
 src = pd.DataFrame(index=sev["record_id"])
-src["sx_fistula"] = num(bpe["symptoms___4"]).reindex(src.index).eq(1)
-src["sx_skin"]    = num(bpe["symptoms___6"]).reindex(src.index).eq(1)
-for c in ["lymph_appear___6", "lymph_appear___7", "lymph_appear___8"]:
+for c in SKIN_FISTULA_HX:
+    src[c] = num(bpe[c]).reindex(src.index).eq(1)
+for c in SKIN_FISTULA_PE:
     src[c] = src.index.map(pe.assign(v=num(pe[c]).eq(1)).groupby("record_id")["v"].any()).fillna(False).astype(bool)
-for c in ["im_us___5", "im_ct___5"]:
-    src[c] = src.index.map(im.assign(v=num(im[c]).eq(1)).groupby("record_id")["v"].any()).fillna(False).astype(bool)
-exc["exc_skin_n"] = num(exc["exc_skin"])
-src["exc_skin"] = src.index.map(exc.groupby("record_id")["exc_skin_n"].apply(lambda s: s.eq(1).any())).fillna(False).astype(bool)
 sev["skin_fistula"] = np.where(src.any(axis=1).values, "Skin/fistula involved", "Not documented")
-p("Skin/fistula sources: symptoms___4/6, lymph_appear___6/7/8 (PE), im_us___5, im_ct___5, exc_skin=1 (excision).")
-p("'Not documented' = none of these checked; unchecked boxes are not confirmed negatives.")
+p("Skin/fistula = symptoms___4/6 (original presentation) OR lymph_appear___6/7/8 (any physical exam).")
+p("Imaging and exc_skin are NOT used. 'Not documented' = none checked (not a confirmed negative).")
 p(src.sum().to_string())
+p(f"Skin/fistula involved: {int(src.any(axis=1).sum())} of {len(src)}")
 
 # --- helpers ---
 def rate_table(groupcol, order, outcome, label):
@@ -398,9 +395,10 @@ def continuous_table(col, label):
         a, b0 = s.loc[s[out].eq(1), col], s.loc[s[out].eq(0), col]
         pv = mannwhitneyu(a, b0).pvalue if len(a) and len(b0) else np.nan
         rows.append({"Measure": label, "Outcome": out,
-                     "Group 1": f"{lab1}: {med_iqr(a).replace(' mo','')}", "Group 0": f"{lab0}: {med_iqr(b0).replace(' mo','')}",
+                     "Group 1": f"{lab1}: {med_iqr(a).replace(' mo','')}",
+                     "Group 0": f"{lab0}: {med_iqr(b0).replace(' mo','')}",
                      "p (Mann-Whitney)": pv})
-    return pd.DataFrame(rows)[["Measure", "Outcome", "Group 1", "Group 0", "p (Mann-Whitney)"]]
+    return pd.DataFrame(rows)
 
 measures = [("lesion_cat", ["<2 cm", "2-<3 cm", ">=3 cm"], "Largest lesion dimension (US)"),
             ("loc_cat", ["1", "2", ">=3"], "Number of nodal locations (PE)"),
@@ -416,10 +414,9 @@ sev_cont = pd.concat([continuous_table("lesion_dim1_max", "lesion_dim1 (cm)"),
 p("\nContinuous severity measures:"); p(sev_cont.to_string(index=False))
 p("Note: complications are recorded at last follow-up and are not attributable to the excision specifically.")
 
-# --- charts ---
 def plabel(pv): return "p not testable" if pd.isna(pv) else ("p < 0.001" if pv < 0.001 else f"p = {pv:.3f}")
 
-# Fig 6: grouped panel - success and any complication by each severity measure
+# Fig 6
 fig, axes = plt.subplots(1, 3, figsize=(15, 4.8), sharey=True)
 for ax, (col, order, lbl) in zip(axes, measures):
     xs = np.arange(len(order)); w = 0.38
@@ -437,7 +434,7 @@ axes[0].set_ylabel("Patients (%), exact 95% CI")
 fig.suptitle("Treatment success and complications by disease severity (complete excision, follow-up = 1)")
 save(fig, "fig6_severity_success_complications.png")
 
-# Fig 7: lesion_dim1 distribution by success and by any complication
+# Fig 7
 fig, axes = plt.subplots(1, 2, figsize=(10, 4.5))
 for ax, (out, l1, l0) in zip(axes, [("success_primary", "Success", "Not success"),
                                     ("any_comp", "Any complication", "No complication")]):
@@ -454,19 +451,19 @@ axes[0].set_ylabel("Largest US lesion dimension (cm)")
 fig.suptitle("Pre-excision lesion size by outcome")
 save(fig, "fig7_lesion_size_by_outcome.png")
 
-# Fig 8: number of nodal locations by outcome (stacked % bars)
+# Fig 8
 fig, axes = plt.subplots(1, 2, figsize=(10, 4.5))
 for ax, (out, l1, l0) in zip(axes, [("success_primary", "Success", "Not success"),
                                     ("any_comp", "Any complication", "No complication")]):
     s = sev[sev["loc_cat"].notna() & sev[out].notna()]
     ctab = pd.crosstab(s[out].map({1: l1, 0: l0}), s["loc_cat"].astype(str)).reindex(index=[l1, l0], columns=["1", "2", ">=3"]).fillna(0)
-    pct = ctab.div(ctab.sum(1), axis=0) * 100; left = np.zeros(len(pct))
+    pct = ctab.div(ctab.sum(axis=1), axis=0) * 100; left = np.zeros(len(pct))
     for c, colr in zip(pct.columns, ["#A1C9F4", "#4C72B0", "#1F3B6E"]):
         ax.barh(pct.index, pct[c], left=left, color=colr, label=f"{c} location(s)")
         for i, (v, n) in enumerate(zip(pct[c], ctab[c])):
             if v > 6: ax.text(left[i] + v/2, i, int(n), ha="center", va="center", color="white", fontsize=8)
         left += pct[c].to_numpy()
-    s2 = s.dropna(subset=["n_locations"]); a, b0 = s2.loc[s2[out].eq(1), "n_locations"], s2.loc[s2[out].eq(0), "n_locations"]
+    a, b0 = s.loc[s[out].eq(1), "n_locations"], s.loc[s[out].eq(0), "n_locations"]
     pv = mannwhitneyu(a, b0).pvalue if len(a) and len(b0) else np.nan
     ax.set_yticks(range(2), [f"{i}\n(n={int(ctab.loc[i].sum())})" for i in ctab.index])
     ax.set_xlabel("% of patients"); ax.set_title(f"Mann-Whitney (count) {plabel(pv)}", fontsize=10)
@@ -474,7 +471,7 @@ axes[1].legend(fontsize=8, frameon=False, bbox_to_anchor=(1, 1))
 fig.suptitle("Number of involved nodal locations by outcome")
 save(fig, "fig8_nodal_locations_by_outcome.png")
 
-# Fig 9: individual complications by skin/fistula involvement
+# Fig 9
 order = ["Not documented", "Skin/fistula involved"]
 t = sev_rates[sev_rates["Measure"].eq("Skin or fistula involvement") & ~sev_rates["Outcome"].eq("success_primary")]
 fig, ax = plt.subplots(figsize=(9, 4.8)); outs = list(COMP); ys = np.arange(len(outs)); h = .38
@@ -488,7 +485,7 @@ for i, o in enumerate(outs):
 ax.set_yticks(ys, [COMP[o] for o in outs]); ax.invert_yaxis(); ax.set_xlim(0, 115)
 ax.set_xlabel("Patients with complication (%), exact 95% CI (Fisher p at right)")
 ax.legend(frameon=False, fontsize=8, loc="center right", bbox_to_anchor=(0.88, 0.5))
-ax.set_title("Complications by skin or fistula involvement")
+ax.set_title("Complications by skin or fistula involvement\n(presentation symptoms or physical exam)")
 save(fig, "fig9_complications_by_skin_fistula.png")
 
 sev_patients = sev.join(src.reset_index(drop=True).set_index(sev.index))
@@ -501,11 +498,9 @@ patient_list = cohort[["record_id", "n_excision_instances", "first_excision_date
                        "time_res"] + list(COMP)]
 
 with pd.ExcelWriter(os.path.join(OUTDIR, "excision_effectiveness_results.xlsx")) as w:
-    # NEW: severity analyses
     sev_rates.to_excel(w, sheet_name="Severity rates", index=False)
     sev_cont.to_excel(w, sheet_name="Severity continuous", index=False)
     sev_patients.to_excel(w, sheet_name="Severity patients", index=False)
-    # Previous analyses
     comparison_results.to_excel(w, sheet_name="Excision vs additional", index=False)
     comparison[["record_id", "treatment_group", "total_interventions", "has_other_treatment",
                 "txfail_all_excisions", "persistent_disease", "success_primary"]].to_excel(

@@ -4,45 +4,52 @@ Question: Complications were more frequent after prior biopsy or antibiotics, wh
 procedure, more advanced disease, or both. Do adjusted analyses show that earlier definitive excision
 (i.e., excision without prior biopsy/antibiotics, or with less delay) reduces complications?
 
-ADJUSTMENT SET (pre-specified):  parotid involvement, symptom duration, age, skin involvement, sex
-  - parotid_first_exam          lymph___6 on the earliest physical exam (by pe_dt, then instance)
-  - symptom_months              priorsymp (months of symptoms before original presentation, 0-24)
-  - age_years                   `age` (REDCap auto-calc at original presentation), whole years
-  - skin_fistula_presentation   1 if symptoms___4 (fistula) or symptoms___6 (skin color change) at ORIGINAL
-                                presentation; taken from the medical-history form, NOT the exam form, so it
-                                cannot be an effect of a prior biopsy
-  - male                        sex coded M/F in the codebook (1/0, Male/Female also accepted)
+ADJUSTMENT SET: parotid involvement, symptom duration, age, skin/fistula involvement, sex
+(symptom duration can be switched off with INCLUDE_SYMPTOM_MONTHS = False in SETTINGS)
+ - parotid_first_exam  lymph___6 on the earliest physical exam (by pe_dt, then instance)
+ - age_years           `age` (REDCap auto-calc at original presentation), whole years
+ - skin_fistula        SAME DEFINITION AS 06_complete_excision_effectiveness.py:
+                       symptoms___4 (fistula) or symptoms___6 (skin color change) at ORIGINAL presentation
+                       (medical-history form), OR lymph_appear___6/7/8 (erythematous / fistula / violaceous)
+                       on ANY physical-exam instance. Imaging and exc_skin are NOT used.
+                       Missing only if every source is blank.
+                       CAVEAT: exam findings may post-date a prior biopsy/antibiotics, so adjusting for this
+                       covariate may absorb part of the exposure effect.
+ - male                sex coded M/F in the codebook (1/0, Male/Female also accepted)
+ - symptom_months      priorsymp (months of symptoms before original presentation, 0-24).
+                       NOTE: time_res (presentation -> last known disease) is NOT used; it spans the
+                       treatment period and would be affected by the exposures and outcomes.
 
 COHORT = EXACTLY THE COHORT USED IN 05_complications_analysis.py (Analyses 2 and 3)
-  1. Patient records = non-repeating rows; exclude patients whose ONLY inclusion criterion is "None of the above".
-  2. Complication denominator = followup == 1 ; any_comp = any of comp___1..5 (last follow-up, patient level).
-  3. Complete-excision patients = >=1 intervention instance with int_type 4 (all interventions, not filtered).
-  4. Chronology comes from int_dt only. Exposure is judged against the FIRST complete excision DATE with
-     05's exposure_before() rule:
-        Prior exposure | No recorded exposure | No prior exposure (later only)
-        Same-day; order unknown | Timing indeterminate (a missing date)
-     "Same-day" and "Timing indeterminate" are NOT assumed prior or not prior -> excluded from that exposure's
-     comparison (as in 05), and counted in the cohort-flow table.
-  5. Each exposure keeps 05's own cohort:
-        Prior biopsy analysis       = 05 Analysis 2 cohort (biopsy timing known)
-        Prior antibiotics analysis  = 05 Analysis 3 cohort (antibiotic timing known)
-     Any-prior-treatment: prior=1 if either exposure is a known prior; prior=0 if BOTH are known non-prior;
-     otherwise excluded.
-  6. Crude rates use Clopper-Pearson exact CIs and the same Fisher / chi-square test() helper as 05.
+ 1. Patient records = non-repeating rows; exclude patients whose ONLY inclusion criterion is "None of the above".
+ 2. Complication denominator = followup == 1 ; any_comp = any of comp___1..5 (last follow-up, patient level).
+ 3. Complete-excision patients = >=1 intervention instance with int_type 4 (all interventions, not filtered).
+ 4. Chronology comes from int_dt only. Exposure is judged against the FIRST complete excision DATE with
+    05's exposure_before() rule:
+      Prior exposure | No recorded exposure | No prior exposure (later only)
+      Same-day; order unknown | Timing indeterminate (a missing date)
+    "Same-day" and "Timing indeterminate" are NOT assumed prior or not prior -> excluded from that exposure's
+    comparison (as in 05), and counted in the cohort-flow table.
+ 5. Each exposure keeps 05's own cohort:
+      Prior biopsy analysis      = 05 Analysis 2 cohort (biopsy timing known)
+      Prior antibiotics analysis = 05 Analysis 3 cohort (antibiotic timing known)
+      Any-prior-treatment: prior=1 if either exposure is a known prior; prior=0 if BOTH are known non-prior;
+      otherwise excluded.
+ 6. Crude rates use Clopper-Pearson exact CIs and the same Fisher / chi-square test() helper as 05.
 
-Models (complete-case on the five covariates; Firth penalized logistic when events per variable are low)
-  - each exposure vs none, unadjusted and adjusted
-  - mutually adjusted biopsy + antibiotics (both timings known)
-  - 4 pathways vs primary excision
-  - time from presentation to first complete excision (per 30 days)
-  - prior treatment + time together
-  - sensitivity: also count pre-operative antibiotics recorded on the index excision
+Models (complete-case on the covariates; Firth penalized logistic when events per variable are low)
+ - each exposure vs none, unadjusted and adjusted
+ - mutually adjusted biopsy + antibiotics (both timings known)
+ - 4 pathways vs primary excision
+ - time from presentation to first complete excision (per 30 days)
+ - prior treatment + time together
+ - sensitivity: also count pre-operative antibiotics recorded on the index excision
 
 At the end the script reconciles its cohort with 05's output workbook (if 05 has been run).
 
 Place this file beside IncidenceGeographicD_DATA_2026-12-06_1834.csv.
-Run:  python 19_complications_prior_treatment.py      (Mac: python3 ...;  Windows: py ...)
-Outputs: 19_prior_treatment_analysis/  (CSVs, one Excel workbook, text log, PNG figures 19a-19d)
+Run: python 19_complications_prior_treatment.py   (Mac: python3 ...; Windows: py ...)
+Outputs: 19_prior_treatment_analysis/ (CSVs, one Excel workbook, text log, PNG figures 19a-19d)
 """
 from pathlib import Path
 import warnings
@@ -57,27 +64,35 @@ import statsmodels.api as sm
 
 warnings.filterwarnings('ignore')
 
+# ===================== SETTINGS =====================
 HERE = Path(__file__).resolve().parent
 DATA = HERE / 'IncidenceGeographicD_DATA_2026-12-06_1834.csv'
-R05 = HERE / '05_complications_analysis' / 'complications_results.xlsx'   # optional, for reconciliation
+R05 = HERE / '05_complications_analysis' / 'complications_results.xlsx'  # optional, for reconciliation
 OUTDIR = HERE / '19_prior_treatment_analysis'
 OUTDIR.mkdir(exist_ok=True)
-EXCLUDE_NONE_OF_ABOVE = True            # same as 05
-EPV_FIRTH_BELOW = 10                    # Firth when min(events, non-events) per predictor < this
+EXCLUDE_NONE_OF_ABOVE = True     # same as 05
+EPV_FIRTH_BELOW = 10             # Firth when min(events, non-events) per predictor < this
+INCLUDE_SYMPTOM_MONTHS = True    # priorsymp (symptom_months) in the adjustment set; False -> drop it
+SF_HX = ['symptoms___4', 'symptoms___6']                              # medical history (presentation)
+SF_PE = ['lymph_appear___6', 'lymph_appear___7', 'lymph_appear___8']  # any physical exam
+# ====================================================
 
 COMP = {'any_comp': 'Any complication',
-        'nonmed_comp': 'Non-medication complication (fistula, scar, CN VII, Frey)',
         'comp___1': 'Medication side effects',
         'comp___2': 'Fistula',
         'comp___3': 'Unsatisfactory scarring',
         'comp___4': 'Facial nerve weakness',
         'comp___5': "Frey's syndrome"}
-SHORT = {'any_comp': 'Any', 'nonmed_comp': 'Non-med', 'comp___1': 'Med side\neffects', 'comp___2': 'Fistula',
+SHORT = {'any_comp': 'Any', 'comp___1': 'Med side\neffects', 'comp___2': 'Fistula',
          'comp___3': 'Scarring', 'comp___4': 'Facial nerve', 'comp___5': "Frey's"}
 PATHWAYS = ['Primary excision', 'Prior biopsy/incomplete excision only',
             'Prior antibiotics only', 'Prior biopsy + antibiotics']
 NONE_SET = {'No recorded exposure', 'No prior exposure (later only)'}
-COVARS = ['parotid_first_exam', 'male', 'age_years', 'skin_fistula_presentation']
+COVARS = ['parotid_first_exam', 'male', 'age_years', 'skin_fistula']
+if INCLUDE_SYMPTOM_MONTHS:
+    COVARS.append('symptom_months')
+COVAR_TEXT = ('parotid involvement, sex, age, skin/fistula (presentation or exam)'
+              + (', symptom duration' if INCLUDE_SYMPTOM_MONTHS else ''))
 COMP_COLS = ['comp___1', 'comp___2', 'comp___3', 'comp___4', 'comp___5']
 
 log = []
@@ -91,10 +106,12 @@ def cp_ci(k, n):
     return (0 if k == 0 else beta.ppf(.025, k, n - k + 1) * 100,
             100 if k == n else beta.ppf(.975, k + 1, n - k) * 100)
 
+
 def fmt(k, n):
     if not n: return '0/0'
     lo, hi = cp_ci(k, n)
     return f'{k}/{n} ({k / n * 100:.1f}%; 95% CI {lo:.1f}-{hi:.1f})'
+
 
 def test(tab):
     tab = tab.loc[tab.sum(axis=1) > 0, tab.sum(axis=0) > 0]
@@ -103,6 +120,7 @@ def test(tab):
     _, p, _, exp = chi2_contingency(tab.to_numpy())
     return p, 'Chi-square' + (' (sparse expected counts; interpret cautiously)' if (exp < 5).mean() > .2 else '')
 
+
 def pfmt(p):
     return '' if pd.isna(p) else ('<0.001' if p < .001 else f'{p:.3f}')
 
@@ -110,12 +128,14 @@ def pfmt(p):
 # ------------------------------------------------------------------ Firth penalized logistic
 def firth_logit(X, y, maxit=300, tol=1e-8):
     X = np.asarray(X, float); y = np.asarray(y, float); k = X.shape[1]
+
     def pll(b):
         eta = X @ b; p = expit(eta); W = p * (1 - p)
         I = (X * W[:, None]).T @ X
         sign, ld = np.linalg.slogdet(I)
         ll = np.sum(y * eta - np.logaddexp(0, eta))
         return ll + 0.5 * ld if sign > 0 else -np.inf
+
     b = np.zeros(k); cur = pll(b)
     for _ in range(maxit):
         eta = X @ b; p = expit(eta); W = p * (1 - p)
@@ -212,7 +232,6 @@ c = base.loc[pd.to_numeric(base['followup'], errors='coerce').eq(1)].copy()
 flow.append(['With documented last follow-up (followup = 1)', len(c)])
 for v in COMP_COLS: c[v] = pd.to_numeric(c[v], errors='coerce')
 c['any_comp'] = (c[COMP_COLS].fillna(0).sum(axis=1) > 0).astype(int)
-c['nonmed_comp'] = (c[['comp___2', 'comp___3', 'comp___4', 'comp___5']].fillna(0).sum(axis=1) > 0).astype(int)
 for v in COMP_COLS: c[v] = c[v].fillna(0).eq(1).astype(int)
 
 # ALL intervention instances (not restricted to the analysis cohort), chronology by int_dt (05)
@@ -228,7 +247,8 @@ first_exc = exc.groupby('record_id')['int_dt_parsed'].min()
 biopsy_dates = full_iv.loc[full_iv['int_type'].eq(3)].groupby('record_id')['int_dt_parsed'].agg(list)
 abx_dates = full_iv.loc[full_iv['int_type'].eq(2)].groupby('record_id')['int_dt_parsed'].agg(list)
 
-def exposure_before(rid, dates_by_id):           # verbatim from 05
+
+def exposure_before(rid, dates_by_id):  # verbatim from 05
     if rid not in dates_by_id.index: return 'No recorded exposure'
     exdate = first_exc.get(rid, pd.NaT)
     dates = dates_by_id.get(rid, [])
@@ -238,6 +258,7 @@ def exposure_before(rid, dates_by_id):           # verbatim from 05
     if any(v == exdate for v in dates): return 'Same-day; order unknown'
     return 'No prior exposure (later only)'
 
+
 # Complete-excision patients with follow-up (05's exc_c)
 c = c.loc[c['record_id'].isin(exc['record_id'])].copy()
 flow.append(['...with >=1 complete excision = 05 complication cohort (exc_c)', len(c)])
@@ -246,19 +267,29 @@ report('\nComplete-excision patients with follow-up (05 cohort):', len(c))
 c['status_biopsy'] = c['record_id'].map(lambda r: exposure_before(r, biopsy_dates))
 c['status_abx'] = c['record_id'].map(lambda r: exposure_before(r, abx_dates))
 
+
 def one(s):  # 1 = known prior, 0 = known not prior, NaN = same-day / indeterminate
     return 1.0 if s == 'Prior exposure' else (0.0 if s in NONE_SET else np.nan)
 
-c['prior_biopsy'] = c['status_biopsy'].map(one)       # = 05 Analysis 2 groups
-c['prior_abx'] = c['status_abx'].map(one)             # = 05 Analysis 3 groups
+
+c['prior_biopsy'] = c['status_biopsy'].map(one)  # = 05 Analysis 2 groups
+c['prior_abx'] = c['status_abx'].map(one)        # = 05 Analysis 3 groups
+
+
 def any_prior_f(sb, sa):
     if sb == 'Prior exposure' or sa == 'Prior exposure': return 1.0
     if sb in NONE_SET and sa in NONE_SET: return 0.0
     return np.nan
+
+
 c['any_prior'] = [any_prior_f(a, b) for a, b in zip(c['status_biopsy'], c['status_abx'])]
+
+
 def pathway_f(pb, pa):
     if pd.isna(pb) or pd.isna(pa): return 'Timing indeterminate'
     return {(0, 0): PATHWAYS[0], (1, 0): PATHWAYS[1], (0, 1): PATHWAYS[2], (1, 1): PATHWAYS[3]}[(int(pb), int(pa))]
+
+
 c['pathway'] = [pathway_f(a, b) for a, b in zip(c['prior_biopsy'], c['prior_abx'])]
 for nm, lab in [('cat_biopsy_only', PATHWAYS[1]), ('cat_abx_only', PATHWAYS[2]), ('cat_both', PATHWAYS[3])]:
     c[nm] = np.where(c['pathway'].eq('Timing indeterminate'), np.nan, c['pathway'].eq(lab).astype(float))
@@ -272,19 +303,31 @@ else:
 c['any_prior_incl_preop_ab'] = np.where(c['any_prior'].eq(1) | c['preop_ab_index'].eq(1), 1.0,
                                         np.where(c['any_prior'].eq(0), 0.0, np.nan))
 
-# ---- covariates (all measured at/before original presentation, i.e. before any prior treatment)
+# ---- covariates
 # age: REDCap auto-calculated age at original presentation (whole years)
 c['age_years'] = np.floor(pd.to_numeric(c['age'], errors='coerce'))
 # sex: codebook is M / F (also accepts 1/0 or Male/Female); anything else -> missing
 c['male'] = c['sex'].astype(str).str.strip().str.upper().map(
     {'M': 1.0, 'MALE': 1.0, '1': 1.0, '1.0': 1.0, 'F': 0.0, 'FEMALE': 0.0, '0': 0.0, '0.0': 0.0})
-# symptom duration before original presentation, months (priorsymp, 0-24)
+# symptom duration before original presentation, months (priorsymp, 0-24) - used only if INCLUDE_SYMPTOM_MONTHS
 c['symptom_months'] = pd.to_numeric(c['priorsymp'], errors='coerce')
-# skin involvement AT ORIGINAL PRESENTATION: fistula (symptoms___4) or skin color change (symptoms___6).
-# Medical-history form (before any treatment), NOT the physical-exam form, which may follow a prior procedure.
-sym4 = pd.to_numeric(c['symptoms___4'], errors='coerce'); sym6 = pd.to_numeric(c['symptoms___6'], errors='coerce')
-c['skin_fistula_presentation'] = np.where(sym4.isna() & sym6.isna(), np.nan,
-                                          ((sym4.fillna(0) + sym6.fillna(0)) > 0).astype(float))
+
+# skin/fistula involvement (SAME DEFINITION AS 06):
+#   symptoms___4 / symptoms___6 at original presentation (medical history), OR
+#   lymph_appear___6/7/8 on ANY physical-exam instance. Imaging and exc_skin NOT used.
+#   Missing only if every source is blank.
+hx = c[SF_HX].apply(pd.to_numeric, errors='coerce')
+pe_sf = d.loc[d['redcap_repeat_instrument'].eq('physical_exam'), ['record_id'] + SF_PE].copy()
+pe_sf[SF_PE] = pe_sf[SF_PE].apply(pd.to_numeric, errors='coerce')
+pe_sf = pe_sf.groupby('record_id')[SF_PE].max()
+pe_c = pe_sf.reindex(c['record_id']).set_axis(c.index)
+sf_all = pd.concat([hx, pe_c], axis=1)
+c['skin_fistula'] = np.where(sf_all.isna().all(axis=1), np.nan, sf_all.eq(1).any(axis=1).astype(float))
+sf_src = sf_all.eq(1).sum()
+report('\nSkin/fistula sources (patients with box checked):\n' + sf_src.to_string())
+report('Skin/fistula involved:', int(c['skin_fistula'].eq(1).sum()), 'of', len(c),
+       '| missing (all sources blank):', int(c['skin_fistula'].isna().sum()))
+
 # parotid involvement: lymph___6 on the EARLIEST physical exam (by pe_dt, then instance), non-intervention rows
 pe = d.loc[~d['redcap_repeat_instrument'].eq('interventionsmanagement') & d['lymph___6'].notna(),
            ['record_id', 'redcap_repeat_instance', 'pe_dt', 'lymph___6']].copy()
@@ -305,17 +348,17 @@ c['delay_30d'] = c['delay_days'] / 30.0
 cc_all = lambda x: int(c[['any_comp'] + x].dropna().shape[0])
 flow += [
     ['Prior-BIOPSY analysis cohort (05 Analysis 2: biopsy timing known)', int(c['prior_biopsy'].notna().sum())],
-    ['    prior biopsy', int(c['prior_biopsy'].eq(1).sum())],
-    ['    no prior biopsy', int(c['prior_biopsy'].eq(0).sum())],
-    ['    excluded: same-day / timing indeterminate', int(c['prior_biopsy'].isna().sum())],
+    ['   prior biopsy', int(c['prior_biopsy'].eq(1).sum())],
+    ['   no prior biopsy', int(c['prior_biopsy'].eq(0).sum())],
+    ['   excluded: same-day / timing indeterminate', int(c['prior_biopsy'].isna().sum())],
     ['Prior-ANTIBIOTIC analysis cohort (05 Analysis 3: antibiotic timing known)', int(c['prior_abx'].notna().sum())],
-    ['    prior antibiotics', int(c['prior_abx'].eq(1).sum())],
-    ['    no prior antibiotics', int(c['prior_abx'].eq(0).sum())],
-    ['    excluded: same-day / timing indeterminate', int(c['prior_abx'].isna().sum())],
+    ['   prior antibiotics', int(c['prior_abx'].eq(1).sum())],
+    ['   no prior antibiotics', int(c['prior_abx'].eq(0).sum())],
+    ['   excluded: same-day / timing indeterminate', int(c['prior_abx'].isna().sum())],
     ['ANY-prior-treatment cohort', int(c['any_prior'].notna().sum())],
-    ['    any prior treatment', int(c['any_prior'].eq(1).sum())],
-    ['    no prior treatment', int(c['any_prior'].eq(0).sum())],
-    ['    excluded: indeterminate', int(c['any_prior'].isna().sum())],
+    ['   any prior treatment', int(c['any_prior'].eq(1).sum())],
+    ['   no prior treatment', int(c['any_prior'].eq(0).sum())],
+    ['   excluded: indeterminate', int(c['any_prior'].isna().sum())],
     ['4-pathway cohort (both timings known)', int(c['pathway'].isin(PATHWAYS).sum())],
     ['Adjusted models, complete-case on covariates: prior biopsy', cc_all(['prior_biopsy'] + COVARS)],
     ['Adjusted models, complete-case on covariates: prior antibiotics', cc_all(['prior_abx'] + COVARS)],
@@ -327,10 +370,12 @@ report('\n=== COHORT FLOW ===\n' + flow.to_string(index=False))
 report('\nStatus counts (biopsy):\n' + c['status_biopsy'].value_counts().to_string())
 report('\nStatus counts (antibiotics):\n' + c['status_abx'].value_counts().to_string())
 report('\nPathway counts:\n' + c['pathway'].value_counts().to_string())
+report('\nAdjustment set:', ', '.join(COVARS))
 report('\nCovariate missingness (n missing of', len(c), '):\n' + c[COVARS + ['delay_30d']].isna().sum().to_string())
 report('\nCovariate summary (mean = proportion for 0/1 variables):\n' +
        c[COVARS].describe().T[['count', 'mean', 'min', 'max']].round(2).to_string())
-report('\nPatients with ALL five covariates:', int(c[COVARS].dropna().shape[0]), 'of', len(c))
+report('\nPatients with ALL', len(COVARS), 'covariates:', int(c[COVARS].dropna().shape[0]), 'of', len(c))
+
 
 # ================================================================== CRUDE RATES (05 helpers)
 EXPOSURES = [('prior_biopsy', 'Prior biopsy/incomplete excision', 'No prior biopsy', 'Prior biopsy'),
@@ -372,13 +417,14 @@ for v, label in COMP.items():
 crude4 = pd.DataFrame(prow)
 report('\n=== CRUDE BY 4 PATHWAYS ===\n' + crude4.to_string(index=False))
 
+
 # ================================================================== MODELS
 mrows = []; fits = {}
 for col, elabel, nolab, yeslab in EXPOSURES:
     for v in COMP:
         r, _ = model_rows(c, f'Unadjusted: {elabel}', v, [col]); mrows += r
         r, _ = model_rows(c, f'Adjusted: {elabel}', v, [col] + COVARS); mrows += r
-for v in ['any_comp', 'nonmed_comp']:
+for v in ['any_comp']:
     r, _ = model_rows(c, 'Adjusted: biopsy + antibiotics together', v, ['prior_biopsy', 'prior_abx'] + COVARS, n_exp=2); mrows += r
     r, _ = model_rows(c, 'Adjusted: pathway vs primary excision', v, ['cat_biopsy_only', 'cat_abx_only', 'cat_both'] + COVARS, n_exp=3); mrows += r
     r, info = model_rows(c, 'Adjusted: time to first complete excision (per 30 days)', v, ['delay_30d'] + COVARS); mrows += r
@@ -410,6 +456,7 @@ def sens(label, col):
     for x in r:
         if x.get('Term') == 'any_prior_s':
             x['Term'] = 'any_prior'; srows.append(x)
+
 sens('Primary (05 rules; indeterminate/same-day excluded)', 'any_prior')
 if c['preop_ab_index'].notna().any():
     sens('S1: also count pre-operative antibiotics at the index excision', 'any_prior_incl_preop_ab')
@@ -417,10 +464,13 @@ sens_df = pd.DataFrame(srows)
 if len(sens_df):
     report('\n=== SENSITIVITY ===\n' + sens_df[[x for x in ['Model', 'N', 'Events', 'Method', 'OR', 'CI low', 'CI high', 'p'] if x in sens_df.columns]].round(4).to_string(index=False))
 
+
 # ================================================================== AUDIT + RECONCILIATION WITH 05
-audit_cols = ['record_id', 'first_excision_date', 'status_biopsy', 'status_abx', 'prior_biopsy', 'prior_abx', 'any_prior',
-              'pathway', 'preop_ab_index', 'delay_days', 'date_conflict'] + COMP_COLS + ['any_comp', 'nonmed_comp'] + COVARS
+audit_cols = (['record_id', 'first_excision_date', 'status_biopsy', 'status_abx', 'prior_biopsy', 'prior_abx', 'any_prior',
+               'pathway', 'preop_ab_index', 'delay_days', 'date_conflict'] + COMP_COLS + ['any_comp']
+              + COVARS + [x for x in ['symptom_months'] if x not in COVARS])
 audit = c[audit_cols].copy()
+audit = pd.concat([audit, sf_all.eq(1).astype(int).add_prefix('sf_src_')], axis=1)  # skin/fistula source flags
 recon = None
 report('\n=== RECONCILIATION WITH 05 ===')
 if R05.exists():
@@ -442,6 +492,7 @@ if R05.exists():
 else:
     report('05 workbook not found at', R05, '- run 05 first to enable this check.')
 
+
 # ================================================================== WRITE TABLES
 flow.to_csv(OUTDIR / '19_cohort_flow.csv', index=False)
 crude.to_csv(OUTDIR / '19_crude_by_exposure.csv', index=False)
@@ -458,6 +509,7 @@ with pd.ExcelWriter(OUTDIR / '19_results.xlsx', engine='openpyxl') as w:
     sens_df.to_excel(w, sheet_name='Sensitivity', index=False)
     audit.to_excel(w, sheet_name='Patient audit', index=False)
     if recon is not None: recon.to_excel(w, sheet_name='Reconciliation vs 05', index=False)
+
 
 # ================================================================== FIGURES
 plt.rcParams.update({'font.size': 10, 'axes.spines.top': False, 'axes.spines.right': False})
@@ -504,25 +556,22 @@ def forest(specs, fname, title):
     save(fig, fname)
 
 specs = []
-for v in ['any_comp', 'nonmed_comp']:
-    short = 'Any' if v == 'any_comp' else 'Non-med'
-    for col, elabel, nolab, yeslab in EXPOSURES:
-        specs.append((f'Unadjusted: {elabel}', v, col, f'{short}: {elabel} - unadjusted', '#999999'))
-        specs.append((f'Adjusted: {elabel}', v, col, f'{short}: {elabel} - adjusted', '#4C72B0'))
+for col, elabel, nolab, yeslab in EXPOSURES:
+    specs.append((f'Unadjusted: {elabel}', 'any_comp', col, f'{elabel} - unadjusted', '#999999'))
+    specs.append((f'Adjusted: {elabel}', 'any_comp', col, f'{elabel} - adjusted', '#4C72B0'))
 forest(specs, 'Fig19b_forest_prior_treatment.png',
-       'Fig 19b. Prior treatment vs no prior treatment before complete excision:\nunadjusted (grey) vs adjusted (blue)\n'
-       'Adjusted for parotid involvement, symptom duration, age, skin/fistula at presentation, sex')
+       'Fig 19b. Any complication: prior treatment vs no prior treatment before complete excision\nunadjusted (grey) vs adjusted (blue)\n'
+       f'Adjusted for {COVAR_TEXT}')
 
-specs = []
-for v, colr in [('any_comp', '#C4647A'), ('nonmed_comp', '#8172B2')]:
-    short = 'Any' if v == 'any_comp' else 'Non-med'
-    for term, tl in [('cat_biopsy_only', 'Prior biopsy only'), ('cat_abx_only', 'Prior antibiotics only'), ('cat_both', 'Biopsy + antibiotics')]:
-        specs.append(('Adjusted: pathway vs primary excision', v, term, f'{short}: {tl}', colr))
-forest(specs, 'Fig19c_forest_pathways.png', 'Fig 19c. Adjusted odds ratios by pathway (reference = primary excision)')
+specs = [('Adjusted: pathway vs primary excision', 'any_comp', term, tl, '#C4647A')
+         for term, tl in [('cat_biopsy_only', 'Prior biopsy only'), ('cat_abx_only', 'Prior antibiotics only'),
+                          ('cat_both', 'Biopsy + antibiotics')]]
+forest(specs, 'Fig19c_forest_pathways.png',
+       f'Fig 19c. Any complication: adjusted odds ratios by pathway (reference = primary excision)\nAdjusted for {COVAR_TEXT}')
 
 # 19d: adjusted probability vs time to excision
-fig, axes = plt.subplots(1, 2, figsize=(14, 5), sharey=True)
-for ax, v in zip(axes, ['any_comp', 'nonmed_comp']):
+fig, ax0 = plt.subplots(figsize=(8, 5)); axes = [ax0]
+for ax, v in zip(axes, ['any_comp']):
     info = fits.get(('delay', v))
     if info is None or 'delay_30d' not in info['names']: ax.set_axis_off(); continue
     names = info['names']; X = info['X']; means = X.mean(axis=0).to_numpy()
@@ -535,7 +584,7 @@ for ax, v in zip(axes, ['any_comp', 'nonmed_comp']):
     dd = c['delay_days'].dropna() / 30.4375
     ax.plot(dd, np.full(len(dd), -1.5), '|', color='gray', alpha=.5, ms=8)
     pdv = models[(models['Model'].str.startswith('Adjusted: time')) & (models['Outcome'].eq(COMP[v])) & (models['Term'].eq('delay_30d'))]['p']
-    ax.set_title(f"{'Any complication' if v == 'any_comp' else 'Non-medication complication'}\nadjusted trend p={pdv.iloc[0]:.3f}; n={info['n']}")
+    ax.set_title(f"Any complication\nadjusted trend p={pdv.iloc[0]:.3f}; n={info['n']}")
     ax.set_ylim(-3, 100); ax.set_xlabel('Months from first presentation to first complete excision')
 axes[0].set_ylabel('Adjusted predicted probability (%)')
 fig.suptitle('Fig 19d. Adjusted probability of complication vs time to complete excision (covariates at sample mean)')

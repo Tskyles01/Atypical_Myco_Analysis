@@ -4,19 +4,19 @@ Patient records (non-repeating rows),446
 With documented last follow-up (followup = 1),375
 ...with >=1 complete excision = 05 complication cohort (exc_c),298
 Prior-BIOPSY analysis cohort (05 Analysis 2: biopsy timing known),294
-    prior biopsy,69
-    no prior biopsy,225
-    excluded: same-day / timing indeterminate,4
+   prior biopsy,69
+   no prior biopsy,225
+   excluded: same-day / timing indeterminate,4
 Prior-ANTIBIOTIC analysis cohort (05 Analysis 3: antibiotic timing known),274
-    prior antibiotics,164
-    no prior antibiotics,110
-    excluded: same-day / timing indeterminate,24
+   prior antibiotics,164
+   no prior antibiotics,110
+   excluded: same-day / timing indeterminate,24
 ANY-prior-treatment cohort,277
-    any prior treatment,175
-    no prior treatment,102
-    excluded: indeterminate,21
+   any prior treatment,175
+   no prior treatment,102
+   excluded: indeterminate,21
 4-pathway cohort (both timings known),272
-"Adjusted models, complete-case on covariates: prior biopsy",282
-"Adjusted models, complete-case on covariates: prior antibiotics",262
-"Adjusted models, complete-case on covariates: any prior treatment",265
-"Adjusted models, complete-case: time to excision",277
+"Adjusted models, complete-case on covariates: prior biopsy",215
+"Adjusted models, complete-case on covariates: prior antibiotics",197
+"Adjusted models, complete-case on covariates: any prior treatment",200
+"Adjusted models, complete-case: time to excision",216

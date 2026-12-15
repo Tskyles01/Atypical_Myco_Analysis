@@ -3,6 +3,14 @@ Excluded: only None of the above inclusion criterion: 4
 
 Complete-excision patients with follow-up (05 cohort): 298
 
+Skin/fistula sources (patients with box checked):
+symptoms___4         26
+symptoms___6         57
+lymph_appear___6    133
+lymph_appear___7     67
+lymph_appear___8    100
+Skin/fistula involved: 175 of 298 | missing (all sources blank): 0
+
 === COHORT FLOW ===
                                                                      Step  Patients
                                      Patient records (non-repeating rows)       446
@@ -22,10 +30,10 @@ Prior-ANTIBIOTIC analysis cohort (05 Analysis 3: antibiotic timing known)       
                                                        no prior treatment       102
                                                   excluded: indeterminate        21
                                     4-pathway cohort (both timings known)       272
-               Adjusted models, complete-case on covariates: prior biopsy       282
-          Adjusted models, complete-case on covariates: prior antibiotics       262
-        Adjusted models, complete-case on covariates: any prior treatment       265
-                         Adjusted models, complete-case: time to excision       277
+               Adjusted models, complete-case on covariates: prior biopsy       215
+          Adjusted models, complete-case on covariates: prior antibiotics       197
+        Adjusted models, complete-case on covariates: any prior treatment       200
+                         Adjusted models, complete-case: time to excision       216
 
 Status counts (biopsy):
 status_biopsy
@@ -50,27 +58,30 @@ Prior biopsy + antibiotics                58
 Timing indeterminate                      26
 Prior biopsy/incomplete excision only      7
 
+Adjustment set: parotid_first_exam, male, age_years, skin_fistula, symptom_months
+
 Covariate missingness (n missing of 298 ):
-parotid_first_exam            9
-male                          0
-age_years                     3
-skin_fistula_presentation     0
-delay_30d                    13
+parotid_first_exam     9
+male                   0
+age_years              3
+skin_fistula           0
+symptom_months        73
+delay_30d             13
 
 Covariate summary (mean = proportion for 0/1 variables):
-                           count  mean  min   max
-parotid_first_exam         289.0  0.15  0.0   1.0
-male                       298.0  0.42  0.0   1.0
-age_years                  295.0  2.62  0.0  17.0
-skin_fistula_presentation  298.0  0.22  0.0   1.0
+                    count  mean  min   max
+parotid_first_exam  289.0  0.15  0.0   1.0
+male                298.0  0.42  0.0   1.0
+age_years           295.0  2.62  0.0  17.0
+skin_fistula        298.0  0.59  0.0   1.0
+symptom_months      225.0  1.11  0.0  27.0
 
-Patients with ALL five covariates: 286 of 298
+Patients with ALL 5 covariates: 219 of 298
 
 === CRUDE COMPARISONS (05 cohort rules) ===
 
 -- Prior biopsy/incomplete excision --
   Any complication                             exposed 38/69 | unexposed 63/225 | Fisher p=<0.001
-  Non-medication complication (fistula, scar   exposed 36/69 | unexposed 60/225 | Fisher p=<0.001
   Medication side effects                      exposed 4/69 | unexposed 4/225 | Fisher p=0.091
   Fistula                                      exposed 13/69 | unexposed 20/225 | Fisher p=0.029
   Unsatisfactory scarring                      exposed 8/69 | unexposed 5/225 | Fisher p=0.003
@@ -79,7 +90,6 @@ Patients with ALL five covariates: 286 of 298
 
 -- Prior antibiotics --
   Any complication                             exposed 74/164 | unexposed 15/110 | Fisher p=<0.001
-  Non-medication complication (fistula, scar   exposed 69/164 | unexposed 15/110 | Fisher p=<0.001
   Medication side effects                      exposed 9/164 | unexposed 0/110 | Fisher p=0.012
   Fistula                                      exposed 19/164 | unexposed 3/110 | Fisher p=0.011
   Unsatisfactory scarring                      exposed 11/164 | unexposed 2/110 | Fisher p=0.082
@@ -88,7 +98,6 @@ Patients with ALL five covariates: 286 of 298
 
 -- Any prior treatment --
   Any complication                             exposed 81/175 | unexposed 10/102 | Fisher p=<0.001
-  Non-medication complication (fistula, scar   exposed 76/175 | unexposed 10/102 | Fisher p=<0.001
   Medication side effects                      exposed 9/175 | unexposed 0/102 | Fisher p=0.029
   Fistula                                      exposed 21/175 | unexposed 3/102 | Fisher p=0.013
   Unsatisfactory scarring                      exposed 12/175 | unexposed 1/102 | Fisher p=0.036
@@ -96,89 +105,75 @@ Patients with ALL five covariates: 286 of 298
   Frey's syndrome                              exposed 7/175 | unexposed 0/102 | Fisher p=0.049
 
 === CRUDE BY 4 PATHWAYS ===
-                                                  Outcome       Primary excision (N=102) Prior biopsy/incomplete excision only (N=7)   Prior antibiotics only (N=105) Prior biopsy + antibiotics (N=58)  p (4 pathways)                                                      Test
-                                         Any complication 10/102 (9.8%; 95% CI 4.8-17.3)               5/7 (71.4%; 95% CI 29.0-96.3) 42/105 (40.0%; 95% CI 30.6-50.0)   31/58 (53.4%; 95% CI 39.9-66.7)    2.254168e-09 Chi-square (sparse expected counts; interpret cautiously)
-Non-medication complication (fistula, scar, CN VII, Frey) 10/102 (9.8%; 95% CI 4.8-17.3)               5/7 (71.4%; 95% CI 29.0-96.3) 39/105 (37.1%; 95% CI 27.9-47.1)   29/58 (50.0%; 95% CI 36.6-63.4)    1.987653e-08 Chi-square (sparse expected counts; interpret cautiously)
-                                  Medication side effects   0/102 (0.0%; 95% CI 0.0-3.6)                 0/7 (0.0%; 95% CI 0.0-41.0)     4/105 (3.8%; 95% CI 1.0-9.5)      4/58 (6.9%; 95% CI 1.9-16.7)    7.998707e-02 Chi-square (sparse expected counts; interpret cautiously)
-                                                  Fistula   3/102 (2.9%; 95% CI 0.6-8.4)                 0/7 (0.0%; 95% CI 0.0-41.0)    7/105 (6.7%; 95% CI 2.7-13.3)    11/58 (19.0%; 95% CI 9.9-31.4)    2.507745e-03 Chi-square (sparse expected counts; interpret cautiously)
-                                  Unsatisfactory scarring   1/102 (1.0%; 95% CI 0.0-5.3)                1/7 (14.3%; 95% CI 0.4-57.9)     4/105 (3.8%; 95% CI 1.0-9.5)     7/58 (12.1%; 95% CI 5.0-23.3)    8.829949e-03 Chi-square (sparse expected counts; interpret cautiously)
-                                    Facial nerve weakness  6/102 (5.9%; 95% CI 2.2-12.4)                3/7 (42.9%; 95% CI 9.9-81.6) 28/105 (26.7%; 95% CI 18.5-36.2)   15/58 (25.9%; 95% CI 15.3-39.0)    1.975057e-04                                                Chi-square
-                                          Frey's syndrome   0/102 (0.0%; 95% CI 0.0-3.6)                2/7 (28.6%; 95% CI 3.7-71.0)     3/105 (2.9%; 95% CI 0.6-8.1)      2/58 (3.4%; 95% CI 0.4-11.9)    7.265845e-05 Chi-square (sparse expected counts; interpret cautiously)
+                Outcome       Primary excision (N=102) Prior biopsy/incomplete excision only (N=7)   Prior antibiotics only (N=105) Prior biopsy + antibiotics (N=58)  p (4 pathways)                                                      Test
+       Any complication 10/102 (9.8%; 95% CI 4.8-17.3)               5/7 (71.4%; 95% CI 29.0-96.3) 42/105 (40.0%; 95% CI 30.6-50.0)   31/58 (53.4%; 95% CI 39.9-66.7)    2.254168e-09 Chi-square (sparse expected counts; interpret cautiously)
+Medication side effects   0/102 (0.0%; 95% CI 0.0-3.6)                 0/7 (0.0%; 95% CI 0.0-41.0)     4/105 (3.8%; 95% CI 1.0-9.5)      4/58 (6.9%; 95% CI 1.9-16.7)    7.998707e-02 Chi-square (sparse expected counts; interpret cautiously)
+                Fistula   3/102 (2.9%; 95% CI 0.6-8.4)                 0/7 (0.0%; 95% CI 0.0-41.0)    7/105 (6.7%; 95% CI 2.7-13.3)    11/58 (19.0%; 95% CI 9.9-31.4)    2.507745e-03 Chi-square (sparse expected counts; interpret cautiously)
+Unsatisfactory scarring   1/102 (1.0%; 95% CI 0.0-5.3)                1/7 (14.3%; 95% CI 0.4-57.9)     4/105 (3.8%; 95% CI 1.0-9.5)     7/58 (12.1%; 95% CI 5.0-23.3)    8.829949e-03 Chi-square (sparse expected counts; interpret cautiously)
+  Facial nerve weakness  6/102 (5.9%; 95% CI 2.2-12.4)                3/7 (42.9%; 95% CI 9.9-81.6) 28/105 (26.7%; 95% CI 18.5-36.2)   15/58 (25.9%; 95% CI 15.3-39.0)    1.975057e-04                                                Chi-square
+        Frey's syndrome   0/102 (0.0%; 95% CI 0.0-3.6)                2/7 (28.6%; 95% CI 3.7-71.0)     3/105 (2.9%; 95% CI 0.6-8.1)      2/58 (3.4%; 95% CI 0.4-11.9)    7.265845e-05 Chi-square (sparse expected counts; interpret cautiously)
 
 === MODELS: exposure terms only (OR >1 = more complications) ===
-                                                  Model                                                   Outcome            Term   N  Events                   Method      OR  CI low  CI high      p
-           Unadjusted: Prior biopsy/incomplete excision                                          Any complication    prior_biopsy 294   101.0                 Logistic  3.1521  1.8068   5.4990 0.0001
-             Adjusted: Prior biopsy/incomplete excision                                          Any complication    prior_biopsy 282   101.0                 Logistic  2.7460  1.5086   4.9985 0.0009
-           Unadjusted: Prior biopsy/incomplete excision Non-medication complication (fistula, scar, CN VII, Frey)    prior_biopsy 294    96.0                 Logistic  3.0000  1.7185   5.2371 0.0001
-             Adjusted: Prior biopsy/incomplete excision Non-medication complication (fistula, scar, CN VII, Frey)    prior_biopsy 282    96.0                 Logistic  2.6328  1.4428   4.8045 0.0016
-           Unadjusted: Prior biopsy/incomplete excision                                   Medication side effects    prior_biopsy 294     8.0 Firth penalized logistic  3.3817  0.8839  12.9379 0.0751
-             Adjusted: Prior biopsy/incomplete excision                                   Medication side effects    prior_biopsy 282     8.0 Firth penalized logistic  2.8695  0.7990  10.3056 0.1061
-           Unadjusted: Prior biopsy/incomplete excision                                                   Fistula    prior_biopsy 294    33.0                 Logistic  2.3795  1.1148   5.0789 0.0250
-             Adjusted: Prior biopsy/incomplete excision                                                   Fistula    prior_biopsy 282    33.0 Firth penalized logistic  3.1589  1.2956   7.7017 0.0114
-           Unadjusted: Prior biopsy/incomplete excision                                   Unsatisfactory scarring    prior_biopsy 294    13.0                 Logistic  5.7705  1.8221  18.2751 0.0029
-             Adjusted: Prior biopsy/incomplete excision                                   Unsatisfactory scarring    prior_biopsy 282    13.0 Firth penalized logistic  5.2879  1.7470  16.0060 0.0032
-           Unadjusted: Prior biopsy/incomplete excision                                     Facial nerve weakness    prior_biopsy 294    53.0                 Logistic  1.9160  1.0031   3.6594 0.0489
-             Adjusted: Prior biopsy/incomplete excision                                     Facial nerve weakness    prior_biopsy 282    53.0                 Logistic  1.4724  0.7464   2.9045 0.2643
-           Unadjusted: Prior biopsy/incomplete excision                                           Frey's syndrome    prior_biopsy 294     7.0 Firth penalized logistic  4.3675  1.0450  18.2531 0.0433
-             Adjusted: Prior biopsy/incomplete excision                                           Frey's syndrome    prior_biopsy 282     7.0 Firth penalized logistic  2.4500  0.6068   9.8916 0.2082
-                          Unadjusted: Prior antibiotics                                          Any complication       prior_abx 274    89.0                 Logistic  5.2074  2.7862   9.7326 0.0000
-                            Adjusted: Prior antibiotics                                          Any complication       prior_abx 262    89.0                 Logistic  4.3256  2.2551   8.2972 0.0000
-                          Unadjusted: Prior antibiotics Non-medication complication (fistula, scar, CN VII, Frey)       prior_abx 274    84.0                 Logistic  4.6000  2.4582   8.6078 0.0000
-                            Adjusted: Prior antibiotics Non-medication complication (fistula, scar, CN VII, Frey)       prior_abx 262    84.0                 Logistic  3.7692  1.9644   7.2322 0.0001
-                          Unadjusted: Prior antibiotics                                   Medication side effects       prior_abx 274     9.0 Firth penalized logistic 13.5016  0.7678 237.4081 0.0752
-                            Adjusted: Prior antibiotics                                   Medication side effects       prior_abx 262     9.0 Firth penalized logistic 11.3931  0.7980 162.6495 0.0729
-                          Unadjusted: Prior antibiotics                                                   Fistula       prior_abx 274    22.0                 Logistic  4.6736  1.3484  16.1986 0.0150
-                            Adjusted: Prior antibiotics                                                   Fistula       prior_abx 262    22.0 Firth penalized logistic  2.8864  0.8906   9.3548 0.0773
-                          Unadjusted: Prior antibiotics                                   Unsatisfactory scarring       prior_abx 274    13.0                 Logistic  3.8824  0.8435  17.8693 0.0816
-                            Adjusted: Prior antibiotics                                   Unsatisfactory scarring       prior_abx 262    13.0 Firth penalized logistic  2.8815  0.7506  11.0624 0.1231
-                          Unadjusted: Prior antibiotics                                     Facial nerve weakness       prior_abx 274    52.0                 Logistic  3.9881  1.8549   8.5744 0.0004
-                            Adjusted: Prior antibiotics                                     Facial nerve weakness       prior_abx 262    52.0                 Logistic  3.5321  1.6187   7.7069 0.0015
-                          Unadjusted: Prior antibiotics                                           Frey's syndrome       prior_abx 274     7.0 Firth penalized logistic  1.4966  0.3270   6.8489 0.6034
-                            Adjusted: Prior antibiotics                                           Frey's syndrome       prior_abx 262     7.0 Firth penalized logistic  1.1398  0.2674   4.8573 0.8596
-                        Unadjusted: Any prior treatment                                          Any complication       any_prior 277    91.0                 Logistic  7.9277  3.8701  16.2392 0.0000
-                          Adjusted: Any prior treatment                                          Any complication       any_prior 265    91.0                 Logistic  5.9107  2.8361  12.3182 0.0000
-                        Unadjusted: Any prior treatment Non-medication complication (fistula, scar, CN VII, Frey)       any_prior 277    86.0                 Logistic  7.0626  3.4453  14.4779 0.0000
-                          Adjusted: Any prior treatment Non-medication complication (fistula, scar, CN VII, Frey)       any_prior 265    86.0                 Logistic  5.2270  2.5042  10.9103 0.0000
-                        Unadjusted: Any prior treatment                                   Medication side effects       any_prior 277     9.0 Firth penalized logistic 11.6967  0.6645 205.9021 0.0928
-                          Adjusted: Any prior treatment                                   Medication side effects       any_prior 265     9.0 Firth penalized logistic 10.3354  0.6817 156.6867 0.0922
-                        Unadjusted: Any prior treatment                                                   Fistula       any_prior 277    24.0                 Logistic  4.5000  1.3077  15.4848 0.0171
-                          Adjusted: Any prior treatment                                                   Fistula       any_prior 265    24.0 Firth penalized logistic  2.7536  0.8369   9.0602 0.0955
-                        Unadjusted: Any prior treatment                                   Unsatisfactory scarring       any_prior 277    13.0                 Logistic  7.4356  0.9524  58.0506 0.0557
-                          Adjusted: Any prior treatment                                   Unsatisfactory scarring       any_prior 265    13.0 Firth penalized logistic  4.6755  0.8802  24.8361 0.0703
-                        Unadjusted: Any prior treatment                                     Facial nerve weakness       any_prior 277    52.0                 Logistic  5.7054  2.3411  13.9047 0.0001
-                          Adjusted: Any prior treatment                                     Facial nerve weakness       any_prior 265    52.0                 Logistic  4.8350  1.9441  12.0249 0.0007
-                        Unadjusted: Any prior treatment                                           Frey's syndrome       any_prior 277     7.0 Firth penalized logistic  9.1246  0.5087 163.6725 0.1333
-                          Adjusted: Any prior treatment                                           Frey's syndrome       any_prior 265     7.0 Firth penalized logistic  6.2248  0.4146  93.4527 0.1858
-                Adjusted: biopsy + antibiotics together                                          Any complication    prior_biopsy 260    88.0                 Logistic  2.0661  1.0929   3.9060 0.0255
-                Adjusted: biopsy + antibiotics together                                          Any complication       prior_abx 260    88.0                 Logistic  3.5408  1.7947   6.9857 0.0003
-                  Adjusted: pathway vs primary excision                                          Any complication cat_biopsy_only 260    88.0                 Logistic 10.3438  1.5604  68.5684 0.0155
-                  Adjusted: pathway vs primary excision                                          Any complication    cat_abx_only 260    88.0                 Logistic  4.7590  2.1858  10.3615 0.0001
-                  Adjusted: pathway vs primary excision                                          Any complication        cat_both 260    88.0                 Logistic  7.9447  3.3915  18.6103 0.0000
-Adjusted: time to first complete excision (per 30 days)                                          Any complication       delay_30d 277   100.0                 Logistic  0.9880  0.9686   1.0078 0.2332
-       Adjusted: any prior treatment + time to excision                                          Any complication       any_prior 257    89.0                 Logistic  7.0923  3.1779  15.8280 0.0000
-       Adjusted: any prior treatment + time to excision                                          Any complication       delay_30d 257    89.0                 Logistic  0.9898  0.9673   1.0128 0.3814
-                Adjusted: biopsy + antibiotics together Non-medication complication (fistula, scar, CN VII, Frey)    prior_biopsy 260    83.0                 Logistic  2.0620  1.0891   3.9039 0.0263
-                Adjusted: biopsy + antibiotics together Non-medication complication (fistula, scar, CN VII, Frey)       prior_abx 260    83.0                 Logistic  3.0749  1.5560   6.0764 0.0012
-                  Adjusted: pathway vs primary excision Non-medication complication (fistula, scar, CN VII, Frey) cat_biopsy_only 260    83.0                 Logistic 10.6980  1.6167  70.7926 0.0140
-                  Adjusted: pathway vs primary excision Non-medication complication (fistula, scar, CN VII, Frey)    cat_abx_only 260    83.0                 Logistic  4.1813  1.9141   9.1336 0.0003
-                  Adjusted: pathway vs primary excision Non-medication complication (fistula, scar, CN VII, Frey)        cat_both 260    83.0                 Logistic  6.9220  2.9545  16.2170 0.0000
-Adjusted: time to first complete excision (per 30 days) Non-medication complication (fistula, scar, CN VII, Frey)       delay_30d 277    95.0                 Logistic  0.9883  0.9687   1.0083 0.2505
-       Adjusted: any prior treatment + time to excision Non-medication complication (fistula, scar, CN VII, Frey)       any_prior 257    84.0                 Logistic  6.2613  2.8021  13.9913 0.0000
-       Adjusted: any prior treatment + time to excision Non-medication complication (fistula, scar, CN VII, Frey)       delay_30d 257    84.0                 Logistic  0.9907  0.9681   1.0139 0.4298
-                                     Collinearity check         Spearman: time to excision vs any prior treatment             rho 265     NaN                      NaN  0.5273     NaN      NaN 0.0000
+                                                  Model                                           Outcome            Term   N  Events                   Method      OR  CI low  CI high      p
+           Unadjusted: Prior biopsy/incomplete excision                                  Any complication    prior_biopsy 294   101.0                 Logistic  3.1521  1.8068   5.4990 0.0001
+             Adjusted: Prior biopsy/incomplete excision                                  Any complication    prior_biopsy 215    98.0                 Logistic  1.3043  0.6937   2.4526 0.4096
+           Unadjusted: Prior biopsy/incomplete excision                           Medication side effects    prior_biopsy 294     8.0 Firth penalized logistic  3.3817  0.8839  12.9379 0.0751
+             Adjusted: Prior biopsy/incomplete excision                           Medication side effects    prior_biopsy 215     8.0 Firth penalized logistic  1.8256  0.5100   6.5349 0.3549
+           Unadjusted: Prior biopsy/incomplete excision                                           Fistula    prior_biopsy 294    33.0                 Logistic  2.3795  1.1148   5.0789 0.0250
+             Adjusted: Prior biopsy/incomplete excision                                           Fistula    prior_biopsy 215    32.0 Firth penalized logistic  1.6450  0.7113   3.8040 0.2446
+           Unadjusted: Prior biopsy/incomplete excision                           Unsatisfactory scarring    prior_biopsy 294    13.0                 Logistic  5.7705  1.8221  18.2751 0.0029
+             Adjusted: Prior biopsy/incomplete excision                           Unsatisfactory scarring    prior_biopsy 215    12.0 Firth penalized logistic  3.2088  1.0217  10.0783 0.0459
+           Unadjusted: Prior biopsy/incomplete excision                             Facial nerve weakness    prior_biopsy 294    53.0                 Logistic  1.9160  1.0031   3.6594 0.0489
+             Adjusted: Prior biopsy/incomplete excision                             Facial nerve weakness    prior_biopsy 215    51.0 Firth penalized logistic  0.7863  0.3855   1.6037 0.5085
+           Unadjusted: Prior biopsy/incomplete excision                                   Frey's syndrome    prior_biopsy 294     7.0 Firth penalized logistic  4.3675  1.0450  18.2531 0.0433
+             Adjusted: Prior biopsy/incomplete excision                                   Frey's syndrome    prior_biopsy 215     6.0 Firth penalized logistic  1.2878  0.3011   5.5085 0.7330
+                          Unadjusted: Prior antibiotics                                  Any complication       prior_abx 274    89.0                 Logistic  5.2074  2.7862   9.7326 0.0000
+                            Adjusted: Prior antibiotics                                  Any complication       prior_abx 197    87.0                 Logistic  1.2139  0.5535   2.6623 0.6285
+                          Unadjusted: Prior antibiotics                           Medication side effects       prior_abx 274     9.0 Firth penalized logistic 13.5016  0.7678 237.4081 0.0752
+                            Adjusted: Prior antibiotics                           Medication side effects       prior_abx 197     9.0 Firth penalized logistic  4.0103  0.3024  53.1903 0.2923
+                          Unadjusted: Prior antibiotics                                           Fistula       prior_abx 274    22.0                 Logistic  4.6736  1.3484  16.1986 0.0150
+                            Adjusted: Prior antibiotics                                           Fistula       prior_abx 197    22.0 Firth penalized logistic  1.2120  0.3483   4.2174 0.7625
+                          Unadjusted: Prior antibiotics                           Unsatisfactory scarring       prior_abx 274    13.0                 Logistic  3.8824  0.8435  17.8693 0.0816
+                            Adjusted: Prior antibiotics                           Unsatisfactory scarring       prior_abx 197    12.0 Firth penalized logistic  1.0081  0.2483   4.0933 0.9910
+                          Unadjusted: Prior antibiotics                             Facial nerve weakness       prior_abx 274    52.0                 Logistic  3.9881  1.8549   8.5744 0.0004
+                            Adjusted: Prior antibiotics                             Facial nerve weakness       prior_abx 197    50.0 Firth penalized logistic  1.0046  0.4239   2.3808 0.9918
+                          Unadjusted: Prior antibiotics                                   Frey's syndrome       prior_abx 274     7.0 Firth penalized logistic  1.4966  0.3270   6.8489 0.6034
+                            Adjusted: Prior antibiotics                                   Frey's syndrome       prior_abx 197     6.0 Firth penalized logistic  0.5404  0.1135   2.5731 0.4395
+                        Unadjusted: Any prior treatment                                  Any complication       any_prior 277    91.0                 Logistic  7.9277  3.8701  16.2392 0.0000
+                          Adjusted: Any prior treatment                                  Any complication       any_prior 200    89.0                 Logistic  1.4383  0.5975   3.4623 0.4174
+                        Unadjusted: Any prior treatment                           Medication side effects       any_prior 277     9.0 Firth penalized logistic 11.6967  0.6645 205.9021 0.0928
+                          Adjusted: Any prior treatment                           Medication side effects       any_prior 200     9.0 Firth penalized logistic  2.9515  0.2054  42.4223 0.4261
+                        Unadjusted: Any prior treatment                                           Fistula       any_prior 277    24.0                 Logistic  4.5000  1.3077  15.4848 0.0171
+                          Adjusted: Any prior treatment                                           Fistula       any_prior 200    24.0 Firth penalized logistic  0.8717  0.2381   3.1916 0.8357
+                        Unadjusted: Any prior treatment                           Unsatisfactory scarring       any_prior 277    13.0                 Logistic  7.4356  0.9524  58.0506 0.0557
+                          Adjusted: Any prior treatment                           Unsatisfactory scarring       any_prior 200    12.0 Firth penalized logistic  1.3171  0.2358   7.3562 0.7537
+                        Unadjusted: Any prior treatment                             Facial nerve weakness       any_prior 277    52.0                 Logistic  5.7054  2.3411  13.9047 0.0001
+                          Adjusted: Any prior treatment                             Facial nerve weakness       any_prior 200    50.0 Firth penalized logistic  1.0629  0.3963   2.8509 0.9035
+                        Unadjusted: Any prior treatment                                   Frey's syndrome       any_prior 277     7.0 Firth penalized logistic  9.1246  0.5087 163.6725 0.1333
+                          Adjusted: Any prior treatment                                   Frey's syndrome       any_prior 200     6.0 Firth penalized logistic  2.2310  0.1459  34.1213 0.5642
+                Adjusted: biopsy + antibiotics together                                  Any complication    prior_biopsy 195    86.0                 Logistic  1.5200  0.7859   2.9399 0.2135
+                Adjusted: biopsy + antibiotics together                                  Any complication       prior_abx 195    86.0                 Logistic  1.0823  0.4842   2.4190 0.8472
+                  Adjusted: pathway vs primary excision                                  Any complication cat_biopsy_only 195    86.0                 Logistic  2.6628  0.3826  18.5329 0.3225
+                  Adjusted: pathway vs primary excision                                  Any complication    cat_abx_only 195    86.0                 Logistic  1.2343  0.4948   3.0790 0.6517
+                  Adjusted: pathway vs primary excision                                  Any complication        cat_both 195    86.0                 Logistic  1.7523  0.6425   4.7788 0.2731
+Adjusted: time to first complete excision (per 30 days)                                  Any complication       delay_30d 216    97.0                 Logistic  0.9839  0.9588   1.0096 0.2174
+       Adjusted: any prior treatment + time to excision                                  Any complication       any_prior 198    87.0                 Logistic  1.8311  0.7150   4.6894 0.2074
+       Adjusted: any prior treatment + time to excision                                  Any complication       delay_30d 198    87.0                 Logistic  0.9895  0.9606   1.0193 0.4859
+                                     Collinearity check Spearman: time to excision vs any prior treatment             rho 265     NaN                      NaN  0.5273     NaN      NaN 0.0000
 
 === ADJUSTED MODEL, ANY COMPLICATION: ALL TERMS ===
-                     Term   N  Events   Method     OR  CI low  CI high      p
-                any_prior 265    91.0 Logistic 5.9107  2.8361  12.3182 0.0000
-       parotid_first_exam 265    91.0 Logistic 2.1027  0.9879   4.4754 0.0538
-                     male 265    91.0 Logistic 0.7822  0.4421   1.3839 0.3988
-                age_years 265    91.0 Logistic 0.9597  0.8474   1.0868 0.5170
-skin_fistula_presentation 265    91.0 Logistic 1.9897  1.0111   3.9156 0.0464
+              Term   N  Events   Method     OR  CI low  CI high      p
+         any_prior 200    89.0 Logistic 1.4383  0.5975   3.4623 0.4174
+parotid_first_exam 200    89.0 Logistic 1.9776  0.9307   4.2021 0.0762
+              male 200    89.0 Logistic 0.8524  0.4661   1.5590 0.6042
+         age_years 200    89.0 Logistic 0.9259  0.8148   1.0522 0.2380
+      skin_fistula 200    89.0 Logistic 3.3202  1.5204   7.2506 0.0026
+    symptom_months 200    89.0 Logistic 1.0753  0.9462   1.2220 0.2660
 
 === SENSITIVITY ===
-                                                         Model   N  Events   Method     OR  CI low  CI high   p
-           Primary (05 rules; indeterminate/same-day excluded) 265      91 Logistic 5.9107  2.8361  12.3182 0.0
-S1: also count pre-operative antibiotics at the index excision 269      93 Logistic 6.5523  2.9472  14.5671 0.0
+                                                         Model   N  Events   Method     OR  CI low  CI high      p
+           Primary (05 rules; indeterminate/same-day excluded) 200      89 Logistic 1.4383  0.5975   3.4623 0.4174
+S1: also count pre-operative antibiotics at the index excision 204      91 Logistic 1.2364  0.4713   3.2433 0.6663
 
 === RECONCILIATION WITH 05 ===
 Patients in 05 complete-excision/follow-up cohort: 298 | in this script: 298

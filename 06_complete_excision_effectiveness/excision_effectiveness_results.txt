@@ -73,16 +73,14 @@ Odds ratio: 1.9226190476190477
 === DISEASE SEVERITY vs SUCCESS AND COMPLICATIONS ===
 lesion_dim1 available (US on/before first excision): 167 of 298
 Nodal-location count available (>=1 level on PE): 236 of 298
-Skin/fistula sources: symptoms___4/6, lymph_appear___6/7/8 (PE), im_us___5, im_ct___5, exc_skin=1 (excision).
-'Not documented' = none of these checked; unchecked boxes are not confirmed negatives.
-sx_fistula           26
-sx_skin              57
+Skin/fistula = symptoms___4/6 (original presentation) OR lymph_appear___6/7/8 (any physical exam).
+Imaging and exc_skin are NOT used. 'Not documented' = none checked (not a confirmed negative).
+symptoms___4         26
+symptoms___6         57
 lymph_appear___6    133
 lymph_appear___7     67
 lymph_appear___8    100
-im_us___5            25
-im_ct___5            46
-exc_skin            136
+Skin/fistula involved: 175 of 298
 
 Rates by severity group:
                        Measure                 Group         Outcome                     n (%; 95% CI)            p       Test
@@ -128,20 +126,20 @@ Number of nodal locations (PE)                   >=3        comp___4   13/42 (31
 Number of nodal locations (PE)                     1        comp___5      1/116 (0.9%; 95% CI 0.0-4.7) 1.739215e-02 Chi-square
 Number of nodal locations (PE)                     2        comp___5       2/78 (2.6%; 95% CI 0.3-9.0) 1.739215e-02 Chi-square
 Number of nodal locations (PE)                   >=3        comp___5      4/42 (9.5%; 95% CI 2.7-22.6) 1.739215e-02 Chi-square
-   Skin or fistula involvement        Not documented success_primary   33/40 (82.5%; 95% CI 67.2-92.7) 1.000000e+00     Fisher
-   Skin or fistula involvement Skin/fistula involved success_primary 152/185 (82.2%; 95% CI 75.9-87.4) 1.000000e+00     Fisher
-   Skin or fistula involvement        Not documented        any_comp      6/99 (6.1%; 95% CI 2.3-12.7) 8.347952e-15     Fisher
-   Skin or fistula involvement Skin/fistula involved        any_comp  96/199 (48.2%; 95% CI 41.1-55.4) 8.347952e-15     Fisher
-   Skin or fistula involvement        Not documented        comp___1       1/99 (1.0%; 95% CI 0.0-5.5) 2.803023e-01     Fisher
-   Skin or fistula involvement Skin/fistula involved        comp___1      8/199 (4.0%; 95% CI 1.8-7.8) 2.803023e-01     Fisher
-   Skin or fistula involvement        Not documented        comp___2       0/99 (0.0%; 95% CI 0.0-3.7) 7.572035e-07     Fisher
-   Skin or fistula involvement Skin/fistula involved        comp___2  34/199 (17.1%; 95% CI 12.1-23.0) 7.572035e-07     Fisher
-   Skin or fistula involvement        Not documented        comp___3       0/99 (0.0%; 95% CI 0.0-3.7) 5.856851e-03     Fisher
-   Skin or fistula involvement Skin/fistula involved        comp___3    13/199 (6.5%; 95% CI 3.5-10.9) 5.856851e-03     Fisher
-   Skin or fistula involvement        Not documented        comp___4      5/99 (5.1%; 95% CI 1.7-11.4) 2.023397e-05     Fisher
-   Skin or fistula involvement Skin/fistula involved        comp___4  48/199 (24.1%; 95% CI 18.4-30.7) 2.023397e-05     Fisher
-   Skin or fistula involvement        Not documented        comp___5       0/99 (0.0%; 95% CI 0.0-3.7) 9.984116e-02     Fisher
-   Skin or fistula involvement Skin/fistula involved        comp___5      7/199 (3.5%; 95% CI 1.4-7.1) 9.984116e-02     Fisher
+   Skin or fistula involvement        Not documented success_primary   43/53 (81.1%; 95% CI 68.0-90.6) 8.381270e-01     Fisher
+   Skin or fistula involvement Skin/fistula involved success_primary 142/172 (82.6%; 95% CI 76.0-87.9) 8.381270e-01     Fisher
+   Skin or fistula involvement        Not documented        any_comp    11/123 (8.9%; 95% CI 4.5-15.4) 8.641583e-16     Fisher
+   Skin or fistula involvement Skin/fistula involved        any_comp  91/175 (52.0%; 95% CI 44.3-59.6) 8.641583e-16     Fisher
+   Skin or fistula involvement        Not documented        comp___1      1/123 (0.8%; 95% CI 0.0-4.4) 8.627379e-02     Fisher
+   Skin or fistula involvement Skin/fistula involved        comp___1      8/175 (4.6%; 95% CI 2.0-8.8) 8.627379e-02     Fisher
+   Skin or fistula involvement        Not documented        comp___2      0/123 (0.0%; 95% CI 0.0-3.0) 5.681456e-09     Fisher
+   Skin or fistula involvement Skin/fistula involved        comp___2  34/175 (19.4%; 95% CI 13.8-26.1) 5.681456e-09     Fisher
+   Skin or fistula involvement        Not documented        comp___3      1/123 (0.8%; 95% CI 0.0-4.4) 1.758789e-02     Fisher
+   Skin or fistula involvement Skin/fistula involved        comp___3    12/175 (6.9%; 95% CI 3.6-11.7) 1.758789e-02     Fisher
+   Skin or fistula involvement        Not documented        comp___4     8/123 (6.5%; 95% CI 2.8-12.4) 1.164004e-05     Fisher
+   Skin or fistula involvement Skin/fistula involved        comp___4  45/175 (25.7%; 95% CI 19.4-32.9) 1.164004e-05     Fisher
+   Skin or fistula involvement        Not documented        comp___5      1/123 (0.8%; 95% CI 0.0-4.4) 2.459719e-01     Fisher
+   Skin or fistula involvement Skin/fistula involved        comp___5      6/175 (3.4%; 95% CI 1.3-7.3) 2.459719e-01     Fisher
 
 Continuous severity measures:
                   Measure         Outcome                                                          Group 1                                                         Group 0  p (Mann-Whitney)
