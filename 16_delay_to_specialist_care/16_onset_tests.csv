@@ -1,0 +1,4 @@
+comparison,groups_tested,group_names,Kruskal_Wallis_H,p_value,test
+onset_country,3,Belgium; Canada; United States,6.798888889161875,0.03339181581245171,
+onset_initial_physician,5,EM/Urgent Care; ENT; General surgery; Other; Pediatrics/Family Medicine,5.929336890490258,0.20448795315302734,
+onset_first_ENT_vs_referred,2,First seen by ENT; Referred,,0.5238637277245588,Mann-Whitney U

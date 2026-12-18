@@ -1,0 +1,9 @@
+Step,n,Interval (months),median,q1,q3,min,max,mean
+Eligible patient records,442.0,,,,,,,
+Valid physician->specialist delay,390.0,,,,,,,
+  excluded: priorsymp missing,88.0,,,,,,,
+Analyzable onset->specialist,302.0,,,,,,,
+,,,,,,,,
+,302.0,Symptom onset -> first physician (priorsymp),0.25,0.0,1.0,0.0,27.0,1.1195695364238412
+,302.0,First physician -> first ENT/ID,0.459958932238193,0.0,1.5359342915811087,0.0,49.18275154004107,1.5982158641228223
+,302.0,Symptom onset -> first ENT/ID (total),1.4128141683778233,0.6899383983572895,2.5790554414784395,0.0,76.18275154004107,2.717785400546664

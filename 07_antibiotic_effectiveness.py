@@ -3,13 +3,13 @@ Stats plan #5 (v3) - How effective are antibiotics?
 Pediatric cervicofacial NTM (REDCap raw export)
 
 Run (PowerShell):
-    cd "C:\\Users\\M338087.MFAD\\Atypical Myco\\Atypical_Myco_Analysis"
-    python 07_antibiotic_effectiveness.py
+    cd "C:\\Users\\M338087.MFAD\\OneDrive - Mayo Clinic\\Atypical_Myco_Analysis"
+    py 07_antibiotic_effectiveness.py
 
 Outputs go to folder "07_antibiotic_effectiveness" (created next to this script):
-    antibiotic_effectiveness_results.xlsx   (all tables, one sheet each)
-    antibiotic_effectiveness_results.txt    (console printout)
-    regimen_classification_review.csv      (every antibiotic instance + assigned class, for manual checking)
+    antibiotic_effectiveness_results.xlsx (all tables, one sheet each)
+    antibiotic_effectiveness_results.txt (console printout)
+    regimen_classification_review.csv (every antibiotic instance + assigned class, for manual checking)
     fig01 ... fig12 PNG files + fig03b_success_all_antibiotics.png
 
 ------------------------------------------------------------------------------------------
@@ -21,12 +21,12 @@ Before / after     : "later surgery" and "prior surgery" use int_dt when BOTH da
                      instance order is used only when a date is missing.
 Antibiotic course  : one interventionsmanagement instance with int_type = 2.
 Regimen class      : keyword classification of free-text int_abx_regimen
-                       NTM-directed : ONLY NTM-active drugs (macrolide, rifamycin, ethambutol,
-                                      INH, PZA, amikacin, fluoroquinolone, linezolid,
-                                      tigecycline, imipenem, clofazimine)
-                       Empiric      : ONLY non-NTM antibacterials (amoxicillin, augmentin,
-                                      cephalosporins, clindamycin, TMP-SMX, etc.)
-                       Mixed        : both
+                       NTM-directed   : ONLY NTM-active drugs (macrolide, rifamycin, ethambutol,
+                                        INH, PZA, amikacin, fluoroquinolone, linezolid,
+                                        tigecycline, imipenem, clofazimine)
+                       Empiric        : ONLY non-NTM antibacterials (amoxicillin, augmentin,
+                                        cephalosporins, clindamycin, TMP-SMX, etc.)
+                       Mixed          : both
                        Unclassifiable : blank or no recognized drug name
                      Sensitivity: azithromycin monotherapy re-classified as Empiric.
                      Manual corrections: put "regimen_class_overrides.csv" next to the script
@@ -50,6 +50,8 @@ INSTANCE-LEVEL ANALYSES (every antibiotic course among eligible patients)
   CIs: exact Clopper-Pearson (ignores clustering) AND patient-cluster bootstrap 95% CI.
   Model: GEE logistic regression (exchangeable, clustered by record_id).
   Fig 3b: course success for all antibiotic courses, each regimen class, and each drug.
+  Fig 12: instance success by intervention type, with antibiotics split into
+          NTM-directed/mixed vs empiric/unclassifiable courses.
 
 comp___1 (medication side effects) is recorded at last follow-up for ANY time during
 treatment and cannot be attributed to a specific course.
@@ -77,6 +79,7 @@ os.makedirs(OUTDIR, exist_ok=True)
 # ====================================================
 
 CLASSES = ["Empiric", "NTM-directed", "Mixed", "Unclassifiable"]
+NTM_CLASSES = ["NTM-directed", "Mixed"]          # used for the Fig 12 antibiotic split
 CLASS_COL = {"Empiric": "#DD8452", "NTM-directed": "#4C72B0", "Mixed": "#8172B3",
              "Unclassifiable": "#999999", "All": "#55A868"}
 INT_LABEL = {1: "Observation", 2: "Antibiotics", 3: "Incomplete excision/biopsy",
@@ -147,7 +150,7 @@ def cluster_boot_ci(df, ycol="inst_success", idcol="record_id", B=N_BOOT):
     s, c = agg["sum"].to_numpy(), agg["count"].to_numpy(); m = len(agg)
     if m < 2: return (np.nan, np.nan)
     idx = rng_boot.integers(0, m, size=(B, m))
-    props = s[idx].sum(1) / c[idx].sum(1)
+    props = s[idx].sum(axis=1) / c[idx].sum(axis=1)
     return np.percentile(props, 2.5)*100, np.percentile(props, 97.5)*100
 
 def inst_rate_row(label, df):
@@ -187,6 +190,7 @@ def stop_cat(text):
         if re.search(pat, t): return lbl
     return "Other"
 
+
 # ======================= LOAD =======================
 d = pd.read_csv(DATA, low_memory=False)
 d["record_id"] = d["record_id"].astype(str)
@@ -194,7 +198,7 @@ base = d[d["redcap_repeat_instrument"].isna()].drop_duplicates("record_id").copy
 n_all = len(base)
 if EXCLUDE_NONE_OF_ABOVE:
     inc = [c for c in base if c.startswith("inclusion_criteria___") and c != "inclusion_criteria___10"]
-    only_none = num(base["inclusion_criteria___10"]).eq(1) & base[inc].apply(num).fillna(0).sum(1).eq(0)
+    only_none = num(base["inclusion_criteria___10"]).eq(1) & base[inc].apply(num).fillna(0).sum(axis=1).eq(0)
     base = base[~only_none].copy()
 for c in ["followup", "persistent_disease", "comp___1", "time_res"]:
     base[c] = num(base[c])
@@ -297,7 +301,7 @@ p("\n" + "="*80 + "\nP1. FIRST-LINE ANTIBIOTICS (first intervention = antibiotic
 fa = abx[abx["seq"].eq(1)].set_index("record_id").join(
     pt[["followup", "persistent_disease", "comp___1", "n_interventions", "any_surgery"]])
 flow_rows += [("First intervention = antibiotics", len(fa)),
-              ("  ...with followup = 1", int(fa["followup"].eq(1).sum()))]
+              ("   ...with followup = 1", int(fa["followup"].eq(1).sum()))]
 fa_fu = fa[fa["followup"].eq(1)].copy()
 fa_fu["course_success"] = fa_fu["txfail"].map({0: 1.0, 1: 0.0})
 fa_fu["composite_success"] = composite(fa_fu["txfail"], fa_fu["persistent_disease"])
@@ -335,7 +339,7 @@ ao = pt[pt["all_abx"]].copy()
 ao["last_txfail"] = last_abx["txfail"]
 ao["ever_ntm"] = abx.groupby("record_id")["regimen_class"].apply(lambda s: s.isin(["NTM-directed", "Mixed"]).any())
 flow_rows += [("Antibiotic-only treatment (all interventions abx)", len(ao)),
-              ("  ...with followup = 1", int(ao["followup"].eq(1).sum()))]
+              ("   ...with followup = 1", int(ao["followup"].eq(1).sum()))]
 ao_fu = ao[ao["followup"].eq(1)].copy()
 ao_fu["success"] = composite(ao_fu["last_txfail"], ao_fu["persistent_disease"])
 rows = [rate_row("All antibiotic-only patients", ao_fu["success"]),
@@ -503,8 +507,23 @@ for c, lbl in spec_cols.items():
                  "%": round(k/len(failed)*100, 1) if len(failed) else np.nan})
 fail_spec = pd.DataFrame(rows); p("\nFailure types among failed antibiotic courses:"); p(fail_spec.to_string(index=False))
 
-all_types = pd.DataFrame([inst_rate_row(lbl, iv[iv["int_type"].eq(t)]) for t, lbl in INT_LABEL.items()])
-p("\nInstance-level success (txfail=0) for ALL intervention types:"); p(all_types.to_string(index=False))
+# ---- ALL INTERVENTION TYPES (Fig 12): antibiotics split into NTM-directed/mixed vs other ----
+ABX_NTM_LBL = "Antibiotics: NTM-directed/mixed"
+ABX_OTH_LBL = "Antibiotics: empiric/unclassifiable"
+rows = []
+for t, lbl in INT_LABEL.items():
+    if t == 2:
+        a_ = iv[iv["int_type"].eq(2)]
+        rows.append(inst_rate_row(ABX_NTM_LBL, a_[a_["regimen_class"].isin(NTM_CLASSES)]))
+        rows.append(inst_rate_row(ABX_OTH_LBL, a_[~a_["regimen_class"].isin(NTM_CLASSES)]))
+    else:
+        rows.append(inst_rate_row(lbl, iv[iv["int_type"].eq(t)]))
+all_types = pd.DataFrame(rows)
+all_types_abx_total = inst_rate_row("Antibiotics: all courses (reference)", iv[iv["int_type"].eq(2)])
+p("\nInstance-level success (txfail=0) for ALL intervention types (antibiotics split by regimen class):")
+p(all_types.to_string(index=False))
+p("Antibiotics combined (not plotted in Fig 12): " +
+  f"{all_types_abx_total['Success n']}/{all_types_abx_total['Evaluable courses']} ({all_types_abx_total['Success %']}%)")
 
 # ======================= FIG 3b TABLES =======================
 p("\n" + "="*80 + "\nFIG 3b. COURSE SUCCESS (txfail=0) FOR ALL ANTIBIOTIC TYPES\n" + "="*80)
@@ -532,7 +551,7 @@ p("\n=== COHORT COUNTS ===\n" + flow.to_string(index=False))
 # ======================= FIGURES =======================
 plt.rcParams.update({"font.size": 10, "axes.spines.top": False, "axes.spines.right": False})
 def save(fig, name):
-    fig.tight_layout(); fig.savefig(os.path.join(OUTDIR, name), dpi=300); plt.close(fig); print(f"  saved {name}")
+    fig.tight_layout(); fig.savefig(os.path.join(OUTDIR, name), dpi=300); plt.close(fig); print(f" saved {name}")
 
 def bar_ci(ax, labels, pcts, lows, highs, ks, ns, colors, xlabel):
     labels = list(labels); y = np.arange(len(labels))
@@ -678,12 +697,16 @@ for i, v in enumerate(sc_.values): ax.text(v, i, f" {v}", va="center")
 ax.set_xlabel("Courses stopped early (n)"); ax.set_title(f"Reasons antibiotics were stopped early (N={len(stops)} courses)")
 save(fig, "fig11_stop_reasons.png")
 
-# Fig 12
-fig, ax = plt.subplots(figsize=(8, 3.2))
+# Fig 12: every intervention type, antibiotics split into NTM-directed/mixed vs empiric/unclassifiable
+FIG12_COL = {"Observation": "#CCB974", ABX_NTM_LBL: CLASS_COL["NTM-directed"], ABX_OTH_LBL: CLASS_COL["Empiric"],
+             "Incomplete excision/biopsy": "#8172B3", "Complete excision": "#55A868"}
+fig, ax = plt.subplots(figsize=(8.5, 3.6))
 bar_ci(ax, all_types["Group"], all_types["Success %"], all_types["Cluster-bootstrap CI low"],
        all_types["Cluster-bootstrap CI high"], all_types["Success n"], all_types["Evaluable courses"],
-       ["#CCB974", "#DD8452", "#8172B3", "#4C72B0"], "Instance success (txfail=0), %, cluster-bootstrap 95% CI")
-ax.set_title("Instance level: success of every intervention, by intervention type")
+       [FIG12_COL.get(gr, "#777777") for gr in all_types["Group"]],
+       "Instance success (txfail=0), %, cluster-bootstrap 95% CI")
+ax.set_title("Instance level: success of every intervention, by intervention type\n"
+             "(antibiotics split by regimen class; mixed regimens counted as NTM-directed)")
 save(fig, "fig12_instance_success_all_types.png")
 
 # ======================= SAVE =======================
@@ -701,6 +724,7 @@ patient_list["antibiotic_only_success"] = ao_fu["success"]
 patient_list["ntm_index_course_success"] = nt["inst_success"]
 patient_list["ntm_cured_no_later_surgery"] = nt["cured_no_later_surgery"]
 
+all_types_xlsx = pd.concat([all_types, pd.DataFrame([all_types_abx_total])], ignore_index=True)
 notes = pd.DataFrame({"Note": [l.strip() for l in __doc__.strip().splitlines() if l.strip()]})
 with pd.ExcelWriter(os.path.join(OUTDIR, "antibiotic_effectiveness_results.xlsx")) as w:
     for name, df_, idx_ in [
@@ -713,7 +737,7 @@ with pd.ExcelWriter(os.path.join(OUTDIR, "antibiotic_effectiveness_results.xlsx"
         ("Drugs mentioned", reg_counts, False), ("Instance success", inst, False),
         ("Instance GEE", gee_tab, False), ("After failed course", after_fail, True),
         ("After successful course", after_succ, True), ("Failure types", fail_spec, False),
-        ("All intervention types", all_types, False), ("Regimen review", review, False),
+        ("All intervention types", all_types_xlsx, False), ("Regimen review", review, False),
         ("Patient list", patient_list.reset_index(), False), ("Definitions", notes, False)]:
         df_.to_excel(w, sheet_name=name[:31], index=idx_)
 with open(os.path.join(OUTDIR, "antibiotic_effectiveness_results.txt"), "w", encoding="utf-8") as f:
