@@ -1,0 +1,110 @@
+Records (non-repeating rows): 446
+Excluded 'None of the above' only: 4
+
+Primary: index procedure by group, with earlier surgery of any type (all patients, before follow-up filter):
+                        n  earlier_surgery
+group                                     
+Complete excision     307               37
+Incision & curettage   21                2
+Incision & drainage    51                4
+
+=== COHORT ===
+                                                    Step   n
+                                       Eligible patients 442
+PRIMARY: had >=1 CE, I&C, or I&D (one group per patient) 379
+            ...of whom had an earlier surgery (included)  43
+                                         ...followup = 1 330
+             Excluded: txfail missing on index procedure  75
+                                    Analyzable (primary) 255
+   SECONDARY: patient-procedure entries (CE + I&C + I&D) 423
+                                         Unique patients 379
+                  Patients in >1 group (counted in each)  43
+                            ...entries with followup = 1 373
+             Excluded: txfail missing on index procedure  76
+                          Analyzable entries (secondary) 297
+Primary: first CE/I&C/I&D received: Complete excision n=189 (earlier surgery 33); Incision & curettage n=19 (earlier surgery 2); Incision & drainage n=47 (earlier surgery 4)
+Secondary: every procedure received (overlapping): Complete excision n=225 (earlier surgery 69); Incision & curettage n=21 (earlier surgery 4); Incision & drainage n=51 (earlier surgery 8)
+
+==========================================================================================
+PRIMARY: FIRST CE/I&C/I&D RECEIVED
+==========================================================================================
+
+--- Treatment success (txfail=0 AND no persistent disease) ---
+               Group                     n (%; 95% CI)  Not evaluable
+   Complete excision 159/189 (84.1%; 95% CI 78.1-89.0)              0
+Incision & curettage    9/19 (47.4%; 95% CI 24.4-71.1)              0
+ Incision & drainage   10/47 (21.3%; 95% CI 10.7-35.7)              0
+Overall 3-group: exact MC p=<0.001 (chi-square p=<0.001)
+  Incision & curettage vs Complete excision: OR 0.17 (0.06-0.45); Fisher p=<0.001 (Holm 0.001)
+  Incision & drainage vs Complete excision: OR 0.05 (0.02-0.11); Fisher p=<0.001 (Holm <0.001)
+  Incision & drainage vs Incision & curettage: OR 0.30 (0.10-0.94); Fisher p=0.069 (Holm 0.069)
+
+--- Index procedure not failed (txfail=0) ---
+               Group                     n (%; 95% CI)  Not evaluable
+   Complete excision 165/189 (87.3%; 95% CI 81.7-91.7)              0
+Incision & curettage   10/19 (52.6%; 95% CI 28.9-75.6)              0
+ Incision & drainage   10/47 (21.3%; 95% CI 10.7-35.7)              0
+Overall 3-group: exact MC p=<0.001 (chi-square p=<0.001)
+  Incision & curettage vs Complete excision: OR 0.16 (0.06-0.44); Fisher p=<0.001 (Holm 0.001)
+  Incision & drainage vs Complete excision: OR 0.04 (0.02-0.09); Fisher p=<0.001 (Holm <0.001)
+  Incision & drainage vs Incision & curettage: OR 0.24 (0.08-0.76); Fisher p=0.018 (Holm 0.018)
+
+--- Re-intervention (txfail_done=2) ---
+               Group                   n (%; 95% CI)  Not evaluable
+   Complete excision  18/189 (9.5%; 95% CI 5.7-14.6)              0
+Incision & curettage  9/19 (47.4%; 95% CI 24.4-71.1)              0
+ Incision & drainage 36/47 (76.6%; 95% CI 62.0-87.7)              0
+Overall 3-group: exact MC p=<0.001 (chi-square p=<0.001)
+  Incision & curettage vs Complete excision: OR 8.55 (3.07-23.79); Fisher p=<0.001 (Holm <0.001)
+  Incision & drainage vs Complete excision: OR 31.09 (13.53-71.43); Fisher p=<0.001 (Holm <0.001)
+  Incision & drainage vs Incision & curettage: OR 3.64 (1.18-11.21); Fisher p=0.039 (Holm 0.039)
+
+Reasons for non-success:
+               Group  txfail=1 only  persistent_disease=1 only  Both
+   Complete excision             17                          6     7
+Incision & curettage              8                          1     1
+ Incision & drainage             32                          0     5
+
+==========================================================================================
+SECONDARY: EVERY PROCEDURE RECEIVED (OVERLAPPING)
+==========================================================================================
+
+--- Treatment success (txfail=0 AND no persistent disease) ---
+               Group                     n (%; 95% CI)  Not evaluable
+   Complete excision 187/225 (83.1%; 95% CI 77.6-87.8)              0
+Incision & curettage    9/21 (42.9%; 95% CI 21.8-66.0)              0
+ Incision & drainage   11/51 (21.6%; 95% CI 11.3-35.3)              0
+Overall 3-group: exact MC p=<0.001 (chi-square p=<0.001)
+  Incision & curettage vs Complete excision: OR 0.15 (0.06-0.39); Fisher p=<0.001 (Holm <0.001)
+  Incision & drainage vs Complete excision: OR 0.06 (0.03-0.12); Fisher p=<0.001 (Holm <0.001)
+  Incision & drainage vs Incision & curettage: OR 0.37 (0.12-1.09); Fisher p=0.086 (Holm 0.086)
+
+--- Index procedure not failed (txfail=0) ---
+               Group                     n (%; 95% CI)  Not evaluable
+   Complete excision 196/225 (87.1%; 95% CI 82.0-91.2)              0
+Incision & curettage   10/21 (47.6%; 95% CI 25.7-70.2)              0
+ Incision & drainage   11/51 (21.6%; 95% CI 11.3-35.3)              0
+Overall 3-group: exact MC p=<0.001 (chi-square p=<0.001)
+  Incision & curettage vs Complete excision: OR 0.13 (0.05-0.34); Fisher p=<0.001 (Holm <0.001)
+  Incision & drainage vs Complete excision: OR 0.04 (0.02-0.09); Fisher p=<0.001 (Holm <0.001)
+  Incision & drainage vs Incision & curettage: OR 0.30 (0.10-0.90); Fisher p=0.044 (Holm 0.044)
+
+--- Re-intervention (txfail_done=2) ---
+               Group                   n (%; 95% CI)  Not evaluable
+   Complete excision  21/224 (9.4%; 95% CI 5.9-14.0)              1
+Incision & curettage 11/21 (52.4%; 95% CI 29.8-74.3)              0
+ Incision & drainage 39/51 (76.5%; 95% CI 62.5-87.2)              0
+Overall 3-group: exact MC p=<0.001 (chi-square p=<0.001)
+  Incision & curettage vs Complete excision: OR 10.63 (4.04-27.97); Fisher p=<0.001 (Holm <0.001)
+  Incision & drainage vs Complete excision: OR 31.42 (14.29-69.07); Fisher p=<0.001 (Holm <0.001)
+  Incision & drainage vs Incision & curettage: OR 2.95 (1.01-8.64); Fisher p=0.054 (Holm 0.054)
+
+Reasons for non-success:
+               Group  txfail=1 only  persistent_disease=1 only  Both
+   Complete excision             22                          9     7
+Incision & curettage              9                          1     2
+ Incision & drainage             35                          0     5
+
+OR = odds of the outcome in the first group vs the second. OR < 1 for success = lower success.
+Comparisons are unadjusted; procedure choice reflects presentation (confounding by indication).
+No patients excluded for previous surgery. Secondary groups overlap; its p-values assume independence (approximate).

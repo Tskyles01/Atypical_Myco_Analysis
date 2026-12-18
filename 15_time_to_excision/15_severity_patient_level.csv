@@ -1,0 +1,510 @@
+record_id,time_res,fistula,skin,skin_fistula,n_features,sev4,sev2,src_symptoms___4,src_symptoms___6,src_lymph_appear___6,src_lymph_appear___7,src_lymph_appear___8,cohort
+10,0.8,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,A. Complete-excision cohort (this script)
+11,7.5,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,A. Complete-excision cohort (this script)
+12,0.4,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+15,3.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,A. Complete-excision cohort (this script)
+17,2.75,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,A. Complete-excision cohort (this script)
+18,3.25,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,A. Complete-excision cohort (this script)
+19,0.6,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,A. Complete-excision cohort (this script)
+2,10.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,0,0,1,A. Complete-excision cohort (this script)
+20,2.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+4,38.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,0,1,1,1,A. Complete-excision cohort (this script)
+5,1.5,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,A. Complete-excision cohort (this script)
+6224-1,0.75,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6224-10,7.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,A. Complete-excision cohort (this script)
+6224-100,4.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,0,0,1,A. Complete-excision cohort (this script)
+6224-101,1.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,A. Complete-excision cohort (this script)
+6224-103,3.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6224-105,10.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,0,0,1,A. Complete-excision cohort (this script)
+6224-106,4.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,A. Complete-excision cohort (this script)
+6224-107,2.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6224-108,1.9,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,A. Complete-excision cohort (this script)
+6224-109,2.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,A. Complete-excision cohort (this script)
+6224-11,0.75,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6224-110,5.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6224-111,2.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6224-112,1.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,1,A. Complete-excision cohort (this script)
+6224-113,2.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6224-114,3.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,0,1,1,A. Complete-excision cohort (this script)
+6224-115,2.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6224-116,2.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6224-117,1.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,A. Complete-excision cohort (this script)
+6224-12,0.75,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6224-13,2.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,0,A. Complete-excision cohort (this script)
+6224-15,1.25,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6224-2,7.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,A. Complete-excision cohort (this script)
+6224-20,6.75,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,A. Complete-excision cohort (this script)
+6224-22,28.5,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,A. Complete-excision cohort (this script)
+6224-23,1.75,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,A. Complete-excision cohort (this script)
+6224-24,4.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,A. Complete-excision cohort (this script)
+6224-25,1.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,A. Complete-excision cohort (this script)
+6224-27,2.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6224-28,1.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,A. Complete-excision cohort (this script)
+6224-29,3.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,1,1,1,0,A. Complete-excision cohort (this script)
+6224-3,3.4,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6224-30,13.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,A. Complete-excision cohort (this script)
+6224-32,13.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,A. Complete-excision cohort (this script)
+6224-33,1.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6224-34,2.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6224-35,1.47,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6224-36,3.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,A. Complete-excision cohort (this script)
+6224-37,0.5,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6224-38,3.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6224-39,29.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,0,A. Complete-excision cohort (this script)
+6224-4,2.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6224-40,3.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,A. Complete-excision cohort (this script)
+6224-41,6.3,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6224-43,1.75,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6224-44,1.5,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6224-46,2.5,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6224-47,0.93,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6224-50,5.75,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,A. Complete-excision cohort (this script)
+6224-51,1.1,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6224-52,5.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,A. Complete-excision cohort (this script)
+6224-53,2.0,1.0,0.0,1.0,1.0,Fistula only,Skin and/or fistula,1,0,0,1,0,A. Complete-excision cohort (this script)
+6224-54,2.27,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,A. Complete-excision cohort (this script)
+6224-55,1.77,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6224-58,0.75,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6224-6,3.5,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,A. Complete-excision cohort (this script)
+6224-60,1.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6224-61,1.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,A. Complete-excision cohort (this script)
+6224-62,0.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,A. Complete-excision cohort (this script)
+6224-63,1.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,A. Complete-excision cohort (this script)
+6224-64,65.75,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,A. Complete-excision cohort (this script)
+6224-67,7.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6224-68,30.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6224-69,6.17,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,A. Complete-excision cohort (this script)
+6224-7,1.75,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6224-72,0.75,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,0,A. Complete-excision cohort (this script)
+6224-75,3.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6224-78,3.4,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6224-79,1.75,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6224-8,2.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,1,A. Complete-excision cohort (this script)
+6224-82,1.5,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6224-83,4.75,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,A. Complete-excision cohort (this script)
+6224-88,7.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,A. Complete-excision cohort (this script)
+6224-9,2.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6224-94,3.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,A. Complete-excision cohort (this script)
+6224-98,2.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,A. Complete-excision cohort (this script)
+6224-99,1.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,A. Complete-excision cohort (this script)
+6228-4,2.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,0,A. Complete-excision cohort (this script)
+6228-5,5.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,1,1,1,1,A. Complete-excision cohort (this script)
+6229-10,1.5,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,0,1,1,A. Complete-excision cohort (this script)
+6229-100,3.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,0,1,1,A. Complete-excision cohort (this script)
+6229-103,8.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,1,0,1,1,A. Complete-excision cohort (this script)
+6229-104,0.7,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,0,A. Complete-excision cohort (this script)
+6229-105,1.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6229-106,0.23,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6229-107,2.33,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,0,A. Complete-excision cohort (this script)
+6229-108,2.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6229-11,4.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,1,0,1,A. Complete-excision cohort (this script)
+6229-110,1.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,A. Complete-excision cohort (this script)
+6229-111,0.17,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,A. Complete-excision cohort (this script)
+6229-13,9.5,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,1,0,0,A. Complete-excision cohort (this script)
+6229-14,18.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,0,0,1,A. Complete-excision cohort (this script)
+6229-15,2.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,A. Complete-excision cohort (this script)
+6229-16,2.5,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,0,0,1,A. Complete-excision cohort (this script)
+6229-2,1.75,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,0,0,1,A. Complete-excision cohort (this script)
+6229-20,1.8,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,A. Complete-excision cohort (this script)
+6229-21,6.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,1,0,0,A. Complete-excision cohort (this script)
+6229-22,4.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,0,0,1,A. Complete-excision cohort (this script)
+6229-24,3.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,A. Complete-excision cohort (this script)
+6229-25,5.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,0,0,1,A. Complete-excision cohort (this script)
+6229-26,8.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,0,0,1,A. Complete-excision cohort (this script)
+6229-27,11.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6229-28,8.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,1,1,1,A. Complete-excision cohort (this script)
+6229-3,5.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6229-31,13.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6229-32,0.7,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6229-36,6.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,1,1,0,A. Complete-excision cohort (this script)
+6229-37,17.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,1,0,1,A. Complete-excision cohort (this script)
+6229-39,24.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6229-4,2.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,0,0,0,1,A. Complete-excision cohort (this script)
+6229-40,10.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,0,0,1,A. Complete-excision cohort (this script)
+6229-42,2.6,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,1,A. Complete-excision cohort (this script)
+6229-43,1.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6229-44,2.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6229-45,7.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,A. Complete-excision cohort (this script)
+6229-48,3.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,A. Complete-excision cohort (this script)
+6229-49,1.033,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6229-50,5.1,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6229-51,3.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,1,A. Complete-excision cohort (this script)
+6229-52,1.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6229-53,1.1,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6229-54,4.63,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,A. Complete-excision cohort (this script)
+6229-55,2.77,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6229-62,4.83,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6229-63,1.9,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,A. Complete-excision cohort (this script)
+6229-64,2.9,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,1,A. Complete-excision cohort (this script)
+6229-67,2.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6229-68,10.23,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,A. Complete-excision cohort (this script)
+6229-69,1.23,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6229-7,35.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,1,1,1,A. Complete-excision cohort (this script)
+6229-70,15.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,A. Complete-excision cohort (this script)
+6229-72,6.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,A. Complete-excision cohort (this script)
+6229-74,1.63,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6229-75,2.66,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6229-78,1.5,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6229-79,4.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,1,A. Complete-excision cohort (this script)
+6229-80,1.5,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6229-83,1.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,A. Complete-excision cohort (this script)
+6229-86,3.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,0,0,1,A. Complete-excision cohort (this script)
+6229-87,2.5,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,1,1,1,A. Complete-excision cohort (this script)
+6229-88,13.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,A. Complete-excision cohort (this script)
+6229-89,1.5,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,1,0,1,1,A. Complete-excision cohort (this script)
+6229-9,59.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,0,1,1,0,A. Complete-excision cohort (this script)
+6229-90,2.5,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,1,1,1,1,A. Complete-excision cohort (this script)
+6229-92,23.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6229-93,12.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,0,1,1,A. Complete-excision cohort (this script)
+6229-95,3.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,1,1,1,0,A. Complete-excision cohort (this script)
+6229-96,3.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,0,0,1,A. Complete-excision cohort (this script)
+6229-98,1.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6229-99,2.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6230-12,4.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6230-13,2.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6230-15,6.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6230-19,4.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6230-20,2.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6230-21,12.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,A. Complete-excision cohort (this script)
+6230-22,6.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6230-23,1.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6230-24,3.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6230-27,3.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6230-30,3.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6230-32,5.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6230-39,1.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6230-4,2.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6233-11,13.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,1,A. Complete-excision cohort (this script)
+6233-13,11.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,1,A. Complete-excision cohort (this script)
+6233-15,5.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6233-16,2.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6233-17,3.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,A. Complete-excision cohort (this script)
+6233-2,2.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,1,1,1,1,A. Complete-excision cohort (this script)
+6233-22,1.25,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,A. Complete-excision cohort (this script)
+6233-26,3.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6233-30,8.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,1,0,1,A. Complete-excision cohort (this script)
+6233-4,2.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6233-6,2.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,1,1,0,A. Complete-excision cohort (this script)
+6591-1,4.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,A. Complete-excision cohort (this script)
+6591-11,3.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,A. Complete-excision cohort (this script)
+6591-12,4.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,0,0,1,A. Complete-excision cohort (this script)
+6591-13,10.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6591-14,14.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6591-15,7.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,1,1,1,A. Complete-excision cohort (this script)
+6591-16,8.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,A. Complete-excision cohort (this script)
+6591-17,4.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,A. Complete-excision cohort (this script)
+6591-18,7.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,0,1,1,1,A. Complete-excision cohort (this script)
+6591-19,3.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,A. Complete-excision cohort (this script)
+6591-2,3.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,0,0,1,1,A. Complete-excision cohort (this script)
+6591-20,6.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,0,A. Complete-excision cohort (this script)
+6591-21,10.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,1,1,1,1,A. Complete-excision cohort (this script)
+6591-22,4.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,1,1,1,1,A. Complete-excision cohort (this script)
+6591-25,3.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,A. Complete-excision cohort (this script)
+6591-26,20.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,0,A. Complete-excision cohort (this script)
+6591-27,11.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,A. Complete-excision cohort (this script)
+6591-29,111.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,1,A. Complete-excision cohort (this script)
+6591-3,1.5,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,0,0,1,1,A. Complete-excision cohort (this script)
+6591-30,2.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,A. Complete-excision cohort (this script)
+6591-31,7.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,A. Complete-excision cohort (this script)
+6591-33,6.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,A. Complete-excision cohort (this script)
+6591-4,12.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,1,1,1,0,A. Complete-excision cohort (this script)
+6591-5,14.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,0,1,1,0,A. Complete-excision cohort (this script)
+6591-7,10.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+6591-8,9.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,A. Complete-excision cohort (this script)
+7,2.1,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,A. Complete-excision cohort (this script)
+8,3.5,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,1,1,1,0,A. Complete-excision cohort (this script)
+2,10.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,0,0,1,B. All eligible patients
+3,108.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,1,B. All eligible patients
+4,38.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,0,1,1,1,B. All eligible patients
+5,1.5,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,B. All eligible patients
+7,2.1,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+8,3.5,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,1,1,1,0,B. All eligible patients
+10,0.8,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,B. All eligible patients
+11,7.5,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,B. All eligible patients
+12,0.4,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+15,3.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,B. All eligible patients
+17,2.75,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,B. All eligible patients
+18,3.25,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,B. All eligible patients
+19,0.6,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,B. All eligible patients
+20,2.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6224-1,0.75,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6224-2,7.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,B. All eligible patients
+6224-3,3.4,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6224-4,2.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6224-6,3.5,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,B. All eligible patients
+6224-7,1.75,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6224-8,2.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,1,B. All eligible patients
+6224-9,2.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6224-10,7.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,B. All eligible patients
+6224-11,0.75,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6224-12,0.75,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6224-13,2.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,0,B. All eligible patients
+6224-15,1.25,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6224-16,3.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,B. All eligible patients
+6224-20,6.75,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,B. All eligible patients
+6224-21,16.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6224-22,28.5,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,B. All eligible patients
+6224-23,1.75,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,B. All eligible patients
+6224-24,4.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,B. All eligible patients
+6224-25,1.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,B. All eligible patients
+6224-27,2.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6224-28,1.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,B. All eligible patients
+6224-29,3.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,1,1,1,0,B. All eligible patients
+6224-30,13.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,B. All eligible patients
+6224-31,11.5,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6224-32,13.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,B. All eligible patients
+6224-33,1.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6224-34,2.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6224-35,1.47,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6224-36,3.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,B. All eligible patients
+6224-37,0.5,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6224-38,3.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6224-39,29.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,0,B. All eligible patients
+6224-40,3.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,B. All eligible patients
+6224-41,6.3,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6224-43,1.75,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6224-44,1.5,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6224-45,15.3,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6224-46,2.5,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6224-47,0.93,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6224-50,5.75,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,B. All eligible patients
+6224-51,1.1,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6224-52,5.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,B. All eligible patients
+6224-53,2.0,1.0,0.0,1.0,1.0,Fistula only,Skin and/or fistula,1,0,0,1,0,B. All eligible patients
+6224-54,2.27,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,B. All eligible patients
+6224-55,1.77,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6224-56,2.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6224-58,0.75,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6224-60,1.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6224-61,1.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,B. All eligible patients
+6224-62,0.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,B. All eligible patients
+6224-63,1.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,B. All eligible patients
+6224-64,65.75,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,B. All eligible patients
+6224-67,7.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6224-68,30.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6224-69,6.17,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,B. All eligible patients
+6224-70,4.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6224-71,4.75,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6224-72,0.75,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,0,B. All eligible patients
+6224-73,1.25,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6224-75,3.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6224-76,2.75,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,1,B. All eligible patients
+6224-77,7.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6224-78,3.4,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6224-79,1.75,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6224-80,5.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,B. All eligible patients
+6224-81,0.4,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6224-82,1.5,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6224-83,4.75,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,B. All eligible patients
+6224-85,2.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6224-87,3.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,B. All eligible patients
+6224-88,7.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,B. All eligible patients
+6224-89,2.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6224-90,9.6,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,B. All eligible patients
+6224-91,16.5,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6224-92,6.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,B. All eligible patients
+6224-93,0.5,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6224-94,3.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,B. All eligible patients
+6224-95,14.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6224-96,2.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,B. All eligible patients
+6224-97,13.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6224-98,2.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,B. All eligible patients
+6224-99,1.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,B. All eligible patients
+6224-100,4.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,0,0,1,B. All eligible patients
+6224-101,1.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,B. All eligible patients
+6224-102,4.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,B. All eligible patients
+6224-103,3.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6224-105,10.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,0,0,1,B. All eligible patients
+6224-106,4.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,B. All eligible patients
+6224-107,2.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6224-108,1.9,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,B. All eligible patients
+6224-109,2.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,B. All eligible patients
+6224-110,5.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6224-111,2.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6224-112,1.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,1,B. All eligible patients
+6224-113,2.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6224-114,3.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,0,1,1,B. All eligible patients
+6224-115,2.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6224-116,2.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6224-117,1.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,B. All eligible patients
+6224-122,1.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,B. All eligible patients
+6224-123,9.3,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,1,B. All eligible patients
+6228-2,4.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6228-4,2.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,0,B. All eligible patients
+6228-5,5.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,1,1,1,1,B. All eligible patients
+6228-6,42.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6228-7,7.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6228-9,8.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,B. All eligible patients
+6228-10,23.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,B. All eligible patients
+6229-2,1.75,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,0,0,1,B. All eligible patients
+6229-3,5.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6229-4,2.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,0,0,0,1,B. All eligible patients
+6229-5,0.47,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6229-7,35.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,1,1,1,B. All eligible patients
+6229-8,37.1,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6229-9,59.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,0,1,1,0,B. All eligible patients
+6229-10,1.5,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,0,1,1,B. All eligible patients
+6229-11,4.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,1,0,1,B. All eligible patients
+6229-12,6.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6229-13,9.5,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,1,0,0,B. All eligible patients
+6229-14,18.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,0,0,1,B. All eligible patients
+6229-15,2.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,B. All eligible patients
+6229-16,2.5,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,0,0,1,B. All eligible patients
+6229-18,4.5,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,1,1,1,B. All eligible patients
+6229-19,3.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,B. All eligible patients
+6229-20,1.8,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,B. All eligible patients
+6229-21,6.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,1,0,0,B. All eligible patients
+6229-22,4.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,0,0,1,B. All eligible patients
+6229-23,60.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,0,0,1,B. All eligible patients
+6229-24,3.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,B. All eligible patients
+6229-25,5.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,0,0,1,B. All eligible patients
+6229-26,8.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,0,0,1,B. All eligible patients
+6229-27,11.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6229-28,8.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,1,1,1,B. All eligible patients
+6229-29,2.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,B. All eligible patients
+6229-30,20.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,0,1,1,1,B. All eligible patients
+6229-31,13.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6229-32,0.7,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6229-34,10.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,1,0,0,B. All eligible patients
+6229-36,6.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,1,1,0,B. All eligible patients
+6229-37,17.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,1,0,1,B. All eligible patients
+6229-38,9.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,B. All eligible patients
+6229-39,24.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6229-40,10.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,0,0,1,B. All eligible patients
+6229-41,11.5,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,0,1,1,B. All eligible patients
+6229-42,2.6,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,1,B. All eligible patients
+6229-43,1.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6229-44,2.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6229-45,7.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,B. All eligible patients
+6229-47,6.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,B. All eligible patients
+6229-48,3.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,B. All eligible patients
+6229-49,1.033,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6229-50,5.1,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6229-51,3.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,1,B. All eligible patients
+6229-52,1.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6229-53,1.1,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6229-54,4.63,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,B. All eligible patients
+6229-55,2.77,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6229-56,9.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,B. All eligible patients
+6229-57,1.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6229-59,3.33,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6229-60,2.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,B. All eligible patients
+6229-61,2.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,B. All eligible patients
+6229-62,4.83,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6229-63,1.9,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,B. All eligible patients
+6229-64,2.9,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,1,B. All eligible patients
+6229-65,0.47,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6229-66,3.1,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,B. All eligible patients
+6229-67,2.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6229-68,10.23,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,B. All eligible patients
+6229-69,1.23,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6229-70,15.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,B. All eligible patients
+6229-71,6.7,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,1,B. All eligible patients
+6229-72,6.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,B. All eligible patients
+6229-73,3.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6229-74,1.63,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6229-75,2.66,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6229-77,2.5,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6229-78,1.5,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6229-79,4.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,1,B. All eligible patients
+6229-80,1.5,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6229-81,5.3,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6229-82,1.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,B. All eligible patients
+6229-83,1.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,B. All eligible patients
+6229-84,2.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,1,B. All eligible patients
+6229-85,2.75,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,0,0,1,B. All eligible patients
+6229-86,3.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,0,0,1,B. All eligible patients
+6229-87,2.5,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,1,1,1,B. All eligible patients
+6229-88,13.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,B. All eligible patients
+6229-89,1.5,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,1,0,1,1,B. All eligible patients
+6229-90,2.5,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,1,1,1,1,B. All eligible patients
+6229-91,0.2,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6229-92,23.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6229-93,12.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,0,1,1,B. All eligible patients
+6229-95,3.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,1,1,1,0,B. All eligible patients
+6229-96,3.5,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,0,0,1,B. All eligible patients
+6229-97,1.75,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,1,1,1,B. All eligible patients
+6229-98,1.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6229-99,2.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6229-100,3.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,0,1,1,B. All eligible patients
+6229-101,1.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,0,B. All eligible patients
+6229-102,1.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,0,B. All eligible patients
+6229-103,8.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,1,0,1,1,B. All eligible patients
+6229-104,0.7,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,0,B. All eligible patients
+6229-105,1.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6229-106,0.23,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6229-107,2.33,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,0,B. All eligible patients
+6229-108,2.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6229-110,1.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,B. All eligible patients
+6229-111,0.17,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,B. All eligible patients
+6230-4,2.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6230-5,1.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6230-9,12.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6230-10,6.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6230-12,4.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6230-13,2.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6230-15,6.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6230-19,4.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6230-20,2.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6230-21,12.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,B. All eligible patients
+6230-22,6.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6230-23,1.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6230-24,3.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6230-27,3.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6230-30,3.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6230-31,3.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6230-32,5.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6230-33,12.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6230-35,1.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6230-39,1.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6230-52,5.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6230-55,3.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6230-56,2.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6230-114,2.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6233-2,2.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,1,1,1,1,B. All eligible patients
+6233-4,2.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6233-5,1.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,1,1,1,1,B. All eligible patients
+6233-6,2.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,1,1,0,B. All eligible patients
+6233-7,10.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,1,B. All eligible patients
+6233-8,6.5,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,B. All eligible patients
+6233-9,8.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6233-10,10.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,B. All eligible patients
+6233-11,13.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,1,B. All eligible patients
+6233-12,12.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,B. All eligible patients
+6233-13,11.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,1,B. All eligible patients
+6233-14,7.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,0,1,1,B. All eligible patients
+6233-15,5.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6233-16,2.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6233-17,3.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,B. All eligible patients
+6233-22,1.25,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,B. All eligible patients
+6233-26,3.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6233-30,8.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,1,0,1,B. All eligible patients
+6591-1,4.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,B. All eligible patients
+6591-2,3.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,0,0,1,1,B. All eligible patients
+6591-3,1.5,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,0,0,1,1,B. All eligible patients
+6591-4,12.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,1,1,1,0,B. All eligible patients
+6591-5,14.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,0,1,1,0,B. All eligible patients
+6591-7,10.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6591-8,9.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,1,B. All eligible patients
+6591-9,9.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,1,B. All eligible patients
+6591-10,1.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,1,0,0,B. All eligible patients
+6591-11,3.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,0,0,0,1,B. All eligible patients
+6591-12,4.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,0,0,1,B. All eligible patients
+6591-13,10.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6591-14,14.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6591-15,7.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,1,1,1,1,B. All eligible patients
+6591-16,8.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,B. All eligible patients
+6591-17,4.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,B. All eligible patients
+6591-18,7.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,1,0,1,1,1,B. All eligible patients
+6591-19,3.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,B. All eligible patients
+6591-20,6.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,0,B. All eligible patients
+6591-21,10.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,1,1,1,1,B. All eligible patients
+6591-22,4.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,1,1,1,1,B. All eligible patients
+6591-25,3.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,B. All eligible patients
+6591-26,20.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,0,B. All eligible patients
+6591-27,11.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,B. All eligible patients
+6591-29,111.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,1,B. All eligible patients
+6591-30,2.0,0.0,0.0,0.0,0.0,Neither,No skin/fistula documented,0,0,0,0,0,B. All eligible patients
+6591-31,7.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,1,B. All eligible patients
+6591-32,18.0,0.0,1.0,1.0,1.0,Skin only,Skin and/or fistula,0,1,1,0,0,B. All eligible patients
+6591-33,6.0,1.0,1.0,1.0,2.0,Skin + fistula,Skin and/or fistula,0,0,1,1,0,B. All eligible patients

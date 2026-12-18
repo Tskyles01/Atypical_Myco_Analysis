@@ -1,0 +1,13 @@
+Cohort,Comparison,Group,N,Median months,Q1,Q3,Summary,p,Test,p vs Neither (raw),"p (Kruskal-Wallis, 4 groups)",p vs Neither (Holm)
+A. Complete-excision cohort (this script),Any vs none,No skin/fistula documented,51,2.0,1.165,3.0,n=51; median 2.0 (IQR 1.2-3.0); range 0.2-23.0,,,,,
+A. Complete-excision cohort (this script),Any vs none,Skin and/or fistula,163,3.25,2.0,7.0,n=163; median 3.2 (IQR 2.0-7.0); range 0.2-111.0,4.8827077810465995e-05,Mann-Whitney U,,,
+A. Complete-excision cohort (this script),4 groups,Neither,51,2.0,1.165,3.0,n=51; median 2.0 (IQR 1.2-3.0); range 0.2-23.0,,,,3.1182746984647566e-05,
+A. Complete-excision cohort (this script),4 groups,Skin only,93,3.0,1.75,5.75,n=93; median 3.0 (IQR 1.8-5.8); range 0.2-111.0,,,0.006531478757785392,,0.013062957515570784
+A. Complete-excision cohort (this script),4 groups,Fistula only,1,2.0,2.0,2.0,n=1; median 2.0 (IQR 2.0-2.0); range 2.0-2.0,,,0.8666519622188331,,0.8666519622188331
+A. Complete-excision cohort (this script),4 groups,Skin + fistula,69,4.0,2.5,8.0,n=69; median 4.0 (IQR 2.5-8.0); range 0.6-59.0,,,1.2238533857097054e-06,,3.6715601571291165e-06
+B. All eligible patients,Any vs none,No skin/fistula documented,80,2.0,1.4925,5.075,n=80; median 2.0 (IQR 1.5-5.1); range 0.2-42.0,,,,,
+B. All eligible patients,Any vs none,Skin and/or fistula,215,3.4,2.0,7.75,n=215; median 3.4 (IQR 2.0-7.8); range 0.2-111.0,0.008001635221478866,Mann-Whitney U,,,
+B. All eligible patients,4 groups,Neither,80,2.0,1.4925,5.075,n=80; median 2.0 (IQR 1.5-5.1); range 0.2-42.0,,,,0.0016858971025507504,
+B. All eligible patients,4 groups,Skin only,129,3.0,1.9,6.3,n=129; median 3.0 (IQR 1.9-6.3); range 0.2-111.0,,,0.15702125853194204,,0.3140425170638841
+B. All eligible patients,4 groups,Fistula only,1,2.0,2.0,2.0,n=1; median 2.0 (IQR 2.0-2.0); range 2.0-2.0,,,0.8467271950060715,,0.8467271950060715
+B. All eligible patients,4 groups,Skin + fistula,85,4.5,2.75,8.0,n=85; median 4.5 (IQR 2.8-8.0); range 0.6-59.0,,,0.00022606776698001773,,0.0006782033009400532

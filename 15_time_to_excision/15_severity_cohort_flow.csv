@@ -1,0 +1,3 @@
+Cohort,Patients,With time_res and severity,Excluded: time_res blank,Excluded: all severity sources blank
+A. Complete-excision cohort (this script),241,214,27,0
+B. All eligible patients,442,295,147,0

@@ -218,3 +218,115 @@ Unsatisfactory scarring     0.117575 Chi-square (sparse expected counts; interpr
   Facial nerve weakness     0.117465 Chi-square (sparse expected counts; interpret cautiously)
         Frey's syndrome     0.417333 Chi-square (sparse expected counts; interpret cautiously)
        Any complication     0.708599 Chi-square (sparse expected counts; interpret cautiously)
+
+=== LOCATION SOURCE b: biopsy/incomplete or complete excision ===
+Follow-up patients with >=1 documented site: 289 of 375 (not documented/not applicable: 86)
+Multi-site patients: 157 (counted under every site)
+               Site  N with site Any complication (n/N, %, 95% CI)  Any complication p raw  FN weakness - permanent n  FN weakness - transient n  FN unspecified n     Share of permanent FN cases     Share of transient FN cases
+           Level IA           18    9/18 (50.0%; 95% CI 26.0-74.0)                0.472081                          3                          3                 0   3/16 (18.8%; 95% CI 4.0-45.6)    3/41 (7.3%; 95% CI 1.5-19.9)
+           Level IB           86   40/86 (46.5%; 95% CI 35.7-57.6)                0.300695                          7                         18                 2  7/16 (43.8%; 95% CI 19.8-70.1) 18/41 (43.9%; 95% CI 28.5-60.3)
+          Level IIA          182  83/182 (45.6%; 95% CI 38.2-53.1)                0.108707                         11                         26                 1 11/16 (68.8%; 95% CI 41.3-89.0) 26/41 (63.4%; 95% CI 46.9-77.9)
+          Level IIB           97   43/97 (44.3%; 95% CI 34.2-54.8)                0.613765                          8                         19                 1  8/16 (50.0%; 95% CI 24.7-75.3) 19/41 (46.3%; 95% CI 30.7-62.6)
+          Level III           68   36/68 (52.9%; 95% CI 40.4-65.2)                0.036262                          7                         12                 1  7/16 (43.8%; 95% CI 19.8-70.1) 12/41 (29.3%; 95% CI 16.1-45.5)
+           Level IV           19    9/19 (47.4%; 95% CI 24.4-71.1)                0.637190                          1                          3                 1    1/16 (6.2%; 95% CI 0.2-30.2)    3/41 (7.3%; 95% CI 1.5-19.9)
+           Level VA           23     5/23 (21.7%; 95% CI 7.5-43.7)                0.047942                          1                          2                 0    1/16 (6.2%; 95% CI 0.2-30.2)    2/41 (4.9%; 95% CI 0.6-16.5)
+           Level VB           10     1/10 (10.0%; 95% CI 0.3-44.5)                0.049106                          0                          1                 0    0/16 (0.0%; 95% CI 0.0-20.6)    1/41 (2.4%; 95% CI 0.1-12.9)
+           Level VI            3      1/3 (33.3%; 95% CI 0.8-90.6)                1.000000                          0                          1                 0    0/16 (0.0%; 95% CI 0.0-20.6)    1/41 (2.4%; 95% CI 0.1-12.9)
+            Parotid           71   36/71 (50.7%; 95% CI 38.6-62.8)                0.096737                          7                         14                 0  7/16 (43.8%; 95% CI 19.8-70.1) 14/41 (34.1%; 95% CI 20.1-50.6)
+     Parapharyngeal            2       0/2 (0.0%; 95% CI 0.0-84.2)                0.511534                          0                          0                 0    0/16 (0.0%; 95% CI 0.0-20.6)     0/41 (0.0%; 95% CI 0.0-8.6)
+Submandibular gland           26   13/26 (50.0%; 95% CI 29.9-70.1)                0.409404                          4                          7                 1   4/16 (25.0%; 95% CI 7.3-52.4)   7/41 (17.1%; 95% CI 7.2-32.1)
+              Other           22    9/22 (40.9%; 95% CI 20.7-63.6)                1.000000                          2                          2                 0   2/16 (12.5%; 95% CI 1.6-38.3)    2/41 (4.9%; 95% CI 0.6-16.5)
+Permanent FN - most cases: Level IIA 11/182; Level IIB 8/97; Level III 7/68
+Permanent FN - highest rate (sites N>=10): Level IA 16.7% (p=0.068); Submandibular gland 15.4% (p=0.044); Level III 10.3% (p=0.067)
+Transient FN - most cases: Level IIA 26/182; Level IIB 19/97; Level IB 18/86
+Transient FN - highest rate (sites N>=10): Submandibular gland 26.9% (p=0.072); Level IB 20.9% (p=0.042); Parotid 19.7% (p=0.169)
+Any complication - most cases: Level IIA 83/182; Level IIB 43/97; Level IB 40/86
+Any complication - highest rate (sites N>=10): Level III 52.9% (p=0.036); Parotid 50.7% (p=0.097); Level IA 50.0% (p=0.472)
+Medication side effects: most cases at Level IIA (9/182 (4.9%; 95% CI 2.3-9.2))
+Fistula: most cases at Level IIA (32/182 (17.6%; 95% CI 12.3-23.9))
+Unsatisfactory scarring: most cases at Level IIA (13/182 (7.1%; 95% CI 3.9-11.9))
+Facial nerve weakness: most cases at Level IIA (38/182 (20.9%; 95% CI 15.2-27.5))
+Frey's syndrome: most cases at Level IIA (5/182 (2.7%; 95% CI 0.9-6.3))
+
+--- FREQUENCY-ADJUSTED (biopsy/incomplete or complete excision) ---
+O/E = (site share of complication cases) / (site share of documented patients).
+1.0 = proportional to how often the site is infected; >1 over-represented. Rows in anatomic order.
+               Site  N with site  Site frequency (% of documented pts)  FN weakness - permanent n  FN weakness - permanent O/E  FN weakness - transient n  FN weakness - transient O/E  Facial nerve weakness n  Facial nerve weakness O/E  Any complication n  Any complication O/E
+           Level IA           18                                  6.23                          3                         3.01                          3                         1.17                        6                       1.63                   9                  1.19
+           Level IB           86                                 29.76                          7                         1.47                         18                         1.48                       27                       1.54                  40                  1.11
+          Level IIA          182                                 62.98                         11                         1.09                         26                         1.01                       38                       1.02                  83                  1.09
+          Level IIB           97                                 33.56                          8                         1.49                         19                         1.38                       28                       1.41                  43                  1.06
+          Level III           68                                 23.53                          7                         1.86                         12                         1.24                       20                       1.44                  36                  1.26
+           Level IV           19                                  6.57                          1                         0.95                          3                         1.11                        5                       1.29                   9                  1.13
+           Level VA           23                                  7.96                          1                         0.79                          2                         0.61                        3                       0.64                   5                  0.52
+           Level VB           10                                  3.46                          0                         0.00                          1                         0.70                        1                       0.49                   1                  0.24
+           Level VI            3                                  1.04                          0                         0.00                          1                         2.35                        1                       1.63                   1                  0.80
+            Parotid           71                                 24.57                          7                         1.78                         14                         1.39                       21                       1.45                  36                  1.21
+     Parapharyngeal            2                                  0.69                          0                         0.00                          0                         0.00                        0                       0.00                   0                  0.00
+Submandibular gland           26                                  9.00                          4                         2.78                          7                         1.90                       12                       2.26                  13                  1.19
+              Other           22                                  7.61                          2                         1.64                          2                         0.64                        4                       0.89                   9                  0.98
+Permanent FN - highest frequency-adjusted O/E (sites N>=10): Level IA O/E 3.01 (95% CI 0.65-7.48; 3/18; p=0.068); Submandibular gland O/E 2.78 (95% CI 0.79-6.30; 4/26; p=0.044); Level III O/E 1.86 (95% CI 0.77-3.62; 7/68; p=0.067)
+Transient FN - highest frequency-adjusted O/E (sites N>=10): Submandibular gland O/E 1.90 (95% CI 0.82-3.37; 7/26; p=0.072); Level IB O/E 1.48 (95% CI 0.91-2.19; 18/86; p=0.042); Parotid O/E 1.39 (95% CI 0.79-2.18; 14/71; p=0.169)
+All FN weakness (combined) - highest frequency-adjusted O/E (sites N>=10): Submandibular gland O/E 2.26 (95% CI 1.30-3.26; 12/26; p=0.002); Level IA O/E 1.63 (95% CI 0.65-2.89; 6/18; p=0.221); Level IB O/E 1.54 (95% CI 1.07-2.07; 27/86; p=0.004)
+Any complication - highest frequency-adjusted O/E (sites N>=10): Level III O/E 1.26 (95% CI 0.97-1.56; 36/68; p=0.036); Parotid O/E 1.21 (95% CI 0.92-1.50; 36/71; p=0.097); Level IA O/E 1.19 (95% CI 0.62-1.77; 9/18; p=0.472)
+Saved: fig11b_FN_weakness_by_site.png
+Saved: fig12b_any_complication_by_site.png
+Saved: fig13b_complication_heatmap_by_site.png
+Saved: fig14b_FN_rate_adjusted_for_site_frequency.png
+Saved: fig15b_OE_adjusted_for_site_frequency.png
+
+=== LOCATION SOURCE c: complete excision ===
+Follow-up patients with >=1 documented site: 229 of 375 (not documented/not applicable: 146)
+Multi-site patients: 128 (counted under every site)
+               Site  N with site Any complication (n/N, %, 95% CI)  Any complication p raw  FN weakness - permanent n  FN weakness - transient n  FN unspecified n     Share of permanent FN cases     Share of transient FN cases
+           Level IA           14    7/14 (50.0%; 95% CI 23.0-77.0)                0.783616                          3                          2                 0   3/15 (20.0%; 95% CI 4.3-48.1)    2/36 (5.6%; 95% CI 0.7-18.7)
+           Level IB           69   33/69 (47.8%; 95% CI 35.6-60.2)                0.563136                          7                         14                 2  7/15 (46.7%; 95% CI 21.3-73.4) 14/36 (38.9%; 95% CI 23.1-56.5)
+          Level IIA          145  70/145 (48.3%; 95% CI 39.9-56.7)                0.167711                         10                         22                 1 10/15 (66.7%; 95% CI 38.4-88.2) 22/36 (61.1%; 95% CI 43.5-76.9)
+          Level IIB           84   38/84 (45.2%; 95% CI 34.3-56.5)                0.891000                          8                         16                 1  8/15 (53.3%; 95% CI 26.6-78.7) 16/36 (44.4%; 95% CI 27.9-61.9)
+          Level III           64   36/64 (56.2%; 95% CI 43.3-68.6)                0.037605                          7                         12                 1  7/15 (46.7%; 95% CI 21.3-73.4) 12/36 (33.3%; 95% CI 18.6-51.0)
+           Level IV           16    9/16 (56.2%; 95% CI 29.9-80.2)                0.435402                          1                          3                 1    1/15 (6.7%; 95% CI 0.2-31.9)    3/36 (8.3%; 95% CI 1.8-22.5)
+           Level VA           18     3/18 (16.7%; 95% CI 3.6-41.4)                0.013684                          1                          1                 0    1/15 (6.7%; 95% CI 0.2-31.9)    1/36 (2.8%; 95% CI 0.1-14.5)
+           Level VB            9      1/9 (11.1%; 95% CI 0.3-48.2)                0.045348                          0                          1                 0    0/15 (0.0%; 95% CI 0.0-21.8)    1/36 (2.8%; 95% CI 0.1-14.5)
+           Level VI            3      1/3 (33.3%; 95% CI 0.8-90.6)                1.000000                          0                          1                 0    0/15 (0.0%; 95% CI 0.0-21.8)    1/36 (2.8%; 95% CI 0.1-14.5)
+            Parotid           54   31/54 (57.4%; 95% CI 43.2-70.8)                0.041184                          6                         14                 0  6/15 (40.0%; 95% CI 16.3-67.7) 14/36 (38.9%; 95% CI 23.1-56.5)
+     Parapharyngeal            1       0/1 (0.0%; 95% CI 0.0-97.5)                1.000000                          0                          0                 0    0/15 (0.0%; 95% CI 0.0-21.8)     0/36 (0.0%; 95% CI 0.0-9.7)
+Submandibular gland           20   12/20 (60.0%; 95% CI 36.1-80.9)                0.163369                          4                          6                 1   4/15 (26.7%; 95% CI 7.8-55.1)   6/36 (16.7%; 95% CI 6.4-32.8)
+              Other           16    8/16 (50.0%; 95% CI 24.7-75.3)                0.795326                          2                          2                 0   2/15 (13.3%; 95% CI 1.7-40.5)    2/36 (5.6%; 95% CI 0.7-18.7)
+Permanent FN - most cases: Level IIA 10/145; Level IIB 8/84; Level III 7/64
+Permanent FN - highest rate (sites N>=10): Level IA 21.4% (p=0.054); Submandibular gland 20.0% (p=0.031); Other 12.5% (p=0.282)
+Transient FN - most cases: Level IIA 22/145; Level IIB 16/84; Parotid 14/54
+Transient FN - highest rate (sites N>=10): Submandibular gland 30.0% (p=0.100); Parotid 25.9% (p=0.031); Level IB 20.3% (p=0.237)
+Any complication - most cases: Level IIA 70/145; Level IIB 38/84; Level III 36/64
+Any complication - highest rate (sites N>=10): Submandibular gland 60.0% (p=0.163); Parotid 57.4% (p=0.041); Level IV 56.2% (p=0.435)
+Medication side effects: most cases at Level IIA (8/145 (5.5%; 95% CI 2.4-10.6))
+Fistula: most cases at Level IIA (28/145 (19.3%; 95% CI 13.2-26.7))
+Unsatisfactory scarring: most cases at Level IIA (8/145 (5.5%; 95% CI 2.4-10.6))
+Facial nerve weakness: most cases at Level IIA (33/145 (22.8%; 95% CI 16.2-30.5))
+Frey's syndrome: most cases at Level IIA (5/145 (3.4%; 95% CI 1.1-7.9))
+
+--- FREQUENCY-ADJUSTED (complete excision) ---
+O/E = (site share of complication cases) / (site share of documented patients).
+1.0 = proportional to how often the site is infected; >1 over-represented. Rows in anatomic order.
+               Site  N with site  Site frequency (% of documented pts)  FN weakness - permanent n  FN weakness - permanent O/E  FN weakness - transient n  FN weakness - transient O/E  Facial nerve weakness n  Facial nerve weakness O/E  Any complication n  Any complication O/E
+           Level IA           14                                  6.11                          3                         3.27                          2                         0.91                        5                       1.54                   7                  1.12
+           Level IB           69                                 30.13                          7                         1.55                         14                         1.29                       23                       1.44                  33                  1.07
+          Level IIA          145                                 63.32                         10                         1.05                         22                         0.97                       33                       0.98                  70                  1.08
+          Level IIB           84                                 36.68                          8                         1.45                         16                         1.21                       25                       1.29                  38                  1.02
+          Level III           64                                 27.95                          7                         1.67                         12                         1.19                       20                       1.35                  36                  1.26
+           Level IV           16                                  6.99                          1                         0.95                          3                         1.19                        5                       1.35                   9                  1.26
+           Level VA           18                                  7.86                          1                         0.85                          1                         0.35                        2                       0.48                   3                  0.37
+           Level VB            9                                  3.93                          0                         0.00                          1                         0.71                        1                       0.48                   1                  0.25
+           Level VI            3                                  1.31                          0                         0.00                          1                         2.12                        1                       1.44                   1                  0.75
+            Parotid           54                                 23.58                          6                         1.70                         14                         1.65                       20                       1.60                  31                  1.29
+     Parapharyngeal            1                                  0.44                          0                         0.00                          0                         0.00                        0                       0.00                   0                  0.00
+Submandibular gland           20                                  8.73                          4                         3.05                          6                         1.91                       11                       2.38                  12                  1.35
+              Other           16                                  6.99                          2                         1.91                          2                         0.80                        4                       1.08                   8                  1.12
+Permanent FN - highest frequency-adjusted O/E (sites N>=10): Level IA O/E 3.27 (95% CI 0.71-7.76; 3/14; p=0.054); Submandibular gland O/E 3.05 (95% CI 0.88-6.67; 4/20; p=0.031); Other O/E 1.91 (95% CI 0.24-5.85; 2/16; p=0.282)
+Transient FN - highest frequency-adjusted O/E (sites N>=10): Submandibular gland O/E 1.91 (95% CI 0.76-3.45; 6/20; p=0.100); Parotid O/E 1.65 (95% CI 0.95-2.52; 14/54; p=0.031); Level IB O/E 1.29 (95% CI 0.74-2.02; 14/69; p=0.237)
+All FN weakness (combined) - highest frequency-adjusted O/E (sites N>=10): Submandibular gland O/E 2.38 (95% CI 1.36-3.32; 11/20; p=0.001); Parotid O/E 1.60 (95% CI 1.05-2.21; 20/54; p=0.009); Level IA O/E 1.54 (95% CI 0.55-2.80; 5/14; p=0.323)
+Any complication - highest frequency-adjusted O/E (sites N>=10): Submandibular gland O/E 1.35 (95% CI 0.81-1.82; 12/20; p=0.163); Parotid O/E 1.29 (95% CI 0.97-1.59; 31/54; p=0.041); Level IV O/E 1.26 (95% CI 0.67-1.80; 9/16; p=0.435)
+Saved: fig11c_FN_weakness_by_site.png
+Saved: fig12c_any_complication_by_site.png
+Saved: fig13c_complication_heatmap_by_site.png
+Saved: fig14c_FN_rate_adjusted_for_site_frequency.png
+Saved: fig15c_OE_adjusted_for_site_frequency.png
