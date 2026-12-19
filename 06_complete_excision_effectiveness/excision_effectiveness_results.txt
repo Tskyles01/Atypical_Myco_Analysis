@@ -54,6 +54,48 @@ Unsatisfactory scarring    10/185 (5.4%; 95% CI 2.6-9.7)    3/40 (7.5%; 95% CI 1
         Frey's syndrome     6/185 (3.2%; 95% CI 1.2-6.9)    1/40 (2.5%; 95% CI 0.1-13.2)      1.0000
        Any complication 81/185 (43.8%; 95% CI 36.5-51.3) 21/40 (52.5%; 95% CI 36.1-68.5)      0.3817
 
+=== SURGERY-ATTRIBUTABLE COMPLICATIONS (excision as only procedure) ===
+                                           Step   n
+Complete excision + followup = 1 (cohort above) 298
+    Excluded: abx or biopsy/incomplete excision 203
+  Excluded: >1 excision instance (of remaining)   4
+                            Surgery-only cohort  91
+    of whom had a clinical-observation instance   1
+
+Surgery-only cohort:
+                      Complication                n (%; 95% CI)
+                           Fistula  1/91 (1.1%; 95% CI 0.0-6.0)
+           Unsatisfactory scarring  1/91 (1.1%; 95% CI 0.0-6.0)
+             Facial nerve weakness  2/91 (2.2%; 95% CI 0.3-7.7)
+                   Frey's syndrome  0/91 (0.0%; 95% CI 0.0-4.0)
+Any surgery-plausible complication 4/91 (4.4%; 95% CI 1.2-10.9)
+
+All complete-excision patients (same 4 complication types, for comparison):
+                      Complication                    n (%; 95% CI)
+                           Fistula  34/298 (11.4%; 95% CI 8.0-15.6)
+           Unsatisfactory scarring    13/298 (4.4%; 95% CI 2.3-7.3)
+             Facial nerve weakness 53/298 (17.8%; 95% CI 13.6-22.6)
+                   Frey's syndrome     7/298 (2.3%; 95% CI 0.9-4.8)
+Any surgery-plausible complication 97/298 (32.6%; 95% CI 27.3-38.2)
+
+Facial nerve weakness type (surgery-only):
+comp_fnd
+Permanent    2
+Note: complications are recorded once at last follow-up without dates; fistula and scarring may also reflect the underlying disease.
+
+=== PERMANENT FACIAL NERVE WEAKNESS ONLY ===
+Excluded: Frey's, scarring, fistula, medication side effects, transient facial nerve weakness.
+All complete-excision patients: facial nerve weakness n=53 -> permanent 15, transient (excluded) 36, type not specified (not counted) 2
+Surgery-only: facial nerve weakness n=2 -> permanent 2, transient (excluded) 0, type not specified (not counted) 0
+
+All complete-excision patients:
+                   Complication                 n (%; 95% CI)
+Permanent facial nerve weakness 15/298 (5.0%; 95% CI 2.8-8.2)
+
+Surgery-only:
+                   Complication               n (%; 95% CI)
+Permanent facial nerve weakness 2/91 (2.2%; 95% CI 0.3-7.7)
+
 === FIGURE 3B: DURATION BY COMPLETE EXCISION STATUS ===
                 Group   N  Median months  Q1    Q3  Minimum  Maximum                                        Median (IQR)
 Any complete excision 229          3.000 1.8  6.17     0.17    111.0 n=229, median 3.0 mo (IQR 1.8-6.2), range 0.2-111.0
